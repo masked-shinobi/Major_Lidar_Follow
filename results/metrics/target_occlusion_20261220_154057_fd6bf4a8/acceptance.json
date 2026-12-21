@@ -1,0 +1,37 @@
+{
+  "smoke": false,
+  "promoted": false,
+  "trained": false,
+  "A": {
+    "Classical": {
+      "safety_pass": true,
+      "reacquisition": "inconclusive",
+      "tracking": "improved",
+      "stable_following": "inconclusive",
+      "accepted": false
+    },
+    "Hybrid": {
+      "safety_pass": true,
+      "reacquisition": "inconclusive",
+      "tracking": "improved",
+      "stable_following": "inconclusive",
+      "accepted": false
+    }
+  },
+  "B": {
+    "Classical": {
+      "safety_pass": true,
+      "reacquisition": "inconclusive",
+      "tracking": "improved",
+      "stable_following": "inconclusive",
+      "accepted": false
+    },
+    "Hybrid": {
+      "safety_pass": true,
+      "reacquisition": "inconclusive",
+      "tracking": "inconclusive",
+      "stable_following": "inconclusive",
+      "accepted": false
+    }
+  }
+}

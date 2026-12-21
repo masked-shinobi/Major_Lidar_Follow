@@ -1,0 +1,26 @@
+{
+  "Historical": {
+    "seed": 42,
+    "steps": 80000,
+    "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_080000.zip",
+    "sha256": "92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc"
+  },
+  "Seed 1": {
+    "seed": 51000101,
+    "steps": 80000,
+    "path": "D:\\MAJOR PROJECT\\models\\lesson18\\production_79a4f98456\\51000101\\step_080000\\model.zip",
+    "sha256": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747"
+  },
+  "Seed 2": {
+    "seed": 51000102,
+    "steps": 80000,
+    "path": "D:\\MAJOR PROJECT\\models\\lesson18\\production_79a4f98456\\51000102\\step_080000\\model.zip",
+    "sha256": "2404d728e887e133d4c0dab99bcabceb0be745712b4e30650ea518f49d073e33"
+  },
+  "Seed 3": {
+    "seed": 51000103,
+    "steps": 80000,
+    "path": "D:\\MAJOR PROJECT\\models\\lesson18\\production_79a4f98456\\51000103\\step_080000\\model.zip",
+    "sha256": "078d5d9970aa77b2ef8cd3010e29368bb2e0f2565f835420ecbd58f738605b43"
+  }
+}

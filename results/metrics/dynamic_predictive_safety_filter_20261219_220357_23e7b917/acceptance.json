@@ -1,0 +1,44 @@
+{
+  "diagnostics_passed": true,
+  "held_out": true,
+  "accepted": true,
+  "phases": {
+    "A": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": -0.23333333333333375,
+      "vs_hybrid_v2_mae": 0.0011616807944383398,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 20.588888888888892,
+      "mae_delta_m": -0.04801161262426856,
+      "failed_scenarios": []
+    },
+    "B": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 6.159274430757745,
+      "vs_hybrid_v2_mae": -0.06793523056211904,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 20.12222222222222,
+      "mae_delta_m": -0.04976121161315949,
+      "failed_scenarios": []
+    }
+  },
+  "seconds": 673.1827976999994
+}

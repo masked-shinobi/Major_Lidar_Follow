@@ -1,0 +1,88 @@
+{
+  "smoke": false,
+  "controller_accepted": null,
+  "promoted": false,
+  "retrained": false,
+  "status": "component evidence",
+  "comparisons": {
+    "A": {
+      "test": "Hybrid V5 Full",
+      "reference": "Classical V5",
+      "scope": "Overall",
+      "status": "inconclusive",
+      "endpoints": {
+        "horizon_following_pct": "practically meaningful improvement"
+      },
+      "safety_pass": true,
+      "nondegradation": {
+        "horizon_following_pct": true,
+        "mae": true,
+        "min_clearance": false,
+        "first_reacquired": false,
+        "first_stable": false,
+        "confirmation_cost_s": false,
+        "stable_cost_s": false
+      }
+    },
+    "B": {
+      "test": "Hybrid V5 Full",
+      "reference": "Hybrid V5 Stop",
+      "scope": "Occlusion",
+      "status": "inconclusive",
+      "endpoints": {
+        "horizon_following_pct": "statistically supported improvement",
+        "first_stable": "inconclusive"
+      },
+      "safety_pass": true,
+      "nondegradation": {
+        "horizon_following_pct": true,
+        "mae": true,
+        "min_clearance": false,
+        "first_reacquired": true,
+        "first_stable": true,
+        "confirmation_cost_s": true,
+        "stable_cost_s": true
+      }
+    },
+    "C": {
+      "test": "Hybrid V4",
+      "reference": "Hybrid V3",
+      "scope": "Overall",
+      "status": "inconclusive",
+      "endpoints": {
+        "physical_collision": "inconclusive",
+        "min_clearance": "inconclusive"
+      },
+      "safety_pass": true,
+      "nondegradation": {
+        "horizon_following_pct": true,
+        "mae": true,
+        "min_clearance": true,
+        "first_reacquired": true,
+        "first_stable": true,
+        "confirmation_cost_s": true,
+        "stable_cost_s": true
+      }
+    },
+    "D": {
+      "test": "Hybrid V5 Full",
+      "reference": "Hybrid V4",
+      "scope": "Overall",
+      "status": "inconclusive",
+      "endpoints": {
+        "physical_collision": "inconclusive",
+        "min_clearance": "inconclusive"
+      },
+      "safety_pass": true,
+      "nondegradation": {
+        "horizon_following_pct": true,
+        "mae": true,
+        "min_clearance": true,
+        "first_reacquired": true,
+        "first_stable": false,
+        "confirmation_cost_s": true,
+        "stable_cost_s": false
+      }
+    }
+  }
+}

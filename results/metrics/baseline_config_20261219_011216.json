@@ -1,0 +1,45 @@
+{
+    "experiment": "2D moving-target baseline",
+    "run_id": "20261219_011216",
+    "simulator": "IR-SIM",
+    "irsim_version": "2.12.1",
+    "gymnasium_version": "1.4.0",
+    "sb3_version": "2.9.2",
+    "torch_version": "2.15.0+cpu",
+    "world": "simulations\\2d\\worlds\\04_moving_target.yaml",
+    "device": "cpu",
+    "world_size": [
+        10.0,
+        10.0
+    ],
+    "time_step": 0.1,
+    "maximum_episode_steps": 150,
+    "desired_distance": 1.0,
+    "following_tolerance": 0.2,
+    "observation_dimension": 3,
+    "action_dimension": 2,
+    "distance_gain": 1.0,
+    "heading_gain": 2.0,
+    "target_linear_velocity": 0.25,
+    "target_angular_velocity": 0.2,
+    "evaluation_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+    ],
+    "policies": [
+        "Random",
+        "Proportional controller"
+    ],
+    "scenario": "Fixed deterministic moving target",
+    "live_lidar": false,
+    "obstacle_avoidance": false,
+    "rl_training": false
+}

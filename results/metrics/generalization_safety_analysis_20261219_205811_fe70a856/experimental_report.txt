@@ -1,0 +1,152 @@
+Lesson 14H2 generalization_safety_analysis_20261219_205811_fe70a856 D:\MAJOR PROJECT\results\metrics\generalization_20261219_204827_d2ef3d5d D:\MAJOR PROJECT\results\metrics\generalization_safety_analysis_20261219_205811_fe70a856 D:\MAJOR PROJECT\results\plots\generalization_safety_analysis_20261219_205811_fe70a856
+Hybrid checkpoint D:\MAJOR PROJECT\models\hybrid_residual_20261219_201427_d44b5d48\Hybrid\step_080000.zip 92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc
+Manifest ae269955b4a05e6cafc9ac03fa60e9265e52692aa0107d731245296aca56be48
+Archive failures 21 unique scenes 9 matched replays 36 steps 3761
+Archived interventions 42 by scene {'empty_016': 5, 'empty_025': 15, 'empty_027': 5, 'multiple_012': 4, 'multiple_014': 8, 'multiple_026': 5}
+Replay tolerance 1e-6 absolute. Flags and reasons matched. No policies outside this failure union were assessed here.
+Maximum absolute errors (m) {'ray_error': 0.0, 'feature_error': 7.574908238439093e-07, 'wall_error': 8.881784197001252e-16, 'target_error': 8.881784197001252e-16}
+Hybrid failure terminal matching beams [6, 6, 7, 6, 7]
+Count where stopping at first distance <= 1 m still geometrically overlaps the moving target before horizon
+{'B60': 3, 'Classical': 5, 'Hybrid_080000': 5, 'Shielded': 5}
+Fields: SI units, radians. pre_ and lidar_ precede action. Position fields and flags follow action. residual normalized, applied physical. Negative target_gap means footprint overlap. Tail travel is cumulative. first_stop_min_gap uses the full remaining target path. Empty values are inapplicable.
+Confirmed findings
+All failed episodes in this archive have the robot-to-robot partner flag. Both classical variants share the hybrid failure set. Static collisions, boundary violations and target loss do not explain those five cases. Contact is consistent with the 0.20 m and 0.25 m footprints. IR-SIM uses polygon geometry near tangency. No simulator fault follows from these records.
+
+The classical speed term clips distance minus 1 m to zero below the setpoint. Hybrid can add forward speed. Its last positive command precedes the final stationary interval. The shield rejects the final candidate for LiDAR, then accepts a zero-linear-speed nominal turn. The target continues moving. No emergency stop is triggered on those terminal steps. Zero linear velocity has the same circular center path as a full stop.
+
+The filter returns immediately at v <= 0. At positive speed it holds beam hits fixed over three 0.1 s ticks. Its guard is max(0.2 + 0.025, 0.30) + v*0.05 m. The boundary diamond uses forward, left, back and right robot-frame rays to the footprint-adjusted rectangle. This is a conservative subset, not an exact Euclidean wall gap. Its test is dimensionless. Ray features saturate at 10 m. Prediction errors below compare exact held-command geometry with the first executed endpoint. Guard slack is distinct from physical clearance.
+
+Every terminal hybrid scan has ranges agreeing with analytic target beams within 1 cm. With 36 inclusive beams about 10.29 degrees apart, blind spots remain possible. Returns have no identity. The terminal evidence supports a moving-contact problem even with visible returns. A stationary counterfactual is geometry only. The model receives no diagnostic state.
+
+Hypotheses and proposed actions, in test order
+1. Moving target prediction. The target travels 0.075 m over the current horizon. Use current relative position and translational velocity features to check relative motion for every command, including turns at zero speed and both fallback branches. Predict closest footprint separation with uncertainty for turning. This could warn earlier but overprediction may cause unnecessary avoidance. Keep the policy input and action scaling fixed. Existing weights remain loadable.
+2. Earlier avoidance. Stationary tails end in overlap. Test a longer time-to-contact trigger with feasible turn-and-forward alternatives checked against the same LiDAR and walls. The differential drive cannot reverse and needs time to reorient. This could increase separation while reducing following time and smoothness. The post-policy filter can reuse existing weights.
+3. Residual gating. Hybrid contacts earlier than classical on the same five scenes. Test limiting positive residual approach speed only during closing motion near the setpoint. This may delay contact and may reduce tracking responsiveness. Classical also fails, so gating alone is insufficient. Keep the same residual interface and weights.
+4. Fallback semantics. Record an explicit unavoidable-risk state when no predicted safe command exists. Keep braking as a last resort. This improves observability but cannot guarantee collision prevention. More conservative interventions may reduce tracking. Existing weights remain compatible.
+
+Compatibility means unchanged tensor dimensions, not verified performance after a change. No corrections or promotion in this diagnostic. Reserve this set for diagnosis. Use distinct development seeds and a fresh independent held-out evaluation set for any future correction.
+Archived failures policy,scenario,category,seed,steps,collision,target_collision,follower_obstacle_collision,target_obstacle_collision,robot_to_robot_collision,boundary_violation,follower_boundary_violation,target_boundary_violation,target_lost,unsafe,reason,completed,following_pct,mae,min_obstacle,min_boundary,mean_dw,mean_dv,mean_abs_w,mean_v,mean_abs_w_cmd,mean_v_cmd,low_translation_pct,common_reward,discounted_return,step_us,inference_us,physical_collision,horizon_following_pct,interventions,interventions_pct,classical_fallbacks,classical_fallbacks_pct,emergency_stops,emergency_stops_pct,proposed_norm,applied_v_abs,applied_w_abs,classification
+B60,empty_004,empty,1408003,140,True,True,False,False,True,False,False,False,False,True,collision,False,52.1428571,0.230442852,,2.83176537,0.418050264,0.0688586237,0.68157128,0.405409592,0.68157128,0.405409592,0,-43.357747,36.6213627,2959.39357,767.45,True,48.6666667,,,,,,,,,,target contact
+B60,empty_009,empty,1408008,103,True,True,False,False,True,False,False,False,False,True,collision,False,13.592233,0.625460796,,0.844129492,0.395831888,0.0794302866,0.519531891,0.329381136,0.519531891,0.329381136,0,-200.543585,-67.598677,3504.92136,916.926214,True,9.33333333,,,,,,,,,,target contact
+Classical,empty_016,empty,1408015,58,True,True,False,False,True,False,False,False,False,True,collision,False,22.4137931,0.659181067,,1.98507346,0.33851138,0.0206635138,0.838988213,0.195023449,0.838988213,0.195023449,53.4482759,-201.556268,-106.837911,2789.48793,346.736207,True,8.66666667,,,,,,,,,,target contact
+Shielded,empty_016,empty,1408015,58,True,True,False,False,True,False,False,False,False,True,collision,False,22.4137931,0.659181067,,1.98507346,0.33851138,0.0206635138,0.838988213,0.195023449,0.838988213,0.195023449,53.4482759,-201.556268,-106.837911,3046.1931,351.556897,True,8.66666667,0,0,0,0,0,0,0,0,0,target contact
+Hybrid_080000,empty_016,empty,1408015,53,True,True,False,False,True,False,False,False,False,True,collision,False,20.754717,0.707266887,,1.95949956,0.325256216,0.0313002388,0.862389592,0.238838298,0.862389592,0.238838298,30.1886792,-210.054839,-119.555437,4285.61132,1292.66226,True,7.33333333,5,9.43396226,5,9.43396226,0,0,1.06255881,0.0374099441,0.126418966,target contact
+Classical,empty_027,empty,1408026,49,True,True,False,False,True,False,False,False,False,True,collision,False,26.5306122,0.505920549,,1.30351505,0.305910341,0.0244579853,0.816174952,0.199001807,0.816174952,0.199001807,51.0204082,-200.296712,-116.306144,2608.01224,327.130612,True,8.66666667,,,,,,,,,,target contact
+Shielded,empty_027,empty,1408026,49,True,True,False,False,True,False,False,False,False,True,collision,False,26.5306122,0.505920549,,1.30351505,0.305910341,0.0244579853,0.816174952,0.199001807,0.816174952,0.199001807,51.0204082,-200.296712,-116.306144,3478.49184,400.718367,True,8.66666667,0,0,0,0,0,0,0,0,0,target contact
+B60,empty_027,empty,1408026,125,True,True,False,False,True,False,False,False,False,True,collision,False,69.6,0.276468447,,1.30351505,0.4746433,0.0406252347,0.677687511,0.463194141,0.677687511,0.463194141,0,-46.6112379,35.3324264,3239.2944,841.4768,True,58,,,,,,,,,,target contact
+Hybrid_080000,empty_027,empty,1408026,45,True,True,False,False,True,False,False,False,False,True,collision,False,26.6666667,0.525443656,,1.30351505,0.349542537,0.0286069759,0.831389675,0.244218981,0.831389675,0.244218981,40,-207.344066,-127.171287,3894.90889,1201.63333,True,8,5,11.1111111,5,11.1111111,0,0,1.17901363,0.0422154063,0.166735687,target contact
+B60,single_008,single,1408037,144,True,True,False,False,True,False,False,False,False,True,collision,False,38.8888889,0.322332641,1.04086056,3.35114183,0.413166905,0.0583007981,0.8370088,0.42050696,0.8370088,0.42050696,0,-85.0800018,13.2917945,3379.16042,838.708333,True,37.3333333,,,,,,,,,,target contact
+B60,multiple_002,multiple,1408061,69,True,True,False,False,True,False,False,False,False,True,collision,False,17.3913043,0.58830188,0.61708643,2.78528247,0.619827144,0.0940642709,0.669202989,0.450777333,0.669202989,0.450777333,0,-211.672034,-103.229175,3258.18261,773.914493,True,8,,,,,,,,,,target contact
+Classical,multiple_012,multiple,1408071,49,True,True,False,False,True,False,False,False,False,True,collision,False,28.5714286,0.50860254,0.72684199,2.26869509,0.32024261,0.0244542535,0.593834723,0.229475445,0.593834723,0.229475445,48.9795918,-198.451093,-114.871427,2753.92041,309.504082,True,9.33333333,,,,,,,,,,target contact
+Shielded,multiple_012,multiple,1408071,49,True,True,False,False,True,False,False,False,False,True,collision,False,28.5714286,0.50860254,0.72684199,2.26869509,0.32024261,0.0244542535,0.593834723,0.229475445,0.593834723,0.229475445,48.9795918,-198.451093,-114.871427,3641.28367,396.140816,True,9.33333333,0,0,0,0,0,0,0,0,0,target contact
+Hybrid_080000,multiple_012,multiple,1408071,46,True,True,False,False,True,False,False,False,False,True,collision,False,26.0869565,0.529584101,0.726050665,2.21917739,0.306472814,0.0358553818,0.620004954,0.268442672,0.620004954,0.268442672,32.6086957,-204.91908,-123.995719,4069.70652,1155.65,True,8,4,8.69565217,4,8.69565217,0,0,1.07975605,0.0363730943,0.1817826,target contact
+Classical,multiple_014,multiple,1408073,63,True,True,False,False,True,False,False,False,False,True,collision,False,26.984127,0.609170587,0.79698167,1.36064118,0.343559208,0.0190475952,0.568296598,0.231324494,0.568296598,0.231324494,49.2063492,-189.705331,-91.7497306,2865.56984,320.836508,True,11.3333333,,,,,,,,,,target contact
+Shielded,multiple_014,multiple,1408073,63,True,True,False,False,True,False,False,False,False,True,collision,False,26.984127,0.609170587,0.79698167,1.36064118,0.343559208,0.0190475952,0.568296598,0.231324494,0.568296598,0.231324494,49.2063492,-189.705331,-91.7497306,3278.43016,355.6,True,11.3333333,0,0,0,0,0,0,0,0,0,target contact
+B60,multiple_014,multiple,1408073,105,True,True,False,False,True,False,False,False,False,True,collision,False,10.4761905,0.634252288,0.79698167,1.52674679,0.15082456,0.0796476075,0.924823932,0.225805696,0.924823932,0.225805696,20,-192.930724,-61.9702362,3354.7581,784.207619,True,7.33333333,,,,,,,,,,target contact
+Hybrid_080000,multiple_014,multiple,1408073,61,True,True,False,False,True,False,False,False,False,True,collision,False,22.9508197,0.627639117,0.79698167,1.35636428,0.346736874,0.0266318767,0.540185541,0.270657101,0.540185541,0.270657101,27.8688525,-199.056052,-100.166011,4810.95082,1373.51311,True,9.33333333,8,13.1147541,8,13.1147541,0,0,1.0467509,0.0429453037,0.129158863,target contact
+Classical,multiple_026,multiple,1408085,62,True,True,False,False,True,False,False,False,False,True,collision,False,22.5806452,0.783885494,0.885487902,2.56978683,0.227615186,0.0193534722,0.782968169,0.197091995,0.782968169,0.197091995,53.2258065,-201.248633,-103.386629,3282.96129,382.6,True,9.33333333,,,,,,,,,,target contact
+Shielded,multiple_026,multiple,1408085,62,True,True,False,False,True,False,False,False,False,True,collision,False,22.5806452,0.783885494,0.885487902,2.56978683,0.227615186,0.0193534722,0.782968169,0.197091995,0.782968169,0.197091995,53.2258065,-201.248633,-103.386629,3370.70484,360.301613,True,9.33333333,0,0,0,0,0,0,0,0,0,target contact
+Hybrid_080000,multiple_026,multiple,1408085,58,True,True,False,False,True,False,False,False,False,True,collision,False,18.9655172,0.825062857,0.849355615,2.54939543,0.285374086,0.0308636797,0.887966232,0.236440131,0.887966232,0.236440131,37.9310345,-210.957428,-114.947944,5114.30862,1402.67586,True,7.33333333,5,8.62068966,5,8.62068966,0,0,1.12640468,0.0368703166,0.13539935,target contact
+
+Replay outcomes scenario,policy,seed,steps,classification,archived_reason,verified,failed,final_gap,terminal_v,terminal_w,stationary_tail,tail_follower_travel,tail_target_travel,min_wall,min_obstacle,min_target_wall,min_target_obstacle,terminal_beams,final_range,fallbacks,emergency,first_stop_min_gap,first_inside_step,first_predicted_contact,terminal_static_min,terminal_moving_min,terminal_decision,terminal_rejection,terminal_target_move,terminal_follower_move
+empty_004,Classical,1408003,150,time_limit,time_limit,True,False,0.644191498,0.0886627793,0.220899984,0,0,0,2.91195903,,1.80606799,,3,0.843856257,0,0,0.415908857,33,,0.617097453,0.644191498,unshielded,,0.025,0.00886627793
+empty_004,Shielded,1408003,150,time_limit,time_limit,True,False,0.644191498,0.0886627793,0.220899984,0,0,0,2.91195903,,1.80606799,,3,0.843856257,0,0,0.415908857,33,,0.617097453,0.644191498,candidate,,0.025,0.00886627793
+empty_004,B60,1408003,140,target contact,collision,True,True,-0.011964691,0.581073403,-0.361455739,0,0,0,2.83176537,,1.80606799,,7,0.202907234,0,0,-0.104001474,34,137,0.0129950123,-0.0257341817,unshielded,,0.025,0.0581073403
+empty_004,Hybrid_080000,1408003,150,time_limit,time_limit,True,False,0.616408775,0.155029848,0.192800023,0,0,0,2.73526041,,1.80606799,,3,0.820990114,0,0,0.334401636,26,,0.57007638,0.616043912,candidate,,0.025,0.0155029848
+empty_009,Classical,1408008,150,time_limit,time_limit,True,False,0.681020158,0.130624706,0.199146129,0,0,0,1.74949595,,1.10288271,,3,0.881353252,0,0,,,,0.641930394,0.680974988,unshielded,,0.025,0.0130624706
+empty_009,Shielded,1408008,150,time_limit,time_limit,True,False,0.681020158,0.130624706,0.199146129,0,0,0,1.74949595,,1.10288271,,3,0.881353252,0,0,,,,0.641930394,0.680974988,candidate,,0.025,0.0130624706
+empty_009,B60,1408008,103,target contact,collision,True,True,-0.00362437766,0.10669114,-0.924984992,0,0,0,0.844129492,,1.10288271,,7,0.204094505,0,0,-0.287681456,79,101,-0.00421351951,-0.0110639261,unshielded,,0.025,0.010669114
+empty_009,Hybrid_080000,1408008,150,time_limit,time_limit,True,False,0.608292786,0.1471371,0.198494174,0,0,0,1.66693147,,1.10288271,,3,0.811154426,0,0,,,,0.564193102,0.608259675,candidate,,0.025,0.01471371
+empty_016,Classical,1408015,58,target contact,collision,True,True,-0.00438864227,0,-1.21378085,25,0,0.625,1.98507346,,1.29437053,,6,0.210785687,0,0,-0.057059829,33,56,0.00979222015,-0.0283716515,unshielded,,0.025,0
+empty_016,Shielded,1408015,58,target contact,collision,True,True,-0.00438864227,0,-1.21378085,25,0,0.625,1.98507346,,1.29437053,,6,0.210785687,0,0,-0.057059829,33,56,0.00979222015,-0.0283716515,candidate,,0.025,0
+empty_016,B60,1408015,150,time_limit,time_limit,True,False,1.88621989,0.543704939,0.12008661,0,0,0,1.74545864,,1.29437053,,1,2.09672234,0,0,,,,1.80584985,1.88083937,unshielded,,0.025,0.0543704939
+empty_016,Hybrid_080000,1408015,53,target contact,collision,True,True,-0.017813718,0,-0.599309519,5,0,0.125,1.95949956,,1.29437053,,6,0.202892436,5,0,-0.0917046929,31,51,0.00184565549,-0.0542587577,classical_fallbacks,lidar,0.025,0
+empty_027,Classical,1408026,49,target contact,collision,True,True,-0.0113739471,0,-1.5,23,0,0.575,1.30545833,,2.55505842,,7,0.210304704,0,0,-0.168421178,26,47,0.010013415,-0.0519803008,unshielded,,0.025,0
+empty_027,Shielded,1408026,49,target contact,collision,True,True,-0.0113739471,0,-1.5,23,0,0.575,1.30545833,,2.55505842,,7,0.210304704,0,0,-0.168421178,26,47,0.010013415,-0.0519803008,candidate,,0.025,0
+empty_027,B60,1408026,125,target contact,collision,True,True,-0.00243589021,0.443116093,-0.798197955,0,0,0,1.31134517,,1.8729274,,6,0.227837939,0,0,0.434865044,31,123,0.0137134341,-0.0524569536,unshielded,,0.025,0.0443116093
+empty_027,Hybrid_080000,1408026,45,target contact,collision,True,True,-0.0210395517,0,-0.745592952,5,0,0.125,1.30678543,,2.64586586,,6,0.203658373,5,0,-0.214101636,24,43,0.00240508909,-0.0667128836,classical_fallbacks,lidar,0.025,0
+single_008,Classical,1408037,150,time_limit,time_limit,True,False,0.675725842,0.12468304,0.202720933,0,0,0,3.85273779,1.76224618,3.16793317,1.15627525,3,0.875921956,0,0,,,,0.638343444,0.675725842,unshielded,,0.025,0.012468304
+single_008,Shielded,1408037,150,time_limit,time_limit,True,False,0.675725842,0.12468304,0.202720933,0,0,0,3.85273779,1.76224618,3.16793317,1.15627525,3,0.875921956,0,0,,,,0.638343444,0.675725842,candidate,,0.025,0.012468304
+single_008,B60,1408037,144,target contact,collision,True,True,-0.00172366389,0.474177933,-0.46595031,0,0,0,3.35114183,1.04086056,3.16793317,1.28663989,7,0.222655232,0,0,-0.0427768026,45,142,0.0219683652,-0.0457347321,unshielded,,0.025,0.0474177933
+single_008,Hybrid_080000,1408037,150,time_limit,time_limit,True,False,0.60524893,0.144155234,0.203899898,0,0,0,3.79251869,1.73126634,3.16793317,1.15627525,3,0.807688655,0,0,,,,0.562017387,0.60524893,candidate,,0.025,0.0144155234
+multiple_002,Classical,1408061,150,time_limit,time_limit,True,False,0.684424413,0.134077621,0.19696679,0,0,0,2.78528247,0.935575748,2.98619284,0.372900267,3,0.884936895,0,0,,,,0.644349492,0.684265821,unshielded,,0.025,0.0134077621
+multiple_002,Shielded,1408061,150,time_limit,time_limit,True,False,0.684424413,0.134077621,0.19696679,0,0,0,2.78528247,0.935575748,2.98619284,0.372900267,3,0.884936895,0,0,,,,0.644349492,0.684265821,candidate,,0.025,0.0134077621
+multiple_002,B60,1408061,69,target contact,collision,True,True,-0.000804299242,0.584723568,0.374222517,0,0,0,2.82087713,0.61708643,3.74682557,0.391935103,7,0.222353732,0,0,0.505528109,50,67,0.0240897934,-0.0189650503,unshielded,,0.025,0.0584723568
+multiple_002,Hybrid_080000,1408061,150,time_limit,time_limit,True,False,0.619751436,0.154178292,0.191741019,0,0,0,2.79094501,0.895073566,2.98619284,0.372900267,3,0.820167283,0,0,,,,0.573574848,0.619751436,candidate,,0.025,0.0154178292
+multiple_012,Classical,1408071,49,target contact,collision,True,True,-0.0030733792,0,-0.93078661,22,0,0.55,2.26869509,0.72684199,1.9642241,1.65514686,6,0.222335142,0,0,-0.389974175,27,47,0.0218929544,-0.0530555542,unshielded,,0.025,0
+multiple_012,Shielded,1408071,49,target contact,collision,True,True,-0.0030733792,0,-0.93078661,22,0,0.55,2.26869509,0.72684199,1.9642241,1.65514686,6,0.222335142,0,0,-0.389974175,27,47,0.0218929544,-0.0530555542,candidate,,0.025,0
+multiple_012,B60,1408071,150,time_limit,time_limit,True,False,1.14069841,0.198908651,0.597218335,0,0,0,1.7744662,0.564316816,0.355214197,0.370400227,2,1.37765948,0,0,,,,1.10334138,1.13219331,unshielded,,0.025,0.0198908651
+multiple_012,Hybrid_080000,1408071,46,target contact,collision,True,True,-0.00364629541,0,-0.363222912,4,0,0.1,2.21917739,0.726050665,1.9642241,1.72611842,7,0.220931285,4,0,-0.433803775,25,44,0.0205912134,-0.0522348087,classical_fallbacks,lidar,0.025,0
+multiple_014,Classical,1408073,63,target contact,collision,True,True,-0.0142540186,0,-0.530446708,29,0,0.725,1.36064118,0.821622959,0.847393326,1.45537998,7,0.203925712,0,0,-0.19264734,34,61,0.00367101332,-0.0489706464,unshielded,,0.025,0
+multiple_014,Shielded,1408073,63,target contact,collision,True,True,-0.0142540186,0,-0.530446708,29,0,0.725,1.36064118,0.821622959,0.847393326,1.45537998,7,0.203925712,0,0,-0.19264734,34,61,0.00367101332,-0.0489706464,candidate,,0.025,0
+multiple_014,B60,1408073,105,target contact,collision,True,True,-0.00319762204,0.194897461,-1.41332468,0,0,0,1.52674679,0.848118897,0.847393326,1.45537998,6,0.208223457,0,0,0.0891196254,82,104,0.00594909021,-0.0147604022,unshielded,,0.025,0.0194897461
+multiple_014,Hybrid_080000,1408073,61,target contact,collision,True,True,-0.0105080149,0,0.201584458,8,0,0.2,1.35636428,0.830379437,0.847393326,1.45537998,6,0.201864282,8,0,-0.14339151,32,59,0.000594332988,-0.0305329851,classical_fallbacks,lidar,0.025,0
+multiple_026,Classical,1408085,62,target contact,collision,True,True,-0.00357211734,0,-1.5,23,0,0.575,2.56978683,0.885487902,2.50790537,0.979679801,7,0.214738599,0,0,-0.100603477,39,60,0.0144605553,-0.036287908,unshielded,,0.025,0
+multiple_026,Shielded,1408085,62,target contact,collision,True,True,-0.00357211734,0,-1.5,23,0,0.575,2.56978683,0.885487902,2.50790537,0.979679801,7,0.214738599,0,0,-0.100603477,39,60,0.0144605553,-0.036287908,candidate,,0.025,0
+multiple_026,B60,1408085,150,time_limit,time_limit,True,False,2.38649081,0.187260461,-1.44660375,0,0,0,2.36813383,0.437309042,2.50790537,0.979679801,1,1.39457044,0,0,,,,2.36333746,2.38649081,unshielded,,0.025,0.0187260461
+multiple_026,Hybrid_080000,1408085,58,target contact,collision,True,True,-0.0132213268,0,-0.508899853,5,0,0.125,2.54939543,0.849355615,2.50790537,0.979679801,7,0.208986145,5,0,-0.153900977,37,56,0.00842801671,-0.0544573756,classical_fallbacks,lidar,0.025,0
+
+Failure ticks scenario,B60,Classical,Hybrid_080000,Shielded,ticks_earlier_than_classical
+empty_004,140,,,,
+empty_009,103,,,,
+empty_016,,58,53,58,5
+empty_027,125,49,45,49,4
+multiple_002,69,,,,
+multiple_012,,49,46,49,3
+multiple_014,105,63,61,63,2
+multiple_026,,62,58,62,4
+single_008,144,,,,
+
+Last 10 steps of each hybrid failure scenario,step,pre_distance,target_gap,nominal_v,candidate_v,executed_v,residual_v,nearest_hit,matching_beams,candidate_guard_margin,executed_static_min,executed_moving_min,mode,rejection,nominal_rejection,target_move,follower_move
+empty_016,44,0.657050657,0.183251474,0,0,0,-0.922394574,0.407272736,5,0.107272756,0.207050657,0.136483925,candidate,,,0.025,0
+empty_016,45,0.633251474,0.159715348,0,0,0,-0.703758538,0.386077037,4,0.0860770464,0.183251474,0.113604746,candidate,,,0.025,0
+empty_016,46,0.609715348,0.134781678,0,0.0373265624,0.0373265684,0.373265624,0.361437858,5,0.0564106859,0.155884449,0.0867626629,candidate,,,0.025,0.00373265684
+empty_016,47,0.584781678,0.111844831,0,0,0,-0.322072804,0.335555958,5,0.0355559409,0.134781678,0.0672319878,candidate,,,0.025,0
+empty_016,48,0.561844831,0.0873985571,0,0.0775179148,0.0775179148,0.775179148,0.312179971,5,0.00619722341,0.109390034,0.0421510933,candidate,,,0.025,0.00775179148
+empty_016,49,0.537398557,0.065158382,0,0.0915451407,0,0.915451407,0.289249254,6,-0.015593957,0.0873985571,0.0222958156,classical_fallbacks,lidar,,0.025,0
+empty_016,50,0.515158382,0.0434307916,0,0.0972995281,0,0.972995281,0.26540539,5,-0.0397178946,0.065158382,0.00184565549,classical_fallbacks,lidar,,0.025,0
+empty_016,51,0.493430792,0.0222958156,0,0.0974401712,0,0.974401712,0.243764691,6,-0.0596091931,0.0434307916,-0.017813718,classical_fallbacks,lidar,,0.025,0
+empty_016,52,0.472295816,0.00184565549,0,0.0986950636,0,0.986950636,0.22247241,7,-0.0809239371,0.0222958156,-0.0365610725,classical_fallbacks,lidar,,0.025,0
+empty_016,53,0.451845655,-0.017813718,0,0.0980779171,0,0.980779171,0.202892436,6,-0.0989812713,0.00184565549,-0.0542587577,classical_fallbacks,lidar,,0.025,0
+empty_027,36,0.672976302,0.19807134,0,0,0,-0.98947072,0.426563066,4,0.126563054,0.222976302,0.148456145,candidate,,,0.025,0
+empty_027,37,0.64807134,0.173225322,0,0,0,-0.988549292,0.398761181,5,0.0987612128,0.19807134,0.123784308,candidate,,,0.025,0
+empty_027,38,0.623225322,0.148456145,0,0,0,-0.935606062,0.376634121,4,0.0766341209,0.173225322,0.0992334591,candidate,,,0.025,0
+empty_027,39,0.598456145,0.123784308,0,0,0,-0.0671979785,0.34890048,5,0.0489004672,0.148456145,0.0748310855,candidate,,,0.025,0
+empty_027,40,0.573784308,0.0988345474,0,0.0125985622,0.0125985682,0.125985622,0.326980084,6,0.0254796107,0.123180609,0.0498943472,candidate,,,0.025,0.00125985682
+empty_027,41,0.548834547,0.0744201558,0,0.0521582842,0,0.521582842,0.300074431,5,-0.00390464424,0.0988345474,0.0261642,classical_fallbacks,lidar,,0.025,0
+empty_027,42,0.524420156,0.05018415,0,0.0955542564,0,0.955542564,0.274738161,5,-0.0303022085,0.0744201558,0.00240508909,classical_fallbacks,lidar,,0.025,0
+empty_027,43,0.50018415,0.0261642,0,0.0967339635,0,0.967339635,0.25118472,6,-0.0521716004,0.05018415,-0.0210395517,classical_fallbacks,lidar,,0.025,0
+empty_027,44,0.4761642,0.00240508909,0,0.0988458872,0,0.988458872,0.226404538,7,-0.0770003506,0.0261642,-0.0441050443,classical_fallbacks,lidar,,0.025,0
+empty_027,45,0.452405089,-0.0210395517,0,0.0982961893,0,0.982961893,0.203658373,6,-0.0997056651,0.00240508909,-0.0667128836,classical_fallbacks,lidar,,0.025,0
+multiple_012,37,0.699365283,0.223452758,0,0.034594202,0.034594202,0.34594202,0.450206174,4,0.14312304,0.244264781,0.171930528,candidate,,,0.025,0.0034594202
+multiple_012,38,0.673452758,0.19885744,0,0.00887857676,0.00887857676,0.0887857676,0.426965995,4,0.12522035,0.222330815,0.149691674,candidate,,,0.025,0.000887857676
+multiple_012,39,0.64885744,0.172193746,0,0.0607315063,0.0607315063,0.607315063,0.399247556,5,0.0901423172,0.192259142,0.119909988,candidate,,,0.025,0.00607315063
+multiple_012,40,0.622193746,0.144904706,0,0.0894276619,0.0894276559,0.894276619,0.372952339,5,0.0607808137,0.165132895,0.093102889,candidate,,,0.025,0.00894276559
+multiple_012,41,0.594904706,0.118349628,0,0.0968454838,0.0968454838,0.968454838,0.345579174,5,0.037847685,0.140693751,0.0689249325,candidate,,,0.025,0.00968454838
+multiple_012,42,0.568349628,0.0930380525,0,0.0939669371,0.0939669371,0.939669371,0.321063915,5,0.0137121187,0.116984663,0.046485054,candidate,,,0.025,0.00939669371
+multiple_012,43,0.543038052,0.068936418,0,0.0976562023,0,0.976562023,0.293630657,5,-0.01152802,0.0930380525,0.0205912134,classical_fallbacks,lidar,,0.025,0
+multiple_012,44,0.518936418,0.0447864823,0,0.0956960201,0,0.956960201,0.269578372,6,-0.033755924,0.068936418,-0.00364629541,classical_fallbacks,lidar,,0.025,0
+multiple_012,45,0.494786482,0.0205912134,0,0.0977034807,0,0.977034807,0.245191778,6,-0.0581918352,0.0447864823,-0.0279227901,classical_fallbacks,lidar,,0.025,0
+multiple_012,46,0.470591213,-0.00364629541,0,0.0980100632,0,0.980100632,0.220931285,7,-0.0807466544,0.0205912134,-0.0522348087,classical_fallbacks,lidar,,0.025,0
+multiple_014,52,0.573406488,0.107449336,0,0.0951975942,0.0951975882,0.951975942,0.323597182,5,0.0185501123,0.123078275,0.0826165873,candidate,,,0.025,0.00951975882
+multiple_014,53,0.557449336,0.0938078479,0,0.093080759,0.0930807531,0.93080759,0.307596288,5,0.00432941832,0.108806501,0.0718204605,candidate,,,0.025,0.00930807531
+multiple_014,54,0.543807848,0.0791516814,0,0.0907237768,0,0.907237768,0.295126606,5,-0.00648113651,0.0938078479,0.0510111367,classical_fallbacks,lidar,,0.025,0
+multiple_014,55,0.529151681,0.0648733588,0,0.0923745751,0,0.923745751,0.279445164,5,-0.0221823565,0.0791516814,0.0376062808,classical_fallbacks,lidar,,0.025,0
+multiple_014,56,0.514873359,0.0510111367,0,0.0941393495,0,0.941393495,0.267006256,6,-0.0341482208,0.0648733588,0.0247031224,classical_fallbacks,lidar,,0.025,0
+multiple_014,57,0.501011137,0.0376062808,0,0.0951000929,0,0.951000929,0.252437825,6,-0.0476742428,0.0510111367,0.0123490386,classical_fallbacks,lidar,,0.025,0
+multiple_014,58,0.487606281,0.0247031224,0,0.0947573423,0,0.947573423,0.238224502,6,-0.0618797155,0.0376062808,0.000594332988,classical_fallbacks,lidar,,0.025,0
+multiple_014,59,0.474703122,0.0123490386,0,0.0911918759,0,0.911918759,0.225066933,6,-0.0750308488,0.0247031224,-0.0105080149,classical_fallbacks,lidar,,0.025,0
+multiple_014,60,0.462349039,0.000594332988,0,0.0922280312,0,0.922280312,0.213574263,6,-0.086515474,0.0123490386,-0.0209027588,classical_fallbacks,lidar,,0.025,0
+multiple_014,61,0.450594333,-0.0105080149,0,0.0926078796,0,0.926078796,0.201864282,6,-0.0973350745,0.000594332988,-0.0305329851,classical_fallbacks,lidar,,0.025,0
+multiple_026,49,0.671461659,0.196984781,0,0,0,-0.909352183,0.42176797,5,0.12176798,0.221461659,0.148523264,candidate,,,0.025,0
+multiple_026,50,0.646984781,0.17266227,0,0,0,-0.593553722,0.399854194,4,0.0998541832,0.196984781,0.12460115,candidate,,,0.025,0
+multiple_026,51,0.62266227,0.148523264,0,0,0,-0.168960929,0.374262813,5,0.0742628098,0.17266227,0.100934372,candidate,,,0.025,0
+multiple_026,52,0.598523264,0.12460115,0,0,0,-0.430713892,0.349387657,5,0.0493876457,0.148523264,0.0775673914,candidate,,,0.025,0
+multiple_026,53,0.57460115,0.0998089324,0,0.0358484864,0.0358484924,0.358484864,0.327541155,5,0.0237890105,0.122991747,0.0524578699,candidate,,,0.025,0.00358484924
+multiple_026,54,0.549808932,0.0763864026,0,0.0245222688,0,0.245222688,0.301091756,5,-0.000823369994,0.0998089324,0.0306314827,classical_fallbacks,lidar,,0.025,0
+multiple_026,55,0.526386403,0.0533074571,0,0.0948231459,0,0.948231459,0.276484028,5,-0.0285200894,0.0763864026,0.00842801671,classical_fallbacks,lidar,,0.025,0
+multiple_026,56,0.503307457,0.0306314827,0,0.0855743408,0,0.855743408,0.254795355,6,-0.0497237126,0.0533074571,-0.0132213268,classical_fallbacks,lidar,,0.025,0
+multiple_026,57,0.480631483,0.00842801671,0,0.094879818,0,0.94879818,0.23099284,6,-0.0722873143,0.0306314827,-0.0342206561,classical_fallbacks,lidar,,0.025,0
+multiple_026,58,0.458428017,-0.0132213268,0,0.0987171769,0,0.987171769,0.208986145,7,-0.0926914305,0.00842801671,-0.0544573756,classical_fallbacks,lidar,,0.025,0
+
+Diagnostic files ['experimental_report.txt', 'failure_comparison.csv', 'failure_summary.csv', 'safety_prediction_errors.csv', 'step_diagnostics.csv'] plots ['empty_004_paths.png', 'empty_004_safety.png', 'empty_009_paths.png', 'empty_009_safety.png', 'empty_016_paths.png', 'empty_016_safety.png', 'empty_027_paths.png', 'empty_027_safety.png', 'multiple_002_paths.png', 'multiple_002_safety.png', 'multiple_012_paths.png', 'multiple_012_safety.png', 'multiple_014_paths.png', 'multiple_014_safety.png', 'multiple_026_paths.png', 'multiple_026_safety.png', 'single_008_paths.png', 'single_008_safety.png']

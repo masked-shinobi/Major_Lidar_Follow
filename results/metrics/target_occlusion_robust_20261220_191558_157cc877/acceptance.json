@@ -1,0 +1,22 @@
+{
+  "smoke": false,
+  "promoted": false,
+  "trained": false,
+  "diagnostic_pass": true,
+  "historical_regressions": [],
+  "status": "inconclusive",
+  "accepted": false,
+  "safety_pass": true,
+  "matched": true,
+  "margins_met": {
+    "horizon_following_pct": false,
+    "mae": true,
+    "min_clearance": true,
+    "first_reacquired": true,
+    "first_stable": true,
+    "confirmation_cost_s": true,
+    "stable_cost_s": true
+  },
+  "demonstrated_harm": [],
+  "simulation_research_only": "V5_search"
+}

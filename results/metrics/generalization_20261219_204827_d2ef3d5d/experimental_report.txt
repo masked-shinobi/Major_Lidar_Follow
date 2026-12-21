@@ -1,0 +1,1177 @@
+Lesson 14H FAILURE - stop D:\MAJOR PROJECT\results\metrics\generalization_20261219_204827_d2ef3d5d D:\MAJOR PROJECT\results\plots\generalization_20261219_204827_d2ef3d5d ae269955b4a05e6cafc9ac03fa60e9265e52692aa0107d731245296aca56be48
+{
+  "run": "generalization_20261219_204827_d2ef3d5d",
+  "previous": "hybrid_residual_20261219_201427_d44b5d48",
+  "design": {
+    "seed": 1408000,
+    "count": 30,
+    "radius_min": 0.25,
+    "radius_max": 0.45,
+    "distance_min": 1.5,
+    "distance_max": 3.0,
+    "multiple": 3,
+    "attempts": 5000
+  },
+  "bootstrap_seed": 149977,
+  "draws": 5000,
+  "fixed_seed": 42,
+  "device": "cpu",
+  "threads": 2,
+  "horizon": 150,
+  "low_speed": 0.05,
+  "reward": {
+    "tracking_weight": 2.0,
+    "tracking_decay": 2.0,
+    "following_bonus": 1.0,
+    "following_tolerance": 0.2,
+    "heading_weight": 0.2,
+    "linear_change_weight": 0.2,
+    "angular_change_weight": 0.3,
+    "obstacle_weight": 3.0,
+    "obstacle_margin": 0.5,
+    "boundary_weight": 2.0,
+    "boundary_margin": 0.5,
+    "physical_penalty": 250.0,
+    "target_loss_penalty": 250.0
+  },
+  "shield": {
+    "linear": 0.1,
+    "angular": 0.3,
+    "shield": true,
+    "ticks": 3,
+    "margin": 0.025,
+    "radius": 0.2,
+    "controller": {
+      "desired_distance": 1.0,
+      "distance_gain": 1.0,
+      "heading_gain": 2.8,
+      "angular_damping": 0.12,
+      "corridor_half_width": 0.34,
+      "stop_distance": 0.3,
+      "slow_distance": 0.85,
+      "lookahead": 0.76,
+      "reaction_time": 0.2,
+      "heading_samples": 36,
+      "preferred_turn": -1
+    }
+  },
+  "tolerance": 1e-06,
+  "policies": [
+    "Classical",
+    "Shielded",
+    "B60",
+    "Hybrid_080000"
+  ],
+  "models": {
+    "B60": {
+      "path": "D:\\MAJOR PROJECT\\models\\sac_v4_ablation_20261219_150558_06664e77\\B\\step_060000.zip",
+      "sha256": "db4cd34c76c5bc575a3ea732b753473e46aed55c0721fd59cfe482fd06ea7413"
+    },
+    "Hybrid_080000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_080000.zip",
+      "sha256": "92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc"
+    }
+  },
+  "versions": {
+    "ir-sim": "2.12.1",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "torch": "2.15.0+cpu",
+    "PyYAML": "6.0.4"
+  }
+} {
+  "passed": false,
+  "groups": {
+    "overall": {
+      "passed": false,
+      "checks": {
+        "no_physical": false,
+        "completion": true,
+        "following": true,
+        "mae": true,
+        "gain": true
+      },
+      "following_delta": 28.43345264093915,
+      "mae_delta": -0.05426390599856762,
+      "failures": [
+        "empty_016",
+        "empty_027",
+        "multiple_012",
+        "multiple_014",
+        "multiple_026"
+      ]
+    },
+    "empty": {
+      "passed": false,
+      "checks": {
+        "no_physical": false,
+        "completion": true,
+        "following": true,
+        "mae": true,
+        "gain": true
+      },
+      "following_delta": 25.349232609981755,
+      "mae_delta": -0.045512301029042246,
+      "failures": [
+        "empty_016",
+        "empty_027"
+      ]
+    },
+    "multiple": {
+      "passed": false,
+      "checks": {
+        "no_physical": false,
+        "completion": true,
+        "following": true,
+        "mae": true,
+        "gain": true
+      },
+      "following_delta": 20.884458646169,
+      "mae_delta": -0.04546342648248508,
+      "failures": [
+        "multiple_012",
+        "multiple_014",
+        "multiple_026"
+      ]
+    },
+    "single": {
+      "passed": true,
+      "checks": {
+        "no_physical": true,
+        "completion": true,
+        "following": true,
+        "mae": true,
+        "gain": true
+      },
+      "following_delta": 39.06666666666667,
+      "mae_delta": -0.07181599048417536,
+      "failures": []
+    }
+  },
+  "tolerance": 1e-06,
+  "scope": "Overall development gate. Category checks are diagnostic. No automatic promotion."
+}
+Protected 299 changed [] world changes [] integrity True
+Equal scenario means and sample SD. SI units. Completion and failure fractions. Following within 0.2 m of 1 m and intervention rates in percent. Blank = inapplicable. Clearance includes reset. Worst gaps are minima across scenes.
+Actual steps for MAE and following. Horizon following gives zero credit for missing steps. Early exits change observed duration. Inference microseconds include nominal computation for wrappers, exclude filter and physics. step_us includes simulator. Proposed normalized L2 and absolute applied physical components.
+Uniform headings, 1.5 to 3 m separation, target 0.25 m/s and 0.2 rad/s. Static circles near start midpoint. Geometry rejection only. Paired left minus right, stratified scene bootstrap, percentile 95% intervals. Fixed policies and seed-independent scenes only. No training seed inference or proof of safety. Zero-width intervals may reflect no observed events.
+Overall gate: no hybrid collision or boundary events, no completion degradation, strict following or MAE gain vs Shielded without other regression. Category gates diagnostic. Keep this set for reference. Use different seeds for training and a new held-out final set. No automatic tuning.
+Fixed checks policy,scenario,category,seed,steps,collision,target_collision,follower_obstacle_collision,target_obstacle_collision,robot_to_robot_collision,boundary_violation,follower_boundary_violation,target_boundary_violation,target_lost,unsafe,reason,completed,following_pct,mae,min_obstacle,min_boundary,mean_dw,mean_dv,mean_abs_w,mean_v,mean_abs_w_cmd,mean_v_cmd,low_translation_pct,common_reward,discounted_return,step_us,inference_us,physical_collision,horizon_following_pct,interventions,interventions_pct,classical_fallbacks,classical_fallbacks_pct,emergency_stops,emergency_stops_pct,proposed_norm,applied_v_abs,applied_w_abs
+Classical,5,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.25682377,,1.8,0.0012436389,0.0070031539,0.1311771,0.24563709,0.1311771,0.24563709,0,271.98787,118.20323,2644.1093,334.654,False,57.333333,,,,,,,,,
+Shielded,5,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.25682377,,1.8,0.0012436389,0.0070031539,0.1311771,0.24563709,0.1311771,0.24563709,0,271.98787,118.20323,2670.7727,303.60533,False,57.333333,0,0,0,0,0,0,0,0,0
+B60,5,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36,0.39332671,,1.8,0.48490481,0.06317303,0.61981407,0.41889544,0.61981407,0.41889544,0,156.47352,55.059668,2775.9227,733.086,False,36,,,,,,,,,
+Hybrid_080000,5,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,79.333333,0.18598273,,1.7394065,0.0061018473,0.0069483109,0.14819957,0.259541,0.14819957,0.259541,0,336.34342,152.31233,3643.72,1115.5967,False,79.333333,0,0,0,0,0,0,1.0793616,0.088492149,0.13752625
+Classical,6,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,37.333333,0.4434129,0.16442605,1.0375411,0.068328001,0.010766495,0.25832579,0.30138562,0.25832579,0.30138562,0,124.80227,15.68492,2354.574,307.17467,False,37.333333,,,,,,,,,
+Shielded,6,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,37.333333,0.4434129,0.16442605,1.0375411,0.068328001,0.010766495,0.25832579,0.30138562,0.25832579,0.30138562,0,124.80227,15.68492,2897.1073,321.78467,False,37.333333,0,0,0,0,0,0,0,0,0
+B60,6,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,22,1.031612,0.37826394,1.3741967,0.40072031,0.032531231,0.85998654,0.43554531,0.85998654,0.43554531,2.6666667,63.314211,4.5211929,3297.5653,836.44267,False,22,,,,,,,,,
+Hybrid_080000,6,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,63.333333,0.3399442,0.18105632,1.0646137,0.076142756,0.011041335,0.28102342,0.30593217,0.28102342,0.30593217,0,199.83454,49.757254,3832.9627,1123.7147,False,63.333333,0,0,0,0,0,0,1.1217832,0.079122162,0.16051394
+Classical,7,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,37.333333,0.44342217,0.16442605,1.0375411,0.068327993,0.010766501,0.25832559,0.30138455,0.25832559,0.30138455,0,106.66899,5.1521826,2578.1287,298.45733,False,37.333333,,,,,,,,,
+Shielded,7,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,37.333333,0.44342217,0.16442605,1.0375411,0.068327993,0.010766501,0.25832559,0.30138455,0.25832559,0.30138455,0,106.66899,5.1521826,3077.2353,331.04933,False,37.333333,0,0,0,0,0,0,0,0,0
+B60,7,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,10,1.5682627,0.36705775,1.2190429,0.55442179,0.063736787,0.90452241,0.45301325,0.90452241,0.45301325,4,-16.991724,-24.958197,3418.6667,812.95933,False,10,,,,,,,,,
+Hybrid_080000,7,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,64,0.33208385,0.18442335,1.0607973,0.092934257,0.0088901859,0.27098595,0.30512936,0.27098595,0.30512936,0,193.56071,46.98734,3898.9533,1109.4513,False,64,0,0,0,0,0,0,1.1355805,0.078904731,0.16954112
+
+Summary category,policy,n,failures,worst_obstacle,worst_boundary,following_pct,following_pct_sd,mae,mae_sd,completed,completed_sd,physical_collision,physical_collision_sd,boundary_violation,boundary_violation_sd,target_lost,target_lost_sd,steps,steps_sd,horizon_following_pct,horizon_following_pct_sd,min_obstacle,min_obstacle_sd,min_boundary,min_boundary_sd,mean_dv,mean_dv_sd,mean_dw,mean_dw_sd,mean_v,mean_v_sd,mean_abs_w,mean_abs_w_sd,low_translation_pct,low_translation_pct_sd,common_reward,common_reward_sd,discounted_return,discounted_return_sd,interventions_pct,interventions_pct_sd,classical_fallbacks_pct,classical_fallbacks_pct_sd,emergency_stops_pct,emergency_stops_pct_sd,proposed_norm,proposed_norm_sd,applied_v_abs,applied_v_abs_sd,applied_w_abs,applied_w_abs_sd,inference_us,inference_us_sd,step_us,step_us_sd
+overall,B60,90,6,0.14472955,0.1639848,8.1491645,13.857482,1.2409489,0.59593024,0.93333333,0.25084128,0.066666667,0.25084128,0,0,0,0,147.62222,11.141155,7.7777778,13.10364,1.0094917,0.74169415,1.960841,0.91974879,0.060343748,0.018940372,0.23280682,0.13105693,0.36786929,0.059146928,0.86440364,0.22842088,5.3703704,8.2859996,-0.7721271,74.5329,0.90194634,34.496043,,,,,,,,,,,,,851.06813,100.93662,3368.4236,370.5705
+overall,Classical,90,5,0.31142451,0.45048714,43.278673,18.993532,0.35089194,0.13774005,0.94444444,0.23034469,0.055555556,0.23034469,0,0,0,0,144.78889,21.654848,42.392593,20.148734,1.0891023,0.62572113,1.788197,0.74599342,0.0081747939,0.0034911761,0.06160534,0.089521527,0.23025235,0.054218484,0.28509342,0.13555943,11.169042,17.047338,214.23593,109.24389,93.103788,54.904678,,,,,,,,,,,,,331.22786,32.070243,2733.717,270.78467
+overall,Hybrid_080000,90,5,0.3217954,0.44004321,71.712126,15.663836,0.29662803,0.15039625,0.94444444,0.23034469,0.055555556,0.23034469,0,0,0,0,144.58889,22.485898,70.874074,18.422329,1.0782678,0.62318402,1.7439616,0.74050085,0.0098164337,0.0055636849,0.0782418,0.090487348,0.24777296,0.04790445,0.30751608,0.14752792,4.8214511,9.179681,280.21197,124.19559,120.699,63.56067,0.67751299,2.5814196,0.67751299,2.5814196,0,0,1.0495654,0.034947358,0.080555031,0.012808508,0.11243673,0.0273313,1205.0336,129.63225,4090.2988,423.46518
+overall,Shielded,90,5,0.31142451,0.45048714,43.278673,18.993532,0.35089194,0.13774005,0.94444444,0.23034469,0.055555556,0.23034469,0,0,0,0,144.78889,21.654848,42.392593,20.148734,1.0891023,0.62572113,1.788197,0.74599342,0.0081747939,0.0034911761,0.06160534,0.089521527,0.23025235,0.054218484,0.28509342,0.13555943,11.169042,17.047338,214.23593,109.24389,93.103788,54.904678,0,0,0,0,0,0,0,0,0,0,0,0,346.43106,34.607824,3090.7485,326.79337
+empty,B60,30,3,,0.47653341,10.555614,16.821626,1.1168708,0.56184623,0.9,0.30512858,0.1,0.30512858,0,0,0,0,147.26667,9.666627,9.9111111,15.169776,,,2.086908,0.88189859,0.053776624,0.014798077,0.19875178,0.13810516,0.39114793,0.043437968,0.8771135,0.25923223,0.68888889,1.3839068,13.473146,70.97091,8.7857609,29.368487,,,,,,,,,,,,,871.84019,76.062126,3306.4426,273.48287
+empty,Classical,30,2,,0.55548846,43.609258,19.805092,0.37278281,0.1429163,0.93333333,0.25370813,0.066666667,0.25370813,0,0,0,0,143.56667,24.511339,42.555556,21.207303,,,1.9409828,0.76700594,0.0086468149,0.0040088784,0.081683674,0.11139129,0.22402684,0.061949465,0.31127875,0.16742684,15.348956,19.563903,209.4069,120.20781,91.345235,61.578088,,,,,,,,,,,,,339.88772,31.902382,2675.79,242.80027
+empty,Hybrid_080000,30,2,,0.53575161,68.958491,17.190504,0.32727051,0.15319012,0.93333333,0.25370813,0.066666667,0.25370813,0,0,0,0,143.26667,25.646043,67.888889,20.288406,,,1.8918729,0.76548823,0.010496053,0.0057664654,0.10236707,0.11272033,0.24515444,0.0546218,0.34604802,0.17529489,5.872956,9.8318179,266.25049,135.61737,112.61104,70.727068,1.0181691,3.1147944,1.0181691,3.1147944,0,0,1.0587893,0.040304067,0.07805681,0.012920498,0.11910181,0.029854653,1246.1611,90.876202,4092.7298,284.2409
+empty,Shielded,30,2,,0.55548846,43.609258,19.805092,0.37278281,0.1429163,0.93333333,0.25370813,0.066666667,0.25370813,0,0,0,0,143.56667,24.511339,42.555556,21.207303,,,1.9409828,0.76700594,0.0086468149,0.0040088784,0.081683674,0.11139129,0.22402684,0.061949465,0.31127875,0.16742684,15.348956,19.563903,209.4069,120.20781,91.345235,61.578088,0,0,0,0,0,0,0,0,0,0,0,0,350.40153,30.005812,3020.7776,264.12588
+multiple,B60,30,2,0.14472955,0.28610591,6.8400276,13.358261,1.328902,0.62738704,0.93333333,0.25370813,0.066666667,0.25370813,0,0,0,0,145.8,16.667954,6.4222222,13.191758,0.60815725,0.26844399,1.89499,0.61717293,0.067814054,0.0161266,0.25908511,0.12077374,0.33128519,0.071942301,0.86281362,0.17333238,11.066667,10.852688,-18.947962,87.523291,-6.6272172,45.019799,,,,,,,,,,,,,845.66951,98.760115,3492.4273,363.90668
+multiple,Classical,30,3,0.31142451,0.45048714,46.20454,19.285029,0.37273426,0.16891855,0.9,0.30512858,0.1,0.30512858,0,0,0,0,140.8,28.14666,44.6,21.499603,0.74310637,0.37346021,1.8192472,0.61887546,0.0086387238,0.0043690694,0.071160429,0.092710718,0.22578703,0.061273851,0.31375699,0.13887839,14.913725,19.56873,198.52226,141.47684,83.702617,69.419253,,,,,,,,,,,,,330.94535,32.046242,2862.6938,272.36151
+multiple,Hybrid_080000,30,3,0.3217954,0.44004321,67.088999,17.652948,0.32727083,0.18279385,0.9,0.30512858,0.1,0.30512858,0,0,0,0,140.5,29.062062,65.644444,21.51769,0.73577217,0.36839065,1.7752579,0.62120332,0.01086988,0.0072602681,0.091125932,0.091397603,0.24539472,0.052865413,0.33398654,0.15722997,7.4580639,11.289764,250.38251,158.50887,104.47526,77.84239,1.0143699,3.1680465,1.0143699,3.1680465,0,0,1.0444198,0.03742247,0.075942908,0.014571321,0.11498067,0.024647157,1189.8493,126.96731,4183.6651,436.6373
+multiple,Shielded,30,3,0.31142451,0.45048714,46.20454,19.285029,0.37273426,0.16891855,0.9,0.30512858,0.1,0.30512858,0,0,0,0,140.8,28.14666,44.6,21.499603,0.74310637,0.37346021,1.8192472,0.61887546,0.0086387238,0.0043690694,0.071160429,0.092710718,0.22578703,0.061273851,0.31375699,0.13887839,14.913725,19.56873,198.52226,141.47684,83.702617,69.419253,0,0,0,0,0,0,0,0,0,0,0,0,355.71097,38.164772,3293.9697,350.88936
+single,B60,30,1,0.21014539,0.1639848,7.0518519,10.90474,1.277074,0.59609231,0.96666667,0.18257419,0.033333333,0.18257419,0,0,0,0,149.8,1.0954451,7,10.750746,1.4108261,0.84491461,1.9006249,1.1886247,0.059440566,0.022775324,0.24058356,0.13067637,0.38117475,0.03931313,0.85328381,0.25016703,4.3555556,5.8058851,3.1584343,61.511926,0.54729533,25.291048,,,,,,,,,,,,,835.69468,122.50401,3306.4009,436.29842
+single,Classical,30,0,0.55671692,0.5298216,40.022222,17.973572,0.30715875,0.079366474,1,0,0,0,0,0,0,0,150,0,40.022222,17.973572,1.4350983,0.63984357,1.604361,0.82248798,0.007238843,0.00094142433,0.031971918,0.046602604,0.24094318,0.035362266,0.23024452,0.066378279,3.2444444,5.352647,234.77862,38.000063,104.26351,20.423344,,,,,,,,,,,,,322.85051,31.007212,2662.6673,256.8951
+single,Hybrid_080000,30,0,0.54930446,0.50988097,79.088889,7.7201698,0.23534276,0.081903168,1,0,0,0,0,0,0,0,150,0,79.088889,7.7201698,1.4207634,0.64163875,1.564754,0.80876897,0.0080833682,0.0020741358,0.041232399,0.043340784,0.25276973,0.035010112,0.24251369,0.068652299,1.1333333,3.4758058,324.00291,26.727726,145.01071,19.6301,0,0,0,0,0,0,1.0454871,0.024304603,0.087665375,0.0065926835,0.10322771,0.025560793,1179.0904,156.55267,3994.5016,510.26739
+single,Shielded,30,0,0.55671692,0.5298216,40.022222,17.973572,0.30715875,0.079366474,1,0,0,0,0,0,0,0,150,0,40.022222,17.973572,1.4350983,0.63984357,1.604361,0.82248798,0.007238843,0.00094142433,0.031971918,0.046602604,0.24094318,0.035362266,0.23024452,0.066378279,3.2444444,5.352647,234.77862,38.000063,104.26351,20.423344,0,0,0,0,0,0,0,0,0,0,0,0,333.18067,32.121398,2957.4982,262.11709
+
+Early termination category,policy,completed,episodes,mean_steps,following,horizon_following,mae
+empty,B60,False,3,122.66667,45.111697,38.666667,0.37745737
+empty,B60,True,27,150,6.7160494,6.7160494,1.1990278
+empty,Classical,False,2,53.5,24.472203,8.6666667,0.58255081
+empty,Classical,True,28,150,44.97619,44.97619,0.35779938
+empty,Hybrid_080000,False,2,49,23.710692,7.6666667,0.61635527
+empty,Hybrid_080000,True,28,150,72.190476,72.190476,0.3066216
+empty,Shielded,False,2,53.5,24.472203,8.6666667,0.58255081
+empty,Shielded,True,28,150,44.97619,44.97619,0.35779938
+multiple,B60,False,2,87,13.933747,7.6666667,0.61127708
+multiple,B60,True,28,150,6.3333333,6.3333333,1.3801609
+multiple,Classical,False,3,58,26.0454,10,0.63388621
+multiple,Classical,True,27,150,48.444444,48.444444,0.34371738
+multiple,Hybrid_080000,False,3,55,22.667764,8.2222222,0.66076202
+multiple,Hybrid_080000,True,27,150,72.024691,72.024691,0.29021626
+multiple,Shielded,False,3,58,26.0454,10,0.63388621
+multiple,Shielded,True,27,150,48.444444,48.444444,0.34371738
+single,B60,False,1,144,38.888889,37.333333,0.32233264
+single,B60,True,29,150,5.954023,5.954023,1.3099961
+single,Classical,True,30,150,40.022222,40.022222,0.30715875
+single,Hybrid_080000,True,30,150,79.088889,79.088889,0.23534276
+single,Shielded,True,30,150,40.022222,40.022222,0.30715875
+
+Hybrid vs shield category,left,right,metric,n,mean,sd,lower,upper
+overall,Hybrid_080000,Shielded,following_pct,90,28.433453,21.814647,24.28522,32.731797
+overall,Hybrid_080000,Shielded,mae,90,-0.054263906,0.030241992,-0.059654065,-0.04847122
+overall,Hybrid_080000,Shielded,completed,90,0,0,0,0
+overall,Hybrid_080000,Shielded,physical_collision,90,0,0,0,0
+overall,Hybrid_080000,Shielded,boundary_violation,90,0,0,0,0
+overall,Hybrid_080000,Shielded,target_lost,90,0,0,0,0
+overall,Hybrid_080000,Shielded,steps,90,-0.2,0.86375194,-0.38888889,-0.055555556
+overall,Hybrid_080000,Shielded,horizon_following_pct,90,28.481481,21.744407,24.333333,32.763148
+overall,Hybrid_080000,Shielded,min_obstacle,60,-0.010834542,0.021231162,-0.016182456,-0.0057098408
+overall,Hybrid_080000,Shielded,min_boundary,90,-0.044235388,0.044331399,-0.053374283,-0.035522771
+overall,Hybrid_080000,Shielded,mean_dv,90,0.0016416399,0.0024773134,0.0011860418,0.0021633262
+overall,Hybrid_080000,Shielded,mean_dw,90,0.01663646,0.051767557,0.0066931052,0.027507246
+overall,Hybrid_080000,Shielded,mean_v,90,0.017520612,0.013820792,0.015017765,0.02038372
+overall,Hybrid_080000,Shielded,mean_abs_w,90,0.022422665,0.043615713,0.014132672,0.03144403
+overall,Hybrid_080000,Shielded,low_translation_pct,90,-6.3475908,11.11492,-8.7083316,-4.353842
+overall,Hybrid_080000,Shielded,common_reward,90,65.97604,39.880554,58.568101,73.484552
+overall,Hybrid_080000,Shielded,discounted_return,90,27.595214,20.082331,23.928023,31.268263
+overall,Hybrid_080000,Shielded,interventions_pct,90,0.67751299,2.5814196,0.22007515,1.2271373
+overall,Hybrid_080000,Shielded,classical_fallbacks_pct,90,0.67751299,2.5814196,0.22007515,1.2271373
+overall,Hybrid_080000,Shielded,emergency_stops_pct,90,0,0,0,0
+overall,Hybrid_080000,Shielded,proposed_norm,90,1.0495654,0.034947358,1.042705,1.0568265
+overall,Hybrid_080000,Shielded,applied_v_abs,90,0.080555031,0.012808508,0.078129044,0.082785612
+overall,Hybrid_080000,Shielded,applied_w_abs,90,0.11243673,0.0273313,0.10717998,0.11795507
+overall,Hybrid_080000,Shielded,inference_us,90,858.60256,124.24543,833.63507,884.5456
+overall,Hybrid_080000,Shielded,step_us,90,999.55028,433.9293,911.64494,1091.0669
+empty,Hybrid_080000,Shielded,following_pct,30,25.349233,22.192761,17.457836,33.044729
+empty,Hybrid_080000,Shielded,mae,30,-0.045512301,0.033998744,-0.056914209,-0.032908711
+empty,Hybrid_080000,Shielded,completed,30,0,0,0,0
+empty,Hybrid_080000,Shielded,physical_collision,30,0,0,0,0
+empty,Hybrid_080000,Shielded,boundary_violation,30,0,0,0,0
+empty,Hybrid_080000,Shielded,target_lost,30,0,0,0,0
+empty,Hybrid_080000,Shielded,steps,30,-0.3,1.1492126,-0.76666667,0
+empty,Hybrid_080000,Shielded,horizon_following_pct,30,25.333333,22.211108,17.444444,33.044444
+empty,Hybrid_080000,Shielded,min_boundary,30,-0.049109873,0.046273855,-0.066046684,-0.033163972
+empty,Hybrid_080000,Shielded,mean_dv,30,0.0018492376,0.0023589515,0.0011071426,0.0027556149
+empty,Hybrid_080000,Shielded,mean_dw,30,0.020683395,0.082080737,-0.0065503035,0.051952877
+empty,Hybrid_080000,Shielded,mean_v,30,0.021127599,0.015874293,0.016185437,0.027209581
+empty,Hybrid_080000,Shielded,mean_abs_w,30,0.034769273,0.054738379,0.016664841,0.055800256
+empty,Hybrid_080000,Shielded,low_translation_pct,30,-9.4760002,13.312856,-14.550701,-5.2781633
+empty,Hybrid_080000,Shielded,common_reward,30,56.843589,41.528971,42.245639,71.270332
+empty,Hybrid_080000,Shielded,discounted_return,30,21.265802,19.99888,14.085238,28.375736
+empty,Hybrid_080000,Shielded,interventions_pct,30,1.0181691,3.1147944,0,2.1481481
+empty,Hybrid_080000,Shielded,classical_fallbacks_pct,30,1.0181691,3.1147944,0,2.1481481
+empty,Hybrid_080000,Shielded,emergency_stops_pct,30,0,0,0,0
+empty,Hybrid_080000,Shielded,proposed_norm,30,1.0587893,0.040304067,1.0448246,1.0732838
+empty,Hybrid_080000,Shielded,applied_v_abs,30,0.07805681,0.012920498,0.073315319,0.082249985
+empty,Hybrid_080000,Shielded,applied_w_abs,30,0.11910181,0.029854653,0.10838549,0.12968884
+empty,Hybrid_080000,Shielded,inference_us,30,895.75959,77.862683,869.60252,924.5634
+empty,Hybrid_080000,Shielded,step_us,30,1071.9522,253.44614,982.57794,1161.8769
+multiple,Hybrid_080000,Shielded,following_pct,30,20.884459,20.286097,13.842671,28.292391
+multiple,Hybrid_080000,Shielded,mae,30,-0.045463426,0.032298653,-0.056570582,-0.033340164
+multiple,Hybrid_080000,Shielded,completed,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,physical_collision,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,boundary_violation,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,target_lost,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,steps,30,-0.3,0.95231116,-0.7,0
+multiple,Hybrid_080000,Shielded,horizon_following_pct,30,21.044444,20.092265,14.110556,28.400556
+multiple,Hybrid_080000,Shielded,min_obstacle,30,-0.0073342045,0.017562578,-0.013643795,-0.0013478267
+multiple,Hybrid_080000,Shielded,min_boundary,30,-0.043989359,0.052497195,-0.063163816,-0.027024318
+multiple,Hybrid_080000,Shielded,mean_dv,30,0.0022311567,0.0032017636,0.0011580668,0.0034566043
+multiple,Hybrid_080000,Shielded,mean_dw,30,0.019965503,0.027934039,0.010448366,0.030049722
+multiple,Hybrid_080000,Shielded,mean_v,30,0.01960769,0.016303705,0.014506238,0.025941907
+multiple,Hybrid_080000,Shielded,mean_abs_w,30,0.020229548,0.042066146,0.0057266927,0.035201243
+multiple,Hybrid_080000,Shielded,low_translation_pct,30,-7.4556611,12.84129,-12.500597,-3.6222206
+multiple,Hybrid_080000,Shielded,common_reward,30,51.860246,37.255031,38.686247,65.294369
+multiple,Hybrid_080000,Shielded,discounted_return,30,20.772641,19.369855,14.080521,27.970375
+multiple,Hybrid_080000,Shielded,interventions_pct,30,1.0143699,3.1680465,0,2.1785419
+multiple,Hybrid_080000,Shielded,classical_fallbacks_pct,30,1.0143699,3.1680465,0,2.1785419
+multiple,Hybrid_080000,Shielded,emergency_stops_pct,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,proposed_norm,30,1.0444198,0.03742247,1.0303728,1.0574727
+multiple,Hybrid_080000,Shielded,applied_v_abs,30,0.075942908,0.014571321,0.070519833,0.080773868
+multiple,Hybrid_080000,Shielded,applied_w_abs,30,0.11498067,0.024647157,0.10630003,0.12394438
+multiple,Hybrid_080000,Shielded,inference_us,30,834.13831,119.15159,795.16122,876.95731
+multiple,Hybrid_080000,Shielded,step_us,30,889.69533,444.66622,738.02114,1040.4084
+single,Hybrid_080000,Shielded,following_pct,30,39.066667,19.252387,32.2,45.511667
+single,Hybrid_080000,Shielded,mae,30,-0.07181599,0.011386014,-0.075573315,-0.067659011
+single,Hybrid_080000,Shielded,completed,30,0,0,0,0
+single,Hybrid_080000,Shielded,physical_collision,30,0,0,0,0
+single,Hybrid_080000,Shielded,boundary_violation,30,0,0,0,0
+single,Hybrid_080000,Shielded,target_lost,30,0,0,0,0
+single,Hybrid_080000,Shielded,steps,30,0,0,0,0
+single,Hybrid_080000,Shielded,horizon_following_pct,30,39.066667,19.252387,32.2,45.511667
+single,Hybrid_080000,Shielded,min_obstacle,30,-0.014334879,0.024151069,-0.023094992,-0.0059914612
+single,Hybrid_080000,Shielded,min_boundary,30,-0.039606932,0.032974627,-0.05134891,-0.028207789
+single,Hybrid_080000,Shielded,mean_dv,30,0.00084452526,0.0013989821,0.00041961553,0.0013862855
+single,Hybrid_080000,Shielded,mean_dw,30,0.0092604814,0.0249442,0.0011704848,0.01862519
+single,Hybrid_080000,Shielded,mean_v,30,0.011826548,0.0041117947,0.010426602,0.013305687
+single,Hybrid_080000,Shielded,mean_abs_w,30,0.012269175,0.028337547,0.0033907024,0.023171131
+single,Hybrid_080000,Shielded,low_translation_pct,30,-2.1111111,2.6556285,-3.045,-1.2222222
+single,Hybrid_080000,Shielded,common_reward,30,89.224285,30.281141,78.282556,99.254699
+single,Hybrid_080000,Shielded,discounted_return,30,40.7472,13.929557,35.969379,45.45963
+single,Hybrid_080000,Shielded,interventions_pct,30,0,0,0,0
+single,Hybrid_080000,Shielded,classical_fallbacks_pct,30,0,0,0,0
+single,Hybrid_080000,Shielded,emergency_stops_pct,30,0,0,0,0
+single,Hybrid_080000,Shielded,proposed_norm,30,1.0454871,0.024304603,1.0369747,1.0538225
+single,Hybrid_080000,Shielded,applied_v_abs,30,0.087665375,0.0065926835,0.085290647,0.089850825
+single,Hybrid_080000,Shielded,applied_w_abs,30,0.10322771,0.025560793,0.094107134,0.11190927
+single,Hybrid_080000,Shielded,inference_us,30,845.90978,157.80254,790.03545,900.71466
+single,Hybrid_080000,Shielded,step_us,30,1037.0033,544.56276,841.17113,1224.0423
+
+All paired differences category,left,right,metric,n,mean,sd,lower,upper
+overall,Hybrid_080000,B60,following_pct,90,63.562962,22.325263,58.995761,67.791574
+overall,Hybrid_080000,B60,mae,90,-0.94432088,0.58283873,-1.0629517,-0.82852627
+overall,Hybrid_080000,B60,completed,90,0.011111111,0.28022641,-0.044444444,0.066666667
+overall,Hybrid_080000,B60,physical_collision,90,-0.011111111,0.28022641,-0.066666667,0.044444444
+overall,Hybrid_080000,B60,boundary_violation,90,0,0,0,0
+overall,Hybrid_080000,B60,target_lost,90,0,0,0,0
+overall,Hybrid_080000,B60,steps,90,-3.0333333,22.511645,-7.8222222,1.1558333
+overall,Hybrid_080000,B60,horizon_following_pct,90,63.096296,24.095381,58.147963,67.548148
+overall,Hybrid_080000,B60,min_obstacle,60,0.068776086,0.4820538,-0.056788008,0.1843422
+overall,Hybrid_080000,B60,min_boundary,90,-0.21687935,0.69190797,-0.36239647,-0.080248255
+overall,Hybrid_080000,B60,mean_dv,90,-0.050527314,0.018749107,-0.054313503,-0.046837407
+overall,Hybrid_080000,B60,mean_dw,90,-0.15456502,0.15546185,-0.18398946,-0.1247209
+overall,Hybrid_080000,B60,mean_v,90,-0.12009633,0.073288358,-0.13444357,-0.10581453
+overall,Hybrid_080000,B60,mean_abs_w,90,-0.55688756,0.25508121,-0.60892649,-0.50406787
+overall,Hybrid_080000,B60,low_translation_pct,90,-0.54891931,11.612379,-2.714467,1.7266214
+overall,Hybrid_080000,B60,common_reward,90,280.9841,137.50815,252.27425,307.20266
+overall,Hybrid_080000,B60,discounted_return,90,119.79706,70.385613,105.33999,132.90223
+overall,Hybrid_080000,B60,inference_us,90,353.96549,107.62651,332.74959,375.86285
+overall,Hybrid_080000,B60,step_us,90,721.87518,363.92567,648.54597,795.64315
+overall,Hybrid_080000,Shielded,following_pct,90,28.433453,21.814647,24.28522,32.731797
+overall,Hybrid_080000,Shielded,mae,90,-0.054263906,0.030241992,-0.059654065,-0.04847122
+overall,Hybrid_080000,Shielded,completed,90,0,0,0,0
+overall,Hybrid_080000,Shielded,physical_collision,90,0,0,0,0
+overall,Hybrid_080000,Shielded,boundary_violation,90,0,0,0,0
+overall,Hybrid_080000,Shielded,target_lost,90,0,0,0,0
+overall,Hybrid_080000,Shielded,steps,90,-0.2,0.86375194,-0.38888889,-0.055555556
+overall,Hybrid_080000,Shielded,horizon_following_pct,90,28.481481,21.744407,24.333333,32.763148
+overall,Hybrid_080000,Shielded,min_obstacle,60,-0.010834542,0.021231162,-0.016182456,-0.0057098408
+overall,Hybrid_080000,Shielded,min_boundary,90,-0.044235388,0.044331399,-0.053374283,-0.035522771
+overall,Hybrid_080000,Shielded,mean_dv,90,0.0016416399,0.0024773134,0.0011860418,0.0021633262
+overall,Hybrid_080000,Shielded,mean_dw,90,0.01663646,0.051767557,0.0066931052,0.027507246
+overall,Hybrid_080000,Shielded,mean_v,90,0.017520612,0.013820792,0.015017765,0.02038372
+overall,Hybrid_080000,Shielded,mean_abs_w,90,0.022422665,0.043615713,0.014132672,0.03144403
+overall,Hybrid_080000,Shielded,low_translation_pct,90,-6.3475908,11.11492,-8.7083316,-4.353842
+overall,Hybrid_080000,Shielded,common_reward,90,65.97604,39.880554,58.568101,73.484552
+overall,Hybrid_080000,Shielded,discounted_return,90,27.595214,20.082331,23.928023,31.268263
+overall,Hybrid_080000,Shielded,interventions_pct,90,0.67751299,2.5814196,0.22007515,1.2271373
+overall,Hybrid_080000,Shielded,classical_fallbacks_pct,90,0.67751299,2.5814196,0.22007515,1.2271373
+overall,Hybrid_080000,Shielded,emergency_stops_pct,90,0,0,0,0
+overall,Hybrid_080000,Shielded,proposed_norm,90,1.0495654,0.034947358,1.042705,1.0568265
+overall,Hybrid_080000,Shielded,applied_v_abs,90,0.080555031,0.012808508,0.078129044,0.082785612
+overall,Hybrid_080000,Shielded,applied_w_abs,90,0.11243673,0.0273313,0.10717998,0.11795507
+overall,Hybrid_080000,Shielded,inference_us,90,858.60256,124.24543,833.63507,884.5456
+overall,Hybrid_080000,Shielded,step_us,90,999.55028,433.9293,911.64494,1091.0669
+overall,Hybrid_080000,Classical,following_pct,90,28.433453,21.814647,24.28522,32.731797
+overall,Hybrid_080000,Classical,mae,90,-0.054263906,0.030241992,-0.059654065,-0.04847122
+overall,Hybrid_080000,Classical,completed,90,0,0,0,0
+overall,Hybrid_080000,Classical,physical_collision,90,0,0,0,0
+overall,Hybrid_080000,Classical,boundary_violation,90,0,0,0,0
+overall,Hybrid_080000,Classical,target_lost,90,0,0,0,0
+overall,Hybrid_080000,Classical,steps,90,-0.2,0.86375194,-0.38888889,-0.055555556
+overall,Hybrid_080000,Classical,horizon_following_pct,90,28.481481,21.744407,24.333333,32.763148
+overall,Hybrid_080000,Classical,min_obstacle,60,-0.010834542,0.021231162,-0.016182456,-0.0057098408
+overall,Hybrid_080000,Classical,min_boundary,90,-0.044235388,0.044331399,-0.053374283,-0.035522771
+overall,Hybrid_080000,Classical,mean_dv,90,0.0016416399,0.0024773134,0.0011860418,0.0021633262
+overall,Hybrid_080000,Classical,mean_dw,90,0.01663646,0.051767557,0.0066931052,0.027507246
+overall,Hybrid_080000,Classical,mean_v,90,0.017520612,0.013820792,0.015017765,0.02038372
+overall,Hybrid_080000,Classical,mean_abs_w,90,0.022422665,0.043615713,0.014132672,0.03144403
+overall,Hybrid_080000,Classical,low_translation_pct,90,-6.3475908,11.11492,-8.7083316,-4.353842
+overall,Hybrid_080000,Classical,common_reward,90,65.97604,39.880554,58.568101,73.484552
+overall,Hybrid_080000,Classical,discounted_return,90,27.595214,20.082331,23.928023,31.268263
+overall,Hybrid_080000,Classical,inference_us,90,873.80575,118.35169,850.95809,898.57579
+overall,Hybrid_080000,Classical,step_us,90,1356.5818,380.43401,1280.5138,1434.4034
+overall,B60,Shielded,following_pct,90,-35.129509,19.822387,-38.999802,-30.951589
+overall,B60,Shielded,mae,90,0.89005697,0.56973629,0.77654858,1.005953
+overall,B60,Shielded,completed,90,-0.011111111,0.28022641,-0.066666667,0.044444444
+overall,B60,Shielded,physical_collision,90,0.011111111,0.28022641,-0.044444444,0.066666667
+overall,B60,Shielded,boundary_violation,90,0,0,0,0
+overall,B60,Shielded,target_lost,90,0,0,0,0
+overall,B60,Shielded,steps,90,2.8333333,21.757731,-1.2666667,7.4555556
+overall,B60,Shielded,horizon_following_pct,90,-34.614815,21.132063,-38.711296,-30.162963
+overall,B60,Shielded,min_obstacle,60,-0.079610628,0.47792036,-0.19410142,0.044379448
+overall,B60,Shielded,min_boundary,90,0.17264396,0.67295326,0.039842526,0.31498713
+overall,B60,Shielded,mean_dv,90,0.052168954,0.018835985,0.048513665,0.055943046
+overall,B60,Shielded,mean_dw,90,0.17120148,0.16023676,0.13980017,0.20167964
+overall,B60,Shielded,mean_v,90,0.13761694,0.078050813,0.12247015,0.15311572
+overall,B60,Shielded,mean_abs_w,90,0.57931022,0.25093152,0.5272728,0.62950076
+overall,B60,Shielded,low_translation_pct,90,-5.7986715,19.014883,-9.5560951,-2.2504883
+overall,B60,Shielded,common_reward,90,-215.00806,123.80253,-239.14199,-189.27292
+overall,B60,Shielded,discounted_return,90,-92.201842,60.836915,-103.6716,-79.370119
+overall,B60,Shielded,inference_us,90,504.63707,95.106973,486.40768,524.17667
+overall,B60,Shielded,step_us,90,277.6751,377.27549,206.17073,354.97661
+overall,B60,Classical,following_pct,90,-35.129509,19.822387,-38.999802,-30.951589
+overall,B60,Classical,mae,90,0.89005697,0.56973629,0.77654858,1.005953
+overall,B60,Classical,completed,90,-0.011111111,0.28022641,-0.066666667,0.044444444
+overall,B60,Classical,physical_collision,90,0.011111111,0.28022641,-0.044444444,0.066666667
+overall,B60,Classical,boundary_violation,90,0,0,0,0
+overall,B60,Classical,target_lost,90,0,0,0,0
+overall,B60,Classical,steps,90,2.8333333,21.757731,-1.2666667,7.4555556
+overall,B60,Classical,horizon_following_pct,90,-34.614815,21.132063,-38.711296,-30.162963
+overall,B60,Classical,min_obstacle,60,-0.079610628,0.47792036,-0.19410142,0.044379448
+overall,B60,Classical,min_boundary,90,0.17264396,0.67295326,0.039842526,0.31498713
+overall,B60,Classical,mean_dv,90,0.052168954,0.018835985,0.048513665,0.055943046
+overall,B60,Classical,mean_dw,90,0.17120148,0.16023676,0.13980017,0.20167964
+overall,B60,Classical,mean_v,90,0.13761694,0.078050813,0.12247015,0.15311572
+overall,B60,Classical,mean_abs_w,90,0.57931022,0.25093152,0.5272728,0.62950076
+overall,B60,Classical,low_translation_pct,90,-5.7986715,19.014883,-9.5560951,-2.2504883
+overall,B60,Classical,common_reward,90,-215.00806,123.80253,-239.14199,-189.27292
+overall,B60,Classical,discounted_return,90,-92.201842,60.836915,-103.6716,-79.370119
+overall,B60,Classical,inference_us,90,519.84027,92.637023,502.31203,539.09763
+overall,B60,Classical,step_us,90,634.70659,352.43903,566.5549,707.90549
+overall,Shielded,Classical,following_pct,90,0,0,0,0
+overall,Shielded,Classical,mae,90,0,0,0,0
+overall,Shielded,Classical,completed,90,0,0,0,0
+overall,Shielded,Classical,physical_collision,90,0,0,0,0
+overall,Shielded,Classical,boundary_violation,90,0,0,0,0
+overall,Shielded,Classical,target_lost,90,0,0,0,0
+overall,Shielded,Classical,steps,90,0,0,0,0
+overall,Shielded,Classical,horizon_following_pct,90,0,0,0,0
+overall,Shielded,Classical,min_obstacle,60,0,0,0,0
+overall,Shielded,Classical,min_boundary,90,0,0,0,0
+overall,Shielded,Classical,mean_dv,90,0,0,0,0
+overall,Shielded,Classical,mean_dw,90,0,0,0,0
+overall,Shielded,Classical,mean_v,90,0,0,0,0
+overall,Shielded,Classical,mean_abs_w,90,0,0,0,0
+overall,Shielded,Classical,low_translation_pct,90,0,0,0,0
+overall,Shielded,Classical,common_reward,90,0,0,0,0
+overall,Shielded,Classical,discounted_return,90,0,0,0,0
+overall,Shielded,Classical,inference_us,90,15.203196,39.246776,7.3648567,22.845297
+overall,Shielded,Classical,step_us,90,357.0315,322.26514,292.47692,419.58198
+empty,Hybrid_080000,B60,following_pct,30,58.402876,26.477603,48.588864,67.06191
+empty,Hybrid_080000,B60,mae,30,-0.78960029,0.55481906,-0.99433865,-0.60189299
+empty,Hybrid_080000,B60,completed,30,0.033333333,0.31984191,-0.066666667,0.16666667
+empty,Hybrid_080000,B60,physical_collision,30,-0.033333333,0.31984191,-0.16666667,0.066666667
+empty,Hybrid_080000,B60,boundary_violation,30,0,0,0,0
+empty,Hybrid_080000,B60,target_lost,30,0,0,0,0
+empty,Hybrid_080000,B60,steps,30,-4,24.661851,-13.466667,3.4666667
+empty,Hybrid_080000,B60,horizon_following_pct,30,57.977778,28.047843,47.643333,67.088889
+empty,Hybrid_080000,B60,min_boundary,30,-0.19503514,0.70120436,-0.45579835,0.033603347
+empty,Hybrid_080000,B60,mean_dv,30,-0.043280571,0.014867668,-0.048446835,-0.038266757
+empty,Hybrid_080000,B60,mean_dw,30,-0.096384708,0.14939603,-0.148332,-0.043623535
+empty,Hybrid_080000,B60,mean_v,30,-0.1459935,0.053664007,-0.16500111,-0.12690785
+empty,Hybrid_080000,B60,mean_abs_w,30,-0.53106548,0.31458282,-0.64230651,-0.42279757
+empty,Hybrid_080000,B60,low_translation_pct,30,5.1840671,9.9643192,2.0061321,8.9362683
+empty,Hybrid_080000,B60,common_reward,30,252.77734,143.9471,199.86356,299.64558
+empty,Hybrid_080000,B60,discounted_return,30,103.82528,76.112071,75.493405,128.16094
+empty,Hybrid_080000,B60,inference_us,30,374.32093,82.402436,346.96066,403.09319
+empty,Hybrid_080000,B60,step_us,30,786.28716,273.70932,693.79584,881.34887
+empty,Hybrid_080000,Shielded,following_pct,30,25.349233,22.192761,17.457836,33.044729
+empty,Hybrid_080000,Shielded,mae,30,-0.045512301,0.033998744,-0.056914209,-0.032908711
+empty,Hybrid_080000,Shielded,completed,30,0,0,0,0
+empty,Hybrid_080000,Shielded,physical_collision,30,0,0,0,0
+empty,Hybrid_080000,Shielded,boundary_violation,30,0,0,0,0
+empty,Hybrid_080000,Shielded,target_lost,30,0,0,0,0
+empty,Hybrid_080000,Shielded,steps,30,-0.3,1.1492126,-0.76666667,0
+empty,Hybrid_080000,Shielded,horizon_following_pct,30,25.333333,22.211108,17.444444,33.044444
+empty,Hybrid_080000,Shielded,min_boundary,30,-0.049109873,0.046273855,-0.066046684,-0.033163972
+empty,Hybrid_080000,Shielded,mean_dv,30,0.0018492376,0.0023589515,0.0011071426,0.0027556149
+empty,Hybrid_080000,Shielded,mean_dw,30,0.020683395,0.082080737,-0.0065503035,0.051952877
+empty,Hybrid_080000,Shielded,mean_v,30,0.021127599,0.015874293,0.016185437,0.027209581
+empty,Hybrid_080000,Shielded,mean_abs_w,30,0.034769273,0.054738379,0.016664841,0.055800256
+empty,Hybrid_080000,Shielded,low_translation_pct,30,-9.4760002,13.312856,-14.550701,-5.2781633
+empty,Hybrid_080000,Shielded,common_reward,30,56.843589,41.528971,42.245639,71.270332
+empty,Hybrid_080000,Shielded,discounted_return,30,21.265802,19.99888,14.085238,28.375736
+empty,Hybrid_080000,Shielded,interventions_pct,30,1.0181691,3.1147944,0,2.1481481
+empty,Hybrid_080000,Shielded,classical_fallbacks_pct,30,1.0181691,3.1147944,0,2.1481481
+empty,Hybrid_080000,Shielded,emergency_stops_pct,30,0,0,0,0
+empty,Hybrid_080000,Shielded,proposed_norm,30,1.0587893,0.040304067,1.0448246,1.0732838
+empty,Hybrid_080000,Shielded,applied_v_abs,30,0.07805681,0.012920498,0.073315319,0.082249985
+empty,Hybrid_080000,Shielded,applied_w_abs,30,0.11910181,0.029854653,0.10838549,0.12968884
+empty,Hybrid_080000,Shielded,inference_us,30,895.75959,77.862683,869.60252,924.5634
+empty,Hybrid_080000,Shielded,step_us,30,1071.9522,253.44614,982.57794,1161.8769
+empty,Hybrid_080000,Classical,following_pct,30,25.349233,22.192761,17.457836,33.044729
+empty,Hybrid_080000,Classical,mae,30,-0.045512301,0.033998744,-0.056914209,-0.032908711
+empty,Hybrid_080000,Classical,completed,30,0,0,0,0
+empty,Hybrid_080000,Classical,physical_collision,30,0,0,0,0
+empty,Hybrid_080000,Classical,boundary_violation,30,0,0,0,0
+empty,Hybrid_080000,Classical,target_lost,30,0,0,0,0
+empty,Hybrid_080000,Classical,steps,30,-0.3,1.1492126,-0.76666667,0
+empty,Hybrid_080000,Classical,horizon_following_pct,30,25.333333,22.211108,17.444444,33.044444
+empty,Hybrid_080000,Classical,min_boundary,30,-0.049109873,0.046273855,-0.066046684,-0.033163972
+empty,Hybrid_080000,Classical,mean_dv,30,0.0018492376,0.0023589515,0.0011071426,0.0027556149
+empty,Hybrid_080000,Classical,mean_dw,30,0.020683395,0.082080737,-0.0065503035,0.051952877
+empty,Hybrid_080000,Classical,mean_v,30,0.021127599,0.015874293,0.016185437,0.027209581
+empty,Hybrid_080000,Classical,mean_abs_w,30,0.034769273,0.054738379,0.016664841,0.055800256
+empty,Hybrid_080000,Classical,low_translation_pct,30,-9.4760002,13.312856,-14.550701,-5.2781633
+empty,Hybrid_080000,Classical,common_reward,30,56.843589,41.528971,42.245639,71.270332
+empty,Hybrid_080000,Classical,discounted_return,30,21.265802,19.99888,14.085238,28.375736
+empty,Hybrid_080000,Classical,inference_us,30,906.2734,79.052982,880.16514,934.84511
+empty,Hybrid_080000,Classical,step_us,30,1416.9398,251.73254,1335.6945,1508.2963
+empty,B60,Shielded,following_pct,30,-33.053644,20.01853,-39.858499,-25.622726
+empty,B60,Shielded,mae,30,0.74408799,0.53550688,0.56332077,0.94252575
+empty,B60,Shielded,completed,30,-0.033333333,0.31984191,-0.16666667,0.066666667
+empty,B60,Shielded,physical_collision,30,0.033333333,0.31984191,-0.066666667,0.16666667
+empty,B60,Shielded,boundary_violation,30,0,0,0,0
+empty,B60,Shielded,target_lost,30,0,0,0,0
+empty,B60,Shielded,steps,30,3.7,23.590106,-3.5333333,12.7
+empty,B60,Shielded,horizon_following_pct,30,-32.644444,21.475449,-39.801111,-24.711111
+empty,B60,Shielded,min_boundary,30,0.14592527,0.68144199,-0.075022884,0.39818518
+empty,B60,Shielded,mean_dv,30,0.045129809,0.015288098,0.039994745,0.050458264
+empty,B60,Shielded,mean_dw,30,0.1170681,0.16207394,0.059689355,0.17291956
+empty,B60,Shielded,mean_v,30,0.1671211,0.062925059,0.14526147,0.18955874
+empty,B60,Shielded,mean_abs_w,30,0.56583475,0.30611665,0.46086455,0.6736437
+empty,B60,Shielded,low_translation_pct,30,-14.660067,19.519364,-21.979591,-8.2439229
+empty,B60,Shielded,common_reward,30,-195.93375,128.16044,-240.40503,-149.43291
+empty,B60,Shielded,discounted_return,30,-82.559474,65.562372,-103.43691,-58.468206
+empty,B60,Shielded,inference_us,30,521.43866,65.545316,497.89235,545.0415
+empty,B60,Shielded,step_us,30,285.66501,249.16486,198.62874,373.75095
+empty,B60,Classical,following_pct,30,-33.053644,20.01853,-39.858499,-25.622726
+empty,B60,Classical,mae,30,0.74408799,0.53550688,0.56332077,0.94252575
+empty,B60,Classical,completed,30,-0.033333333,0.31984191,-0.16666667,0.066666667
+empty,B60,Classical,physical_collision,30,0.033333333,0.31984191,-0.066666667,0.16666667
+empty,B60,Classical,boundary_violation,30,0,0,0,0
+empty,B60,Classical,target_lost,30,0,0,0,0
+empty,B60,Classical,steps,30,3.7,23.590106,-3.5333333,12.7
+empty,B60,Classical,horizon_following_pct,30,-32.644444,21.475449,-39.801111,-24.711111
+empty,B60,Classical,min_boundary,30,0.14592527,0.68144199,-0.075022884,0.39818518
+empty,B60,Classical,mean_dv,30,0.045129809,0.015288098,0.039994745,0.050458264
+empty,B60,Classical,mean_dw,30,0.1170681,0.16207394,0.059689355,0.17291956
+empty,B60,Classical,mean_v,30,0.1671211,0.062925059,0.14526147,0.18955874
+empty,B60,Classical,mean_abs_w,30,0.56583475,0.30611665,0.46086455,0.6736437
+empty,B60,Classical,low_translation_pct,30,-14.660067,19.519364,-21.979591,-8.2439229
+empty,B60,Classical,common_reward,30,-195.93375,128.16044,-240.40503,-149.43291
+empty,B60,Classical,discounted_return,30,-82.559474,65.562372,-103.43691,-58.468206
+empty,B60,Classical,inference_us,30,531.95247,63.442945,509.64727,554.37988
+empty,B60,Classical,step_us,30,630.65266,247.2118,543.54029,719.12101
+empty,Shielded,Classical,following_pct,30,0,0,0,0
+empty,Shielded,Classical,mae,30,0,0,0,0
+empty,Shielded,Classical,completed,30,0,0,0,0
+empty,Shielded,Classical,physical_collision,30,0,0,0,0
+empty,Shielded,Classical,boundary_violation,30,0,0,0,0
+empty,Shielded,Classical,target_lost,30,0,0,0,0
+empty,Shielded,Classical,steps,30,0,0,0,0
+empty,Shielded,Classical,horizon_following_pct,30,0,0,0,0
+empty,Shielded,Classical,min_boundary,30,0,0,0,0
+empty,Shielded,Classical,mean_dv,30,0,0,0,0
+empty,Shielded,Classical,mean_dw,30,0,0,0,0
+empty,Shielded,Classical,mean_v,30,0,0,0,0
+empty,Shielded,Classical,mean_abs_w,30,0,0,0,0
+empty,Shielded,Classical,low_translation_pct,30,0,0,0,0
+empty,Shielded,Classical,common_reward,30,0,0,0,0
+empty,Shielded,Classical,discounted_return,30,0,0,0,0
+empty,Shielded,Classical,inference_us,30,10.513815,32.370621,-0.0081961111,22.790287
+empty,Shielded,Classical,step_us,30,344.98765,244.04845,263.43302,433.58735
+multiple,Hybrid_080000,B60,following_pct,30,60.248971,23.153403,51.641302,68.066208
+multiple,Hybrid_080000,B60,mae,30,-1.0016311,0.60450641,-1.2193803,-0.79234977
+multiple,Hybrid_080000,B60,completed,30,-0.033333333,0.31984191,-0.16666667,0.066666667
+multiple,Hybrid_080000,B60,physical_collision,30,0.033333333,0.31984191,-0.066666667,0.16666667
+multiple,Hybrid_080000,B60,boundary_violation,30,0,0,0,0
+multiple,Hybrid_080000,B60,target_lost,30,0,0,0,0
+multiple,Hybrid_080000,B60,steps,30,-5.3,30.475711,-16.801667,5.0333333
+multiple,Hybrid_080000,B60,horizon_following_pct,30,59.222222,26.320793,49.422222,67.955556
+multiple,Hybrid_080000,B60,min_obstacle,30,0.12761492,0.27977395,0.037283754,0.23159487
+multiple,Hybrid_080000,B60,min_boundary,30,-0.1197321,0.4709508,-0.29605644,0.033415511
+multiple,Hybrid_080000,B60,mean_dv,30,-0.056944173,0.01534187,-0.062264258,-0.051713498
+multiple,Hybrid_080000,B60,mean_dw,30,-0.16795918,0.15917784,-0.22554686,-0.11455713
+multiple,Hybrid_080000,B60,mean_v,30,-0.085890466,0.089133114,-0.1171646,-0.05445383
+multiple,Hybrid_080000,B60,mean_abs_w,30,-0.52882708,0.20521353,-0.60069917,-0.45509949
+multiple,Hybrid_080000,B60,low_translation_pct,30,-3.6086028,14.467645,-8.611042,1.4501351
+multiple,Hybrid_080000,B60,common_reward,30,269.33047,174.57972,202.70757,326.36741
+multiple,Hybrid_080000,B60,discounted_return,30,111.10248,87.688018,77.442611,140.05086
+multiple,Hybrid_080000,B60,inference_us,30,344.17976,89.823941,313.69733,376.60042
+multiple,Hybrid_080000,B60,step_us,30,691.23773,324.87614,581.7798,809.51489
+multiple,Hybrid_080000,Shielded,following_pct,30,20.884459,20.286097,13.842671,28.292391
+multiple,Hybrid_080000,Shielded,mae,30,-0.045463426,0.032298653,-0.056570582,-0.033340164
+multiple,Hybrid_080000,Shielded,completed,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,physical_collision,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,boundary_violation,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,target_lost,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,steps,30,-0.3,0.95231116,-0.7,0
+multiple,Hybrid_080000,Shielded,horizon_following_pct,30,21.044444,20.092265,14.110556,28.400556
+multiple,Hybrid_080000,Shielded,min_obstacle,30,-0.0073342045,0.017562578,-0.013643795,-0.0013478267
+multiple,Hybrid_080000,Shielded,min_boundary,30,-0.043989359,0.052497195,-0.063163816,-0.027024318
+multiple,Hybrid_080000,Shielded,mean_dv,30,0.0022311567,0.0032017636,0.0011580668,0.0034566043
+multiple,Hybrid_080000,Shielded,mean_dw,30,0.019965503,0.027934039,0.010448366,0.030049722
+multiple,Hybrid_080000,Shielded,mean_v,30,0.01960769,0.016303705,0.014506238,0.025941907
+multiple,Hybrid_080000,Shielded,mean_abs_w,30,0.020229548,0.042066146,0.0057266927,0.035201243
+multiple,Hybrid_080000,Shielded,low_translation_pct,30,-7.4556611,12.84129,-12.500597,-3.6222206
+multiple,Hybrid_080000,Shielded,common_reward,30,51.860246,37.255031,38.686247,65.294369
+multiple,Hybrid_080000,Shielded,discounted_return,30,20.772641,19.369855,14.080521,27.970375
+multiple,Hybrid_080000,Shielded,interventions_pct,30,1.0143699,3.1680465,0,2.1785419
+multiple,Hybrid_080000,Shielded,classical_fallbacks_pct,30,1.0143699,3.1680465,0,2.1785419
+multiple,Hybrid_080000,Shielded,emergency_stops_pct,30,0,0,0,0
+multiple,Hybrid_080000,Shielded,proposed_norm,30,1.0444198,0.03742247,1.0303728,1.0574727
+multiple,Hybrid_080000,Shielded,applied_v_abs,30,0.075942908,0.014571321,0.070519833,0.080773868
+multiple,Hybrid_080000,Shielded,applied_w_abs,30,0.11498067,0.024647157,0.10630003,0.12394438
+multiple,Hybrid_080000,Shielded,inference_us,30,834.13831,119.15159,795.16122,876.95731
+multiple,Hybrid_080000,Shielded,step_us,30,889.69533,444.66622,738.02114,1040.4084
+multiple,Hybrid_080000,Classical,following_pct,30,20.884459,20.286097,13.842671,28.292391
+multiple,Hybrid_080000,Classical,mae,30,-0.045463426,0.032298653,-0.056570582,-0.033340164
+multiple,Hybrid_080000,Classical,completed,30,0,0,0,0
+multiple,Hybrid_080000,Classical,physical_collision,30,0,0,0,0
+multiple,Hybrid_080000,Classical,boundary_violation,30,0,0,0,0
+multiple,Hybrid_080000,Classical,target_lost,30,0,0,0,0
+multiple,Hybrid_080000,Classical,steps,30,-0.3,0.95231116,-0.7,0
+multiple,Hybrid_080000,Classical,horizon_following_pct,30,21.044444,20.092265,14.110556,28.400556
+multiple,Hybrid_080000,Classical,min_obstacle,30,-0.0073342045,0.017562578,-0.013643795,-0.0013478267
+multiple,Hybrid_080000,Classical,min_boundary,30,-0.043989359,0.052497195,-0.063163816,-0.027024318
+multiple,Hybrid_080000,Classical,mean_dv,30,0.0022311567,0.0032017636,0.0011580668,0.0034566043
+multiple,Hybrid_080000,Classical,mean_dw,30,0.019965503,0.027934039,0.010448366,0.030049722
+multiple,Hybrid_080000,Classical,mean_v,30,0.01960769,0.016303705,0.014506238,0.025941907
+multiple,Hybrid_080000,Classical,mean_abs_w,30,0.020229548,0.042066146,0.0057266927,0.035201243
+multiple,Hybrid_080000,Classical,low_translation_pct,30,-7.4556611,12.84129,-12.500597,-3.6222206
+multiple,Hybrid_080000,Classical,common_reward,30,51.860246,37.255031,38.686247,65.294369
+multiple,Hybrid_080000,Classical,discounted_return,30,20.772641,19.369855,14.080521,27.970375
+multiple,Hybrid_080000,Classical,inference_us,30,858.90392,114.75514,823.19889,903.09703
+multiple,Hybrid_080000,Classical,step_us,30,1320.9713,379.2166,1199.7395,1465.7627
+multiple,B60,Shielded,following_pct,30,-39.364512,22.743341,-47.355979,-31.365161
+multiple,B60,Shielded,mae,30,0.9561677,0.58386874,0.75324753,1.1665063
+multiple,B60,Shielded,completed,30,0.033333333,0.31984191,-0.066666667,0.16666667
+multiple,B60,Shielded,physical_collision,30,-0.033333333,0.31984191,-0.16666667,0.066666667
+multiple,B60,Shielded,boundary_violation,30,0,0,0,0
+multiple,B60,Shielded,target_lost,30,0,0,0,0
+multiple,B60,Shielded,steps,30,5,29.664794,-5.1666667,16.266667
+multiple,B60,Shielded,horizon_following_pct,30,-38.177778,25.076089,-46.912222,-29.244444
+multiple,B60,Shielded,min_obstacle,30,-0.13494912,0.28444353,-0.24045761,-0.042275666
+multiple,B60,Shielded,min_boundary,30,0.075742738,0.45112471,-0.071760793,0.24395774
+multiple,B60,Shielded,mean_dv,30,0.05917533,0.015412068,0.053937363,0.064496421
+multiple,B60,Shielded,mean_dw,30,0.18792468,0.15646193,0.1345289,0.24353404
+multiple,B60,Shielded,mean_v,30,0.10549816,0.095099514,0.072601043,0.13915308
+multiple,B60,Shielded,mean_abs_w,30,0.54905663,0.20287974,0.4765475,0.61937979
+multiple,B60,Shielded,low_translation_pct,30,-3.8470582,22.765835,-12.169761,3.9112903
+multiple,B60,Shielded,common_reward,30,-217.47022,158.73167,-270.65506,-157.40502
+multiple,B60,Shielded,discounted_return,30,-90.329835,77.89182,-116.13889,-60.547776
+multiple,B60,Shielded,inference_us,30,489.95854,87.468966,461.41117,522.14816
+multiple,B60,Shielded,step_us,30,198.4576,355.22305,81.402445,325.61867
+multiple,B60,Classical,following_pct,30,-39.364512,22.743341,-47.355979,-31.365161
+multiple,B60,Classical,mae,30,0.9561677,0.58386874,0.75324753,1.1665063
+multiple,B60,Classical,completed,30,0.033333333,0.31984191,-0.066666667,0.16666667
+multiple,B60,Classical,physical_collision,30,-0.033333333,0.31984191,-0.16666667,0.066666667
+multiple,B60,Classical,boundary_violation,30,0,0,0,0
+multiple,B60,Classical,target_lost,30,0,0,0,0
+multiple,B60,Classical,steps,30,5,29.664794,-5.1666667,16.266667
+multiple,B60,Classical,horizon_following_pct,30,-38.177778,25.076089,-46.912222,-29.244444
+multiple,B60,Classical,min_obstacle,30,-0.13494912,0.28444353,-0.24045761,-0.042275666
+multiple,B60,Classical,min_boundary,30,0.075742738,0.45112471,-0.071760793,0.24395774
+multiple,B60,Classical,mean_dv,30,0.05917533,0.015412068,0.053937363,0.064496421
+multiple,B60,Classical,mean_dw,30,0.18792468,0.15646193,0.1345289,0.24353404
+multiple,B60,Classical,mean_v,30,0.10549816,0.095099514,0.072601043,0.13915308
+multiple,B60,Classical,mean_abs_w,30,0.54905663,0.20287974,0.4765475,0.61937979
+multiple,B60,Classical,low_translation_pct,30,-3.8470582,22.765835,-12.169761,3.9112903
+multiple,B60,Classical,common_reward,30,-217.47022,158.73167,-270.65506,-157.40502
+multiple,B60,Classical,discounted_return,30,-90.329835,77.89182,-116.13889,-60.547776
+multiple,B60,Classical,inference_us,30,514.72416,89.548578,486.77104,549.29342
+multiple,B60,Classical,step_us,30,629.73353,351.81551,515.02028,761.41025
+multiple,Shielded,Classical,following_pct,30,0,0,0,0
+multiple,Shielded,Classical,mae,30,0,0,0,0
+multiple,Shielded,Classical,completed,30,0,0,0,0
+multiple,Shielded,Classical,physical_collision,30,0,0,0,0
+multiple,Shielded,Classical,boundary_violation,30,0,0,0,0
+multiple,Shielded,Classical,target_lost,30,0,0,0,0
+multiple,Shielded,Classical,steps,30,0,0,0,0
+multiple,Shielded,Classical,horizon_following_pct,30,0,0,0,0
+multiple,Shielded,Classical,min_obstacle,30,0,0,0,0
+multiple,Shielded,Classical,min_boundary,30,0,0,0,0
+multiple,Shielded,Classical,mean_dv,30,0,0,0,0
+multiple,Shielded,Classical,mean_dw,30,0,0,0,0
+multiple,Shielded,Classical,mean_v,30,0,0,0,0
+multiple,Shielded,Classical,mean_abs_w,30,0,0,0,0
+multiple,Shielded,Classical,low_translation_pct,30,0,0,0,0
+multiple,Shielded,Classical,common_reward,30,0,0,0,0
+multiple,Shielded,Classical,discounted_return,30,0,0,0,0
+multiple,Shielded,Classical,inference_us,30,24.765617,44.944067,9.2750778,40.704314
+multiple,Shielded,Classical,step_us,30,431.27593,381.45343,302.38777,564.20503
+single,Hybrid_080000,B60,following_pct,30,72.037037,13.389929,67.036481,76.414815
+single,Hybrid_080000,B60,mae,30,-1.0417312,0.57558736,-1.248733,-0.84720354
+single,Hybrid_080000,B60,completed,30,0.033333333,0.18257419,0,0.1
+single,Hybrid_080000,B60,physical_collision,30,-0.033333333,0.18257419,-0.1,0
+single,Hybrid_080000,B60,boundary_violation,30,0,0,0,0
+single,Hybrid_080000,B60,target_lost,30,0,0,0,0
+single,Hybrid_080000,B60,steps,30,0.2,1.0954451,0,0.6
+single,Hybrid_080000,B60,horizon_following_pct,30,72.088889,13.268501,67.132778,76.422222
+single,Hybrid_080000,B60,min_obstacle,30,0.0099372544,0.62235717,-0.20716885,0.2273129
+single,Hybrid_080000,B60,min_boundary,30,-0.33587082,0.85489191,-0.6597427,-0.054687748
+single,Hybrid_080000,B60,mean_dv,30,-0.051357198,0.022907976,-0.059769071,-0.043993293
+single,Hybrid_080000,B60,mean_dw,30,-0.19935116,0.14405889,-0.24857981,-0.1488289
+single,Hybrid_080000,B60,mean_v,30,-0.12840503,0.060694706,-0.14964153,-0.10725062
+single,Hybrid_080000,B60,mean_abs_w,30,-0.61077011,0.23260246,-0.69431497,-0.52940264
+single,Hybrid_080000,B60,low_translation_pct,30,-3.2222222,7.3595838,-5.7777778,-0.71111111
+single,Hybrid_080000,B60,common_reward,30,320.84447,64.988292,297.65321,343.09774
+single,Hybrid_080000,B60,discounted_return,30,144.46342,27.392077,134.23951,153.75631
+single,Hybrid_080000,B60,inference_us,30,343.39577,141.58915,293.80395,392.23215
+single,Hybrid_080000,B60,step_us,30,688.10065,468.56724,523.60542,846.91455
+single,Hybrid_080000,Shielded,following_pct,30,39.066667,19.252387,32.2,45.511667
+single,Hybrid_080000,Shielded,mae,30,-0.07181599,0.011386014,-0.075573315,-0.067659011
+single,Hybrid_080000,Shielded,completed,30,0,0,0,0
+single,Hybrid_080000,Shielded,physical_collision,30,0,0,0,0
+single,Hybrid_080000,Shielded,boundary_violation,30,0,0,0,0
+single,Hybrid_080000,Shielded,target_lost,30,0,0,0,0
+single,Hybrid_080000,Shielded,steps,30,0,0,0,0
+single,Hybrid_080000,Shielded,horizon_following_pct,30,39.066667,19.252387,32.2,45.511667
+single,Hybrid_080000,Shielded,min_obstacle,30,-0.014334879,0.024151069,-0.023094992,-0.0059914612
+single,Hybrid_080000,Shielded,min_boundary,30,-0.039606932,0.032974627,-0.05134891,-0.028207789
+single,Hybrid_080000,Shielded,mean_dv,30,0.00084452526,0.0013989821,0.00041961553,0.0013862855
+single,Hybrid_080000,Shielded,mean_dw,30,0.0092604814,0.0249442,0.0011704848,0.01862519
+single,Hybrid_080000,Shielded,mean_v,30,0.011826548,0.0041117947,0.010426602,0.013305687
+single,Hybrid_080000,Shielded,mean_abs_w,30,0.012269175,0.028337547,0.0033907024,0.023171131
+single,Hybrid_080000,Shielded,low_translation_pct,30,-2.1111111,2.6556285,-3.045,-1.2222222
+single,Hybrid_080000,Shielded,common_reward,30,89.224285,30.281141,78.282556,99.254699
+single,Hybrid_080000,Shielded,discounted_return,30,40.7472,13.929557,35.969379,45.45963
+single,Hybrid_080000,Shielded,interventions_pct,30,0,0,0,0
+single,Hybrid_080000,Shielded,classical_fallbacks_pct,30,0,0,0,0
+single,Hybrid_080000,Shielded,emergency_stops_pct,30,0,0,0,0
+single,Hybrid_080000,Shielded,proposed_norm,30,1.0454871,0.024304603,1.0369747,1.0538225
+single,Hybrid_080000,Shielded,applied_v_abs,30,0.087665375,0.0065926835,0.085290647,0.089850825
+single,Hybrid_080000,Shielded,applied_w_abs,30,0.10322771,0.025560793,0.094107134,0.11190927
+single,Hybrid_080000,Shielded,inference_us,30,845.90978,157.80254,790.03545,900.71466
+single,Hybrid_080000,Shielded,step_us,30,1037.0033,544.56276,841.17113,1224.0423
+single,Hybrid_080000,Classical,following_pct,30,39.066667,19.252387,32.2,45.511667
+single,Hybrid_080000,Classical,mae,30,-0.07181599,0.011386014,-0.075573315,-0.067659011
+single,Hybrid_080000,Classical,completed,30,0,0,0,0
+single,Hybrid_080000,Classical,physical_collision,30,0,0,0,0
+single,Hybrid_080000,Classical,boundary_violation,30,0,0,0,0
+single,Hybrid_080000,Classical,target_lost,30,0,0,0,0
+single,Hybrid_080000,Classical,steps,30,0,0,0,0
+single,Hybrid_080000,Classical,horizon_following_pct,30,39.066667,19.252387,32.2,45.511667
+single,Hybrid_080000,Classical,min_obstacle,30,-0.014334879,0.024151069,-0.023094992,-0.0059914612
+single,Hybrid_080000,Classical,min_boundary,30,-0.039606932,0.032974627,-0.05134891,-0.028207789
+single,Hybrid_080000,Classical,mean_dv,30,0.00084452526,0.0013989821,0.00041961553,0.0013862855
+single,Hybrid_080000,Classical,mean_dw,30,0.0092604814,0.0249442,0.0011704848,0.01862519
+single,Hybrid_080000,Classical,mean_v,30,0.011826548,0.0041117947,0.010426602,0.013305687
+single,Hybrid_080000,Classical,mean_abs_w,30,0.012269175,0.028337547,0.0033907024,0.023171131
+single,Hybrid_080000,Classical,low_translation_pct,30,-2.1111111,2.6556285,-3.045,-1.2222222
+single,Hybrid_080000,Classical,common_reward,30,89.224285,30.281141,78.282556,99.254699
+single,Hybrid_080000,Classical,discounted_return,30,40.7472,13.929557,35.969379,45.45963
+single,Hybrid_080000,Classical,inference_us,30,856.23993,148.08729,804.26836,908.97903
+single,Hybrid_080000,Classical,step_us,30,1331.8342,480.91878,1164.4963,1503.356
+single,B60,Shielded,following_pct,30,-32.97037,16.125887,-38.80037,-27.555
+single,B60,Shielded,mae,30,0.96991523,0.57909751,0.7735648,1.1789939
+single,B60,Shielded,completed,30,-0.033333333,0.18257419,-0.1,0
+single,B60,Shielded,physical_collision,30,0.033333333,0.18257419,0,0.1
+single,B60,Shielded,boundary_violation,30,0,0,0,0
+single,B60,Shielded,target_lost,30,0,0,0,0
+single,B60,Shielded,steps,30,-0.2,1.0954451,-0.6,0
+single,B60,Shielded,horizon_following_pct,30,-33.022222,16.146583,-38.866667,-27.599444
+single,B60,Shielded,min_obstacle,30,-0.024272134,0.61436786,-0.23764653,0.19146764
+single,B60,Shielded,min_boundary,30,0.29626388,0.83408197,0.022967355,0.61312177
+single,B60,Shielded,mean_dv,30,0.052201723,0.022705781,0.044883289,0.060593515
+single,B60,Shielded,mean_dw,30,0.20861164,0.15258225,0.15594792,0.26137398
+single,B60,Shielded,mean_v,30,0.14023157,0.060972675,0.11895827,0.16155583
+single,B60,Shielded,mean_abs_w,30,0.62303929,0.2350786,0.54162927,0.70688815
+single,B60,Shielded,low_translation_pct,30,1.1111111,8.7051899,-1.9777778,4.0888889
+single,B60,Shielded,common_reward,30,-231.62019,68.914955,-257.0126,-208.01715
+single,B60,Shielded,discounted_return,30,-103.71622,27.497666,-113.24211,-93.816897
+single,B60,Shielded,inference_us,30,502.51401,123.66583,461.81374,547.96837
+single,B60,Shielded,step_us,30,348.90268,486.57376,185.24868,526.19259
+single,B60,Classical,following_pct,30,-32.97037,16.125887,-38.80037,-27.555
+single,B60,Classical,mae,30,0.96991523,0.57909751,0.7735648,1.1789939
+single,B60,Classical,completed,30,-0.033333333,0.18257419,-0.1,0
+single,B60,Classical,physical_collision,30,0.033333333,0.18257419,0,0.1
+single,B60,Classical,boundary_violation,30,0,0,0,0
+single,B60,Classical,target_lost,30,0,0,0,0
+single,B60,Classical,steps,30,-0.2,1.0954451,-0.6,0
+single,B60,Classical,horizon_following_pct,30,-33.022222,16.146583,-38.866667,-27.599444
+single,B60,Classical,min_obstacle,30,-0.024272134,0.61436786,-0.23764653,0.19146764
+single,B60,Classical,min_boundary,30,0.29626388,0.83408197,0.022967355,0.61312177
+single,B60,Classical,mean_dv,30,0.052201723,0.022705781,0.044883289,0.060593515
+single,B60,Classical,mean_dw,30,0.20861164,0.15258225,0.15594792,0.26137398
+single,B60,Classical,mean_v,30,0.14023157,0.060972675,0.11895827,0.16155583
+single,B60,Classical,mean_abs_w,30,0.62303929,0.2350786,0.54162927,0.70688815
+single,B60,Classical,low_translation_pct,30,1.1111111,8.7051899,-1.9777778,4.0888889
+single,B60,Classical,common_reward,30,-231.62019,68.914955,-257.0126,-208.01715
+single,B60,Classical,discounted_return,30,-103.71622,27.497666,-113.24211,-93.816897
+single,B60,Classical,inference_us,30,512.84417,118.58862,474.59034,557.60257
+single,B60,Classical,step_us,30,643.73359,442.93513,491.33261,806.05902
+single,Shielded,Classical,following_pct,30,0,0,0,0
+single,Shielded,Classical,mae,30,0,0,0,0
+single,Shielded,Classical,completed,30,0,0,0,0
+single,Shielded,Classical,physical_collision,30,0,0,0,0
+single,Shielded,Classical,boundary_violation,30,0,0,0,0
+single,Shielded,Classical,target_lost,30,0,0,0,0
+single,Shielded,Classical,steps,30,0,0,0,0
+single,Shielded,Classical,horizon_following_pct,30,0,0,0,0
+single,Shielded,Classical,min_obstacle,30,0,0,0,0
+single,Shielded,Classical,min_boundary,30,0,0,0,0
+single,Shielded,Classical,mean_dv,30,0,0,0,0
+single,Shielded,Classical,mean_dw,30,0,0,0,0
+single,Shielded,Classical,mean_v,30,0,0,0,0
+single,Shielded,Classical,mean_abs_w,30,0,0,0,0
+single,Shielded,Classical,low_translation_pct,30,0,0,0,0
+single,Shielded,Classical,common_reward,30,0,0,0,0
+single,Shielded,Classical,discounted_return,30,0,0,0,0
+single,Shielded,Classical,inference_us,30,10.330156,38.954119,-3.0387089,24.56448
+single,Shielded,Classical,step_us,30,294.83091,322.18908,183.38695,411.18871
+
+Failures scenario,policy,reason,steps,following_pct,mae
+empty_004,B60,collision,140,52.142857,0.23044285
+empty_009,B60,collision,103,13.592233,0.6254608
+empty_016,Classical,collision,58,22.413793,0.65918107
+empty_016,Shielded,collision,58,22.413793,0.65918107
+empty_016,Hybrid_080000,collision,53,20.754717,0.70726689
+empty_027,Classical,collision,49,26.530612,0.50592055
+empty_027,Shielded,collision,49,26.530612,0.50592055
+empty_027,B60,collision,125,69.6,0.27646845
+empty_027,Hybrid_080000,collision,45,26.666667,0.52544366
+single_008,B60,collision,144,38.888889,0.32233264
+multiple_002,B60,collision,69,17.391304,0.58830188
+multiple_012,Classical,collision,49,28.571429,0.50860254
+multiple_012,Shielded,collision,49,28.571429,0.50860254
+multiple_012,Hybrid_080000,collision,46,26.086957,0.5295841
+multiple_014,Classical,collision,63,26.984127,0.60917059
+multiple_014,Shielded,collision,63,26.984127,0.60917059
+multiple_014,B60,collision,105,10.47619,0.63425229
+multiple_014,Hybrid_080000,collision,61,22.95082,0.62763912
+multiple_026,Classical,collision,62,22.580645,0.78388549
+multiple_026,Shielded,collision,62,22.580645,0.78388549
+multiple_026,Hybrid_080000,collision,58,18.965517,0.82506286
+
+All episodes policy,scenario,category,seed,steps,collision,target_collision,follower_obstacle_collision,target_obstacle_collision,robot_to_robot_collision,boundary_violation,follower_boundary_violation,target_boundary_violation,target_lost,unsafe,reason,completed,following_pct,mae,min_obstacle,min_boundary,mean_dw,mean_dv,mean_abs_w,mean_v,mean_abs_w_cmd,mean_v_cmd,low_translation_pct,common_reward,discounted_return,step_us,inference_us,physical_collision,horizon_following_pct,interventions,interventions_pct,classical_fallbacks,classical_fallbacks_pct,emergency_stops,emergency_stops_pct,proposed_norm,applied_v_abs,applied_w_abs
+Classical,empty_001,empty,1408000,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,28,0.24891272,,2.1502557,0.1499795,0.0098135933,0.30015923,0.16252477,0.30015923,0.16252477,36,218.2218,111.9341,2508.9573,321.98933,False,28,,,,,,,,,
+Shielded,empty_001,empty,1408000,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,28,0.24891272,,2.1502557,0.1499795,0.0098135933,0.30015923,0.16252477,0.30015923,0.16252477,36,218.2218,111.9341,2791.22,330.074,False,28,0,0,0,0,0,0,0,0,0
+B60,empty_001,empty,1408000,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,18.666667,0.36611697,,2.0892715,0.21854302,0.062948822,0.6799491,0.30987287,0.6799491,0.30987287,4,137.53645,62.768572,2904.498,764.046,False,18.666667,,,,,,,,,
+Hybrid_080000,empty_001,empty,1408000,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,62,0.23427884,,2.1502557,0.15935069,0.012299194,0.3324017,0.18165324,0.3324017,0.18165324,13.333333,270.92195,119.86301,3747.4627,1151.612,False,62,0,0,0,0,0,0,1.097659,0.075932055,0.16829406
+Classical,empty_002,empty,1408001,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,75.333333,0.26173078,,1.6674668,0.0013218144,0.0071194432,0.17702497,0.22236646,0.17702497,0.22236646,0,307.07934,136.19053,2892.126,357.45867,False,75.333333,,,,,,,,,
+Shielded,empty_002,empty,1408001,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,75.333333,0.26173078,,1.6674668,0.0013218144,0.0071194432,0.17702497,0.22236646,0.17702497,0.22236646,0,307.07934,136.19053,2670.8247,307.268,False,75.333333,0,0,0,0,0,0,0,0,0
+B60,empty_002,empty,1408001,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,30.666667,0.45404001,,1.633686,0.31691305,0.067624868,0.63370073,0.35910042,0.63370073,0.35910042,4,156.15245,70.161766,3092.9613,810.03933,False,30.666667,,,,,,,,,
+Hybrid_080000,empty_002,empty,1408001,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,79.333333,0.20469759,,1.5730637,0.00600944,0.0070063733,0.19131808,0.24347575,0.19131808,0.24347575,0,340.21219,151.68267,3926.56,1178.8447,False,79.333333,0,0,0,0,0,0,1.0131168,0.084390941,0.097669689
+Classical,empty_003,empty,1408002,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36,0.21924574,,1.094564,0.10263737,0.0066333042,0.37962584,0.15825999,0.37962584,0.15825999,25.333333,244.2167,127.77013,2298.0213,296.204,False,36,,,,,,,,,
+Shielded,empty_003,empty,1408002,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36,0.21924574,,1.094564,0.10263737,0.0066333042,0.37962584,0.15825999,0.37962584,0.15825999,25.333333,244.2167,127.77013,2579.152,307.26533,False,36,0,0,0,0,0,0,0,0,0
+B60,empty_003,empty,1408002,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,17.333333,0.53669063,,0.64534729,0.21911995,0.090175102,0.95092013,0.35695453,0.95092013,0.35695453,0,110.54455,40.088976,3110.0453,820.58867,False,17.333333,,,,,,,,,
+Hybrid_080000,empty_003,empty,1408002,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,86.666667,0.17794086,,1.0896115,0.19471745,0.011137595,0.53519504,0.17208551,0.53519504,0.17208551,11.333333,332.41761,153.81036,3817.7653,1163.09,False,86.666667,0,0,0,0,0,0,1.0699579,0.079836473,0.1046994
+Classical,empty_004,empty,1408003,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,87.333333,0.12111104,,2.911959,0.3882093,0.0048821302,0.53020527,0.042598663,0.53020527,0.042598663,66.666667,337.49217,159.34263,1883.378,231.566,False,87.333333,,,,,,,,,
+Shielded,empty_004,empty,1408003,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,87.333333,0.12111104,,2.911959,0.3882093,0.0048821302,0.53020527,0.042598663,0.53020527,0.042598663,66.666667,337.49217,159.34263,3055.2447,366.45467,False,87.333333,0,0,0,0,0,0,0,0,0
+B60,empty_004,empty,1408003,140,True,True,False,False,True,False,False,False,False,True,collision,False,52.142857,0.23044285,,2.8317654,0.41805026,0.068858624,0.68157128,0.40540959,0.68157128,0.40540959,0,-43.357747,36.621363,2959.3936,767.45,True,48.666667,,,,,,,,,
+Hybrid_080000,empty_004,empty,1408003,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70.666667,0.15058253,,2.7352604,0.2065679,0.010005094,0.53868425,0.12659636,0.53868425,0.12659636,5.3333333,305.98311,138.75484,3955.5107,1189.9993,False,70.666667,0,0,0,0,0,0,1.0740429,0.084388887,0.14071262
+Classical,empty_005,empty,1408004,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,29.333333,0.51703952,,1.3844806,0.021154378,0.0068858721,0.31097964,0.28451404,0.31097964,0.28451404,8,177.94542,62.806923,2519.874,319.486,False,29.333333,,,,,,,,,
+Shielded,empty_005,empty,1408004,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,29.333333,0.51703952,,1.3844806,0.021154378,0.0068858721,0.31097964,0.28451404,0.31097964,0.28451404,8,177.94542,62.806923,2587.6213,301.48467,False,29.333333,0,0,0,0,0,0,0,0,0
+B60,empty_005,empty,1408004,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.2496569,,1.1057436,0.13897669,0.03861457,0.80010969,0.41937647,0.80010969,0.41937647,0,-8.5066697,-4.7125967,3076.5133,801.144,False,0,,,,,,,,,
+Hybrid_080000,empty_005,empty,1408004,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.46666434,,1.2997039,0.022003579,0.0079833854,0.32520959,0.30328194,0.32520959,0.30328194,2,244.31207,89.528636,3929.206,1175.102,False,57.333333,0,0,0,0,0,0,1.0993747,0.077456415,0.13711816
+Classical,empty_006,empty,1408005,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,16,0.51746293,,1.5401844,0.02107521,0.0067847748,0.27220615,0.29231604,0.27220615,0.29231604,5.3333333,162.31435,60.758258,2356.9847,302.55533,False,16,,,,,,,,,
+Shielded,empty_006,empty,1408005,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,16,0.51746293,,1.5401844,0.02107521,0.0067847748,0.27220615,0.29231604,0.27220615,0.29231604,5.3333333,162.31435,60.758258,2629.228,299.18533,False,16,0,0,0,0,0,0,0,0,0
+B60,empty_006,empty,1408005,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.9966486,,2.278191,0.089716231,0.04058624,0.70460836,0.4015196,0.70460836,0.4015196,0,-18.865174,-14.040288,3002.428,789.33067,False,0,,,,,,,,,
+Hybrid_080000,empty_006,empty,1408005,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,62.666667,0.45582302,,1.4439092,0.021135265,0.0073855878,0.2727854,0.30891033,0.2727854,0.30891033,0,258.63013,99.705772,3444.5473,1038.3213,False,62.666667,0,0,0,0,0,0,1.0712462,0.08159374,0.099343844
+Classical,empty_007,empty,1408006,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,44,0.18962437,,1.9200853,0.021065403,0.0070399965,0.16987927,0.18896664,0.16987927,0.18896664,8.6666667,270.34933,147.09785,2459.8073,308.66533,False,44,,,,,,,,,
+Shielded,empty_007,empty,1408006,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,44,0.18962437,,1.9200853,0.021065403,0.0070399965,0.16987927,0.18896664,0.16987927,0.18896664,8.6666667,270.34933,147.09785,2780.3467,322.802,False,44,0,0,0,0,0,0,0,0,0
+B60,empty_007,empty,1408006,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,7.3333333,1.4553421,,2.2766326,0.04671053,0.043936913,1.3289109,0.35601334,1.3289109,0.35601334,3.3333333,15.33996,25.126904,2827.65,744.174,False,7.3333333,,,,,,,,,
+Hybrid_080000,empty_007,empty,1408006,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,96.666667,0.110301,,1.864489,0.081078642,0.0091344209,0.26810926,0.19698039,0.26810926,0.19698039,1.3333333,380.00751,193.82081,3683.194,1114.2367,False,96.666667,0,0,0,0,0,0,1.0648704,0.09267875,0.13468914
+Classical,empty_008,empty,1408007,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,22,0.52182671,,0.55548846,0.021112783,0.0068324004,0.20339717,0.32042639,0.20339717,0.32042639,0.66666667,174.80729,65.982244,2672.8373,339.07,False,22,,,,,,,,,
+Shielded,empty_008,empty,1408007,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,22,0.52182671,,0.55548846,0.021112783,0.0068324004,0.20339717,0.32042639,0.20339717,0.32042639,0.66666667,174.80729,65.982244,3099.196,358.434,False,22,0,0,0,0,0,0,0,0,0
+B60,empty_008,empty,1408007,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.468783,,0.47653341,0.11897859,0.027931,0.67132319,0.45788497,0.67132319,0.45788497,0,-19.033682,-8.7675784,3532.2307,938.14667,False,0,,,,,,,,,
+Hybrid_080000,empty_008,empty,1408007,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,62,0.44594211,,0.53575161,0.02136423,0.0068203841,0.20541293,0.33042059,0.20541293,0.33042059,0,263.42662,102.92313,4810.9047,1496.9847,False,62,0,0,0,0,0,0,1.0978826,0.078094677,0.14472181
+Classical,empty_009,empty,1408008,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.25693837,,1.749496,0.021327641,0.0071245612,0.30275825,0.19260297,0.30275825,0.19260297,3.3333333,302.02808,131.54182,2950.5913,376.74467,False,74.666667,,,,,,,,,
+Shielded,empty_009,empty,1408008,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.25693837,,1.749496,0.021327641,0.0071245612,0.30275825,0.19260297,0.30275825,0.19260297,3.3333333,302.02808,131.54182,3630.5973,420.882,False,74.666667,0,0,0,0,0,0,0,0,0
+B60,empty_009,empty,1408008,103,True,True,False,False,True,False,False,False,False,True,collision,False,13.592233,0.6254608,,0.84412949,0.39583189,0.079430287,0.51953189,0.32938114,0.51953189,0.32938114,0,-200.54359,-67.598677,3504.9214,916.92621,True,9.3333333,,,,,,,,,
+Hybrid_080000,empty_009,empty,1408008,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,79.333333,0.19174914,,1.6669315,0.022807577,0.0078368362,0.325543,0.21278615,0.325543,0.21278615,0.66666667,339.47089,149.90989,4219.534,1288.452,False,79.333333,0,0,0,0,0,0,1.0273654,0.089976721,0.070095172
+Classical,empty_010,empty,1408009,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,46,0.68690017,,2.8446886,0.021259973,0.0070262318,0.30835316,0.30080439,0.30835316,0.30080439,6,197.16966,67.067856,2710.718,342.14467,False,46,,,,,,,,,
+Shielded,empty_010,empty,1408009,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,46,0.68690017,,2.8446886,0.021259973,0.0070262318,0.30835316,0.30080439,0.30835316,0.30080439,6,197.16966,67.067856,3188.9413,367.35733,False,46,0,0,0,0,0,0,0,0,0
+B60,empty_010,empty,1408009,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.1558606,,2.6598152,0.19040437,0.049021709,0.7269066,0.43041762,0.7269066,0.43041762,0,15.602386,3.2834764,3564.556,954.82467,False,0,,,,,,,,,
+Hybrid_080000,empty_010,empty,1408009,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,52.666667,0.64971664,,2.8446886,0.022476947,0.0075467603,0.3298497,0.32602224,0.3298497,0.32602224,0,225.21548,77.625107,4231.398,1286.6653,False,52.666667,0,0,0,0,0,0,1.0557267,0.070456463,0.11859912
+Classical,empty_011,empty,1408010,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,68,0.34610881,,3.6332388,0.019044644,0.0071473234,0.36755767,0.20105584,0.36755767,0.20105584,6.6666667,275.93918,111.85291,2804.0127,361.97333,False,68,,,,,,,,,
+Shielded,empty_011,empty,1408010,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,68,0.34610881,,3.6332388,0.019044644,0.0071473234,0.36755767,0.20105584,0.36755767,0.20105584,6.6666667,275.93918,111.85291,3112.388,364.42467,False,68,0,0,0,0,0,0,0,0,0
+B60,empty_011,empty,1408010,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,24.666667,0.5685751,,3.2021515,0.43422877,0.033074235,0.8436117,0.47096397,0.8436117,0.47096397,0,108.62217,37.987543,3483.2127,914.45933,False,24.666667,,,,,,,,,
+Hybrid_080000,empty_011,empty,1408010,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,71.333333,0.30232443,,3.6191343,0.02232749,0.0078970295,0.37513879,0.22363633,0.37513879,0.22363633,0.66666667,306.46683,124.58935,4187.2907,1273.6233,False,71.333333,0,0,0,0,0,0,1.0206491,0.081827891,0.098397421
+Classical,empty_012,empty,1408011,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,63.333333,0.43731959,,1.2297188,0.021365074,0.0071806389,0.35138839,0.22081087,0.35138839,0.22081087,7.3333333,256.96829,98.96137,2705.846,343.95267,False,63.333333,,,,,,,,,
+Shielded,empty_012,empty,1408011,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,63.333333,0.43731959,,1.2297188,0.021365074,0.0071806389,0.35138839,0.22081087,0.35138839,0.22081087,7.3333333,256.96829,98.96137,3071.4753,354.46667,False,63.333333,0,0,0,0,0,0,0,0,0
+B60,empty_012,empty,1408011,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.5931924,,1.8948361,0.18899239,0.059330801,1.0505193,0.33027204,1.0505193,0.33027204,1.3333333,-31.573331,-18.46589,3498.1627,931.48733,False,0,,,,,,,,,
+Hybrid_080000,empty_012,empty,1408011,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,66.666667,0.38786655,,1.146435,0.02360526,0.0083860847,0.37267562,0.2447212,0.37267562,0.2447212,3.3333333,286.54073,111.31606,4319.2433,1316.3567,False,66.666667,0,0,0,0,0,0,1.0154771,0.080067774,0.072861709
+Classical,empty_013,empty,1408012,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70,0.39641325,,2.6145086,0.021590381,0.0075917424,0.26631066,0.22043015,0.26631066,0.22043015,0,289.52581,118.9433,2737.4347,348.34667,False,70,,,,,,,,,
+Shielded,empty_013,empty,1408012,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70,0.39641325,,2.6145086,0.021590381,0.0075917424,0.26631066,0.22043015,0.26631066,0.22043015,0,289.52581,118.9433,3236.2913,377.792,False,70,0,0,0,0,0,0,0,0,0
+B60,empty_013,empty,1408012,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,8.6666667,1.2031794,,2.5791713,0.17548828,0.057284764,1.0487668,0.39915532,1.0487668,0.39915532,0,22.70443,-1.7991717,3383.5133,887.264,False,8.6666667,,,,,,,,,
+Hybrid_080000,empty_013,empty,1408012,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,72.666667,0.33362834,,2.49938,0.023883901,0.0074404125,0.28814702,0.24474908,0.28814702,0.24474908,0,321.84746,133.21741,4093.9207,1235.5273,False,72.666667,0,0,0,0,0,0,1.0186842,0.080441366,0.098822001
+Classical,empty_014,empty,1408013,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,22,0.45462889,,1.430443,0.021115886,0.0068331321,0.18220013,0.31290009,0.18220013,0.31290009,0,183.14261,71.951021,2800.344,356.034,False,22,,,,,,,,,
+Shielded,empty_014,empty,1408013,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,22,0.45462889,,1.430443,0.021115886,0.0068331321,0.18220013,0.31290009,0.18220013,0.31290009,0,183.14261,71.951021,3099.5387,358.452,False,22,0,0,0,0,0,0,0,0,0
+B60,empty_014,empty,1408013,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.3489945,,3.4084702,0.074669895,0.039991445,1.0431221,0.40449889,1.0431221,0.40449889,0,-39.888314,-19.818351,3285.91,878.12467,False,0,,,,,,,,,
+Hybrid_080000,empty_014,empty,1408013,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,67.333333,0.37412208,,1.3456739,0.021373787,0.0068225415,0.1778426,0.32060885,0.1778426,0.32060885,0,281.89983,115.04731,4181.3427,1279.4533,False,67.333333,0,0,0,0,0,0,1.0792037,0.080787378,0.1358828
+Classical,empty_015,empty,1408014,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,32.666667,0.33804266,,1.3332337,0.1554526,0.009788074,0.37710677,0.19285349,0.37710677,0.19285349,20,220.48262,106.95565,2737.98,355.10933,False,32.666667,,,,,,,,,
+Shielded,empty_015,empty,1408014,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,32.666667,0.33804266,,1.3332337,0.1554526,0.009788074,0.37710677,0.19285349,0.37710677,0.19285349,20,220.48262,106.95565,3078.8647,360.23267,False,32.666667,0,0,0,0,0,0,0,0,0
+B60,empty_015,empty,1408014,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,2.6666667,0.81198967,,1.6028679,0.43598031,0.061358238,0.53164782,0.39360192,0.53164782,0.39360192,0,20.948893,4.5256277,3628.212,967.134,False,2.6666667,,,,,,,,,
+Hybrid_080000,empty_015,empty,1408014,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,80.666667,0.29273587,,1.3185606,0.30031081,0.01304627,0.54048095,0.21366562,0.54048095,0.21366562,4.6666667,305.31488,132.37454,4091.0573,1248.8633,False,80.666667,0,0,0,0,0,0,1.067848,0.086421709,0.067114827
+Classical,empty_016,empty,1408015,58,True,True,False,False,True,False,False,False,False,True,collision,False,22.413793,0.65918107,,1.9850735,0.33851138,0.020663514,0.83898821,0.19502345,0.83898821,0.19502345,53.448276,-201.55627,-106.83791,2789.4879,346.73621,True,8.6666667,,,,,,,,,
+Shielded,empty_016,empty,1408015,58,True,True,False,False,True,False,False,False,False,True,collision,False,22.413793,0.65918107,,1.9850735,0.33851138,0.020663514,0.83898821,0.19502345,0.83898821,0.19502345,53.448276,-201.55627,-106.83791,3046.1931,351.5569,True,8.6666667,0,0,0,0,0,0,0,0,0
+B60,empty_016,empty,1408015,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.1372461,,1.7454586,0.051737385,0.06771596,1.2482948,0.38667658,1.2482948,0.38667658,0,-7.7423873,-6.6987973,3375.5253,889.48533,False,0,,,,,,,,,
+Hybrid_080000,empty_016,empty,1408015,53,True,True,False,False,True,False,False,False,False,True,collision,False,20.754717,0.70726689,,1.9594996,0.32525622,0.031300239,0.86238959,0.2388383,0.86238959,0.2388383,30.188679,-210.05484,-119.55544,4285.6113,1292.6623,True,7.3333333,5,9.4339623,5,9.4339623,0,0,1.0625588,0.037409944,0.12641897
+Classical,empty_017,empty,1408016,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,73.333333,0.34794668,,2.4585542,0.021794304,0.0083738101,0.3104691,0.15602145,0.3104691,0.15602145,46,318.89906,133.03925,2797.3993,353.104,False,73.333333,,,,,,,,,
+Shielded,empty_017,empty,1408016,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,73.333333,0.34794668,,2.4585542,0.021794304,0.0083738101,0.3104691,0.15602145,0.3104691,0.15602145,46,318.89906,133.03925,3205.2387,368.44267,False,73.333333,0,0,0,0,0,0,0,0,0
+B60,empty_017,empty,1408016,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,32.666667,0.55253886,,2.4585542,0.40554359,0.064096248,0.63966151,0.36827323,0.63966151,0.36827323,4,147.22917,58.37369,3510.8347,922.15933,False,32.666667,,,,,,,,,
+Hybrid_080000,empty_017,empty,1408016,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,75.333333,0.31762917,,2.4585542,0.35499825,0.013535413,0.49539014,0.19965217,0.49539014,0.19965217,12,314.20274,130.65705,4299.2673,1315.2127,False,75.333333,0,0,0,0,0,0,1.0192151,0.071457777,0.13912671
+Classical,empty_018,empty,1408017,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,16,0.40234024,,1.4312875,0.021078357,0.0067909381,0.26018529,0.26956653,0.26018529,0.26956653,4,177.31851,71.678495,2892.898,368.768,False,16,,,,,,,,,
+Shielded,empty_018,empty,1408017,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,16,0.40234024,,1.4312875,0.021078357,0.0067909381,0.26018529,0.26956653,0.26018529,0.26956653,4,177.31851,71.678495,3197.3747,370.75333,False,16,0,0,0,0,0,0,0,0,0
+B60,empty_018,empty,1408017,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.2193672,,1.3421327,0.13230851,0.041588118,0.70850273,0.42288533,0.70850273,0.42288533,0,-6.8891164,-2.1576716,3805.3747,1015.1327,False,0,,,,,,,,,
+Hybrid_080000,empty_018,empty,1408017,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,73.333333,0.32835892,,1.4138303,0.021463919,0.0072036428,0.26052492,0.28238476,0.26052492,0.28238476,0,294.73973,123.40444,4286.1667,1310.59,False,73.333333,0,0,0,0,0,0,1.0944489,0.087777539,0.12349864
+Classical,empty_019,empty,1408018,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36,0.26042364,,0.68420877,0.021179582,0.0068205172,0.15592533,0.25387655,0.15592533,0.25387655,0,234.38446,101.91029,2960.5833,371.94733,False,36,,,,,,,,,
+Shielded,empty_019,empty,1408018,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36,0.26042364,,0.68420877,0.021179582,0.0068205172,0.15592533,0.25387655,0.15592533,0.25387655,0,234.38446,101.91029,3181.5547,363.38267,False,36,0,0,0,0,0,0,0,0,0
+B60,empty_019,empty,1408018,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,0.77719732,,0.68420877,0.15518144,0.070241925,0.57481314,0.36804437,0.57481314,0.36804437,0,39.35713,26.146569,3435.192,897.25,False,0,,,,,,,,,
+Hybrid_080000,empty_019,empty,1408018,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,82.666667,0.17474614,,0.68420877,0.021212078,0.0068966869,0.15685047,0.26071965,0.15685047,0.26071965,0,341.25178,157.99278,4465.018,1354.328,False,82.666667,0,0,0,0,0,0,1.0866949,0.092946784,0.13557596
+Classical,empty_020,empty,1408019,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,44,0.52813823,,2.4691376,0.020747577,0.0069681572,0.27749622,0.29196742,0.27749622,0.29196742,4.6666667,206.93375,74.995343,2774.6587,349.95133,False,44,,,,,,,,,
+Shielded,empty_020,empty,1408019,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,44,0.52813823,,2.4691376,0.020747577,0.0069681572,0.27749622,0.29196742,0.27749622,0.29196742,4.6666667,206.93375,74.995343,3169.1793,365.632,False,44,0,0,0,0,0,0,0,0,0
+B60,empty_020,empty,1408019,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,12.666667,1.0447034,,2.347017,0.21732764,0.060196722,0.81300251,0.42184605,0.81300251,0.42184605,0,60.039204,17.242819,3358.2927,882.316,False,12.666667,,,,,,,,,
+Hybrid_080000,empty_020,empty,1408019,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,58,0.48751304,,2.4216664,0.022057131,0.0073451818,0.28439943,0.31183244,0.28439943,0.31183244,0,248.05133,91.942029,4249.4167,1295.1773,False,58,0,0,0,0,0,0,1.0224451,0.072324664,0.099919715
+Classical,empty_021,empty,1408020,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,38,0.26921996,,3.0320202,0.24620295,0.009884099,0.36672431,0.20468891,0.36672431,0.20468891,22.666667,240.15158,124.56886,2880.2107,367.99133,False,38,,,,,,,,,
+Shielded,empty_021,empty,1408020,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,38,0.26921996,,3.0320202,0.24620295,0.009884099,0.36672431,0.20468891,0.36672431,0.20468891,22.666667,240.15158,124.56886,3160.3133,366.696,False,38,0,0,0,0,0,0,0,0,0
+B60,empty_021,empty,1408020,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.398764,,3.121788,0.047422267,0.059898194,1.3297211,0.38401201,1.3297211,0.38401201,0,-21.150602,-8.1412457,3776.9013,971.53333,False,0,,,,,,,,,
+Hybrid_080000,empty_021,empty,1408020,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78,0.23200672,,2.9808912,0.13493806,0.012521286,0.29024947,0.21115326,0.29024947,0.21115326,16.666667,315.43705,143.50027,4198.9667,1284.1707,False,78,0,0,0,0,0,0,1.061042,0.069390484,0.16851449
+Classical,empty_022,empty,1408021,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,59.333333,0.45042138,,1.5749681,0.0034814586,0.0070613787,0.14654245,0.29153412,0.14654245,0.29153412,0,252.02851,100.09257,3135.9993,403.40533,False,59.333333,,,,,,,,,
+Shielded,empty_022,empty,1408021,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,59.333333,0.45042138,,1.5749681,0.0034814586,0.0070613787,0.14654245,0.29153412,0.14654245,0.29153412,0,252.02851,100.09257,3424.73,395.00267,False,59.333333,0,0,0,0,0,0,0,0,0
+B60,empty_022,empty,1408021,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.3025251,,3.4387758,0.058585847,0.043165081,1.2491974,0.38010088,1.2491974,0.38010088,0,-43.417059,-23.077958,3569.9693,960.33467,False,0,,,,,,,,,
+Hybrid_080000,empty_022,empty,1408021,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,66,0.4028416,,1.4590804,0.0083262597,0.0069487883,0.16297879,0.31009894,0.16297879,0.31009894,0,283.93242,113.75206,4288.3233,1311.736,False,66,0,0,0,0,0,0,0.98339985,0.07262151,0.08432879
+Classical,empty_023,empty,1408022,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,45.333333,0.47082121,,1.3606419,0.020835175,0.0069682207,0.23451075,0.29503961,0.23451075,0.29503961,1.3333333,217.95756,82.309604,2855.7667,360.69667,False,45.333333,,,,,,,,,
+Shielded,empty_023,empty,1408022,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,45.333333,0.47082121,,1.3606419,0.020835175,0.0069682207,0.23451075,0.29503961,0.23451075,0.29503961,1.3333333,217.95756,82.309604,3198.5307,366.574,False,45.333333,0,0,0,0,0,0,0,0,0
+B60,empty_023,empty,1408022,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,11.333333,1.2124834,,1.1824676,0.30901874,0.031965152,0.74788902,0.42460611,0.74788902,0.42460611,2.6666667,41.352283,1.6398612,3115.14,817.608,False,11.333333,,,,,,,,,
+Hybrid_080000,empty_023,empty,1408022,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,62,0.41931869,,1.3423152,0.022074229,0.0072741761,0.24243143,0.31256299,0.24243143,0.31256299,0,264.98904,102.8932,4496.4227,1373.7667,False,62,0,0,0,0,0,0,1.0262995,0.074393708,0.10768896
+Classical,empty_024,empty,1408023,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,28,0.3680685,,3.2808758,0.12633735,0.0097456803,0.36468504,0.1690391,0.36468504,0.1690391,38.666667,200.79868,94.035711,2630.5513,331.33333,False,28,,,,,,,,,
+Shielded,empty_024,empty,1408023,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,28,0.3680685,,3.2808758,0.12633735,0.0097456803,0.36468504,0.1690391,0.36468504,0.1690391,38.666667,200.79868,94.035711,2913.924,335.79933,False,28,0,0,0,0,0,0,0,0,0
+B60,empty_024,empty,1408023,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,0.90388567,,2.8898461,0.084193718,0.059247202,1.1466543,0.39887675,1.1466543,0.39887675,0,20.080654,10.513793,2990.484,780.14333,False,0,,,,,,,,,
+Hybrid_080000,empty_024,empty,1408023,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,55.333333,0.35382708,,3.243147,0.14319034,0.011350212,0.41043104,0.19395561,0.41043104,0.19395561,13.333333,242.42023,100.49992,3904.6153,1191.0913,False,55.333333,0,0,0,0,0,0,1.1145259,0.074121143,0.16744061
+Classical,empty_025,empty,1408024,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,27.333333,0.27471649,,2.8905396,0.24300072,0.0098058791,0.36284695,0.16598403,0.36284695,0.16598403,37.333333,208.19416,104.52817,2646.986,336.074,False,27.333333,,,,,,,,,
+Shielded,empty_025,empty,1408024,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,27.333333,0.27471649,,2.8905396,0.24300072,0.0098058791,0.36284695,0.16598403,0.36284695,0.16598403,37.333333,208.19416,104.52817,2835.5193,335.298,False,27.333333,0,0,0,0,0,0,0,0,0
+B60,empty_025,empty,1408024,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,0.94043738,,2.5925155,0.073117194,0.063112963,1.1946519,0.38289158,1.1946519,0.38289158,0,8.8437436,7.1011929,3149.7673,829.60133,False,0,,,,,,,,,
+Hybrid_080000,empty_025,empty,1408024,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,60.666667,0.2658214,,2.8905396,0.23367062,0.013772238,0.39410957,0.18394708,0.39410957,0.18394708,18.666667,258.16603,111.27868,3961.412,1204.7933,False,60.666667,15,10,15,10,0,0,1.0955461,0.068090665,0.14669604
+Classical,empty_026,empty,1408025,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,43.333333,0.20153467,,2.1181451,0.004149674,0.00807002,0.12211564,0.20321099,0.12211564,0.20321099,0,264.7788,140.80734,2412.9653,308.184,False,43.333333,,,,,,,,,
+Shielded,empty_026,empty,1408025,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,43.333333,0.20153467,,2.1181451,0.004149674,0.00807002,0.12211564,0.20321099,0.12211564,0.20321099,0,264.7788,140.80734,2797.2667,324.89067,False,43.333333,0,0,0,0,0,0,0,0,0
+B60,empty_026,empty,1408025,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,6,0.97178653,,1.9483888,0.079378957,0.056109555,1.0540022,0.40779194,1.0540022,0.40779194,0,28.88726,29.471466,3695.286,992.82867,False,6,,,,,,,,,
+Hybrid_080000,empty_026,empty,1408025,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,96,0.11311137,,2.1181451,0.046102304,0.0087640231,0.14408136,0.20915551,0.14408136,0.20915551,0,381.36642,194.46746,3821.2567,1163.89,False,96,0,0,0,0,0,0,1.0492958,0.096463188,0.11399826
+Classical,empty_027,empty,1408026,49,True,True,False,False,True,False,False,False,False,True,collision,False,26.530612,0.50592055,,1.303515,0.30591034,0.024457985,0.81617495,0.19900181,0.81617495,0.19900181,51.020408,-200.29671,-116.30614,2608.0122,327.13061,True,8.6666667,,,,,,,,,
+Shielded,empty_027,empty,1408026,49,True,True,False,False,True,False,False,False,False,True,collision,False,26.530612,0.50592055,,1.303515,0.30591034,0.024457985,0.81617495,0.19900181,0.81617495,0.19900181,51.020408,-200.29671,-116.30614,3478.4918,400.71837,True,8.6666667,0,0,0,0,0,0,0,0,0
+B60,empty_027,empty,1408026,125,True,True,False,False,True,False,False,False,False,True,collision,False,69.6,0.27646845,,1.303515,0.4746433,0.040625235,0.67768751,0.46319414,0.67768751,0.46319414,0,-46.611238,35.332426,3239.2944,841.4768,True,58,,,,,,,,,
+Hybrid_080000,empty_027,empty,1408026,45,True,True,False,False,True,False,False,False,False,True,collision,False,26.666667,0.52544366,,1.303515,0.34954254,0.028606976,0.83138967,0.24421898,0.83138967,0.24421898,40,-207.34407,-127.17129,3894.9089,1201.6333,True,8,5,11.111111,5,11.111111,0,0,1.1790136,0.042215406,0.16673569
+Classical,empty_028,empty,1408027,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.47237503,,2.3592311,0.021278194,0.0070529536,0.22281893,0.28902498,0.22281893,0.28902498,0,243.58544,94.447331,2558.7733,321.236,False,57.333333,,,,,,,,,
+Shielded,empty_028,empty,1408027,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.47237503,,2.3592311,0.021278194,0.0070529536,0.22281893,0.28902498,0.22281893,0.28902498,0,243.58544,94.447331,2778.604,318.54667,False,57.333333,0,0,0,0,0,0,0,0,0
+B60,empty_028,empty,1408027,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,8.6666667,1.182483,,2.616238,0.25366062,0.044296791,0.74386917,0.42020498,0.74386917,0.42020498,0,24.862171,3.4432181,2924.1333,766.03333,False,8.6666667,,,,,,,,,
+Hybrid_080000,empty_028,empty,1408027,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,64.666667,0.4108335,,2.2688419,0.022521636,0.0069452605,0.2430199,0.30882026,0.2430199,0.30882026,0,278.28136,109.81114,4344.5107,1310.0907,False,64.666667,0,0,0,0,0,0,1.0354324,0.076640899,0.10460846
+Classical,empty_029,empty,1408028,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,40,0.21346024,,1.677377,0.024194418,0.0090894699,0.17314791,0.20400595,0.17314791,0.20400595,7.3333333,257.69611,137.01774,2769.0813,366.07667,False,40,,,,,,,,,
+Shielded,empty_029,empty,1408028,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,40,0.21346024,,1.677377,0.024194418,0.0090894699,0.17314791,0.20400595,0.17314791,0.20400595,7.3333333,257.69611,137.01774,2787.152,323.15733,False,40,0,0,0,0,0,0,0,0,0
+B60,empty_029,empty,1408028,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.8804154,,3.591367,0.048131872,0.049998092,1.3038522,0.40158358,1.3038522,0.40158358,0,-33.741495,-15.412753,3175.898,858.83733,False,0,,,,,,,,,
+Hybrid_080000,empty_029,empty,1408028,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,92,0.13628422,,1.5915869,0.11851386,0.011934391,0.26932134,0.21116922,0.26932134,0.21116922,2,364.21022,179.46587,3848.1853,1184.3027,False,92,0,0,0,0,0,0,1.0459557,0.090466817,0.12285275
+Classical,empty_030,empty,1408029,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36.666667,0.24561088,,1.5440955,0.024096792,0.0089686052,0.18657871,0.21938947,0.18657871,0.21938947,0,243.65069,124.91382,2521.4133,322.69667,False,36.666667,,,,,,,,,
+Shielded,empty_030,empty,1408029,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36.666667,0.24561088,,1.5440955,0.024096792,0.0089686052,0.18657871,0.21938947,0.18657871,0.21938947,0,243.65069,124.91382,2838.3267,329.02,False,36.666667,0,0,0,0,0,0,0,0,0
+B60,empty_030,empty,1408029,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.6408487,,1.8163549,0.10969802,0.040873856,0.66640581,0.27902778,0.66640581,0.27902778,1.3333333,-32.588125,-15.565455,3216.978,845.326,False,0,,,,,,,,,
+Hybrid_080000,empty_030,empty,1408029,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,89.333333,0.1647396,,1.487516,0.09813168,0.0097350928,0.25507948,0.22653038,0.25507948,0.22653038,0.66666667,355.19794,171.22404,3798.8753,1154.2567,False,89.333333,0,0,0,0,0,0,1.0146997,0.091032546,0.076628351
+Classical,single_001,single,1408030,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,38,0.24650867,1.7425908,2.7871356,0.24941156,0.0098390714,0.41751885,0.18547229,0.41751885,0.18547229,23.333333,241.15692,125.91942,2263.704,273.688,False,38,,,,,,,,,
+Shielded,single_001,single,1408030,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,38,0.24650867,1.7425908,2.7871356,0.24941156,0.0098390714,0.41751885,0.18547229,0.41751885,0.18547229,23.333333,241.15692,125.91942,2861.2913,327.15933,False,38,0,0,0,0,0,0,0,0,0
+B60,single_001,single,1408030,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.8118065,2.2984695,3.5254652,0.078564569,0.060637351,1.2727597,0.40019024,1.2727597,0.40019024,0,-35.875504,-18.4354,3156.5373,785.18933,False,0,,,,,,,,,
+Hybrid_080000,single_001,single,1408030,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,88,0.20153139,1.7015992,2.6945242,0.18196346,0.013924964,0.36490784,0.19448835,0.36490784,0.19448835,16.666667,334.47692,156.43735,3557.368,1048.992,False,88,0,0,0,0,0,0,1.0328838,0.072905348,0.14196116
+Classical,single_002,single,1408031,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,41.333333,0.25565605,0.69939668,2.2623178,0.021199605,0.0068337998,0.16457425,0.2496639,0.16457425,0.2496639,0,243.99255,105.68239,2610.4873,314.288,False,41.333333,,,,,,,,,
+Shielded,single_002,single,1408031,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,41.333333,0.25565605,0.69939668,2.2623178,0.021199605,0.0068337998,0.16457425,0.2496639,0.16457425,0.2496639,0,243.99255,105.68239,2845.964,317.808,False,41.333333,0,0,0,0,0,0,0,0,0
+B60,single_002,single,1408031,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.5391514,0.69939668,2.2623178,0.14380378,0.043157978,0.86626252,0.38366043,0.86626252,0.38366043,6.6666667,-26.856828,-9.3520884,3027.8807,755.834,False,0,,,,,,,,,
+Hybrid_080000,single_002,single,1408031,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,81.333333,0.17198416,0.69939668,2.2623178,0.026552692,0.0069104844,0.17267753,0.25830814,0.17267753,0.25830814,0,339.77192,156.44074,4234.9067,1246.8687,False,81.333333,0,0,0,0,0,0,1.0690704,0.093273815,0.12047587
+Classical,single_003,single,1408032,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,40,0.26239932,2.5945361,2.5375481,0.013913174,0.0069358112,0.12288369,0.2557447,0.12288369,0.2557447,0,241.2456,104.4606,2670.4373,321.39933,False,40,,,,,,,,,
+Shielded,single_003,single,1408032,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,40,0.26239932,2.5945361,2.5375481,0.013913174,0.0069358112,0.12288369,0.2557447,0.12288369,0.2557447,0,241.2456,104.4606,2893.378,321.94,False,40,0,0,0,0,0,0,0,0,0
+B60,single_003,single,1408032,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,17.333333,0.96717494,2.5945361,2.1029035,0.15479635,0.074059837,0.71872941,0.37514848,0.71872941,0.37514848,0,81.853864,19.713116,3109.154,782.84867,False,17.333333,,,,,,,,,
+Hybrid_080000,single_003,single,1408032,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,80,0.18214565,2.5945361,2.5090067,0.014556571,0.0069027923,0.12676908,0.26407752,0.12676908,0.26407752,0,335.954,153.61148,3999.4213,1164.812,False,80,0,0,0,0,0,0,1.0424882,0.090658053,0.11503554
+Classical,single_004,single,1408033,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,67.333333,0.32687302,1.0989981,2.526068,0.021293302,0.0070755696,0.22134213,0.24964246,0.22134213,0.24964246,0,279.06588,117.22416,2608.8313,313.13333,False,67.333333,,,,,,,,,
+Shielded,single_004,single,1408033,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,67.333333,0.32687302,1.0989981,2.526068,0.021293302,0.0070755696,0.22134213,0.24964246,0.22134213,0.24964246,0,279.06588,117.22416,2833.432,313.01733,False,67.333333,0,0,0,0,0,0,0,0,0
+B60,single_004,single,1408033,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.496381,1.0989981,2.526068,0.096671457,0.055096613,1.2250344,0.37808,1.2250344,0.37808,2,-33.864867,-16.290162,3051.0753,759.87467,False,0,,,,,,,,,
+Hybrid_080000,single_004,single,1408033,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.25751645,1.0989981,2.4655191,0.026212306,0.0070004684,0.23981328,0.26558993,0.23981328,0.26558993,0,320.16136,137.08948,3815.612,1117.888,False,74.666667,0,0,0,0,0,0,1.0617911,0.084102902,0.13222657
+Classical,single_005,single,1408034,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,39.333333,0.31802845,0.76406225,0.73716033,0.021193266,0.0069219585,0.2358986,0.25934435,0.2358986,0.25934435,2,226.6569,92.658838,2350.25,281.39533,False,39.333333,,,,,,,,,
+Shielded,single_005,single,1408034,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,39.333333,0.31802845,0.76406225,0.73716033,0.021193266,0.0069219585,0.2358986,0.25934435,0.2358986,0.25934435,2,226.6569,92.658838,2823.0907,315.77733,False,39.333333,0,0,0,0,0,0,0,0,0
+B60,single_005,single,1408034,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,26,0.51433454,1.8929445,0.66645069,0.48051498,0.052722053,0.67074883,0.39898438,0.67074883,0.39898438,10.666667,116.14573,37.03554,3288.0793,825.11,False,26,,,,,,,,,
+Hybrid_080000,single_005,single,1408034,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,72.666667,0.24361512,0.71512083,0.72345038,0.031337234,0.0071244086,0.25029287,0.27358512,0.25029287,0.27358512,0,306.90274,131.88145,3820.102,1119.7913,False,72.666667,0,0,0,0,0,0,1.0718008,0.089063866,0.11150479
+Classical,single_006,single,1408035,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,18,0.46169717,1.1434394,1.5498404,0.021297777,0.0076861838,0.27233128,0.26019805,0.27233128,0.26019805,4.6666667,179.20498,78.205057,2279.4927,277.39,False,18,,,,,,,,,
+Shielded,single_006,single,1408035,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,18,0.46169717,1.1434394,1.5498404,0.021297777,0.0076861838,0.27233128,0.26019805,0.27233128,0.26019805,4.6666667,179.20498,78.205057,2922.6373,328.53667,False,18,0,0,0,0,0,0,0,0,0
+B60,single_006,single,1408035,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.4071648,0.36295785,1.1729502,0.3038115,0.048114253,0.63575868,0.33651522,0.63575868,0.33651522,11.333333,-37.202989,-9.8978667,2704.0587,691.35933,False,0,,,,,,,,,
+Hybrid_080000,single_006,single,1408035,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.39239988,1.1434394,1.4674997,0.027348521,0.0083451722,0.27380833,0.27410044,0.27380833,0.27410044,0.66666667,294.00995,122.89375,2458.904,735.87867,False,74.666667,0,0,0,0,0,0,1.0702466,0.085873624,0.1113221
+Classical,single_007,single,1408036,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,23.333333,0.33617977,0.72903766,2.3207158,0.022343862,0.0068342791,0.2601763,0.25093413,0.2601763,0.25093413,6,194.24323,79.149737,2741.5347,333.00533,False,23.333333,,,,,,,,,
+Shielded,single_007,single,1408036,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,23.333333,0.33617977,0.72903766,2.3207158,0.022343862,0.0068342791,0.2601763,0.25093413,0.2601763,0.25093413,6,194.24323,79.149737,2287.8587,256.598,False,23.333333,0,0,0,0,0,0,0,0,0
+B60,single_007,single,1408036,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.3157396,0.50986006,2.4874754,0.145676,0.031808924,0.72558311,0.38351606,0.72558311,0.38351606,9.3333333,-52.448588,-28.963942,3743.26,929.12533,False,0,,,,,,,,,
+Hybrid_080000,single_007,single,1408036,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,72,0.27102602,0.71573058,2.2406353,0.023071474,0.0074067481,0.25930216,0.26329493,0.25930216,0.26329493,0,296.94624,124.95963,3813.3153,1115.0613,False,72,0,0,0,0,0,0,1.0481308,0.086438546,0.11465307
+Classical,single_008,single,1408037,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,77.333333,0.20492932,1.7622462,3.8527378,0.018666048,0.0057523571,0.39119593,0.14961201,0.39119593,0.14961201,6.6666667,314.66437,140.01125,2681.4233,324.138,False,77.333333,,,,,,,,,
+Shielded,single_008,single,1408037,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,77.333333,0.20492932,1.7622462,3.8527378,0.018666048,0.0057523571,0.39119593,0.14961201,0.39119593,0.14961201,6.6666667,314.66437,140.01125,2821.3427,318.22933,False,77.333333,0,0,0,0,0,0,0,0,0
+B60,single_008,single,1408037,144,True,True,False,False,True,False,False,False,False,True,collision,False,38.888889,0.32233264,1.0408606,3.3511418,0.41316691,0.058300798,0.8370088,0.42050696,0.8370088,0.42050696,0,-85.080002,13.291795,3379.1604,838.70833,True,37.333333,,,,,,,,,
+Hybrid_080000,single_008,single,1408037,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,80,0.15114382,1.7312663,3.7925187,0.028323632,0.0082168561,0.3992167,0.17299745,0.3992167,0.17299745,1.3333333,347.43458,154.75302,3827.398,1119.0433,False,80,0,0,0,0,0,0,1.0074881,0.089798785,0.063453809
+Classical,single_009,single,1408038,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70.666667,0.29199264,2.2545894,1.1836314,0.012208609,0.0070884039,0.1771584,0.24060062,0.1771584,0.24060062,0,291.73733,126.03915,2411.1367,293.916,False,70.666667,,,,,,,,,
+Shielded,single_009,single,1408038,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70.666667,0.29199264,2.2545894,1.1836314,0.012208609,0.0070884039,0.1771584,0.24060062,0.1771584,0.24060062,0,291.73733,126.03915,3048.2873,343.51933,False,70.666667,0,0,0,0,0,0,0,0,0
+B60,single_009,single,1408038,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.7738718,1.5378347,1.1836314,0.17756197,0.04334285,1.0662365,0.40179546,1.0662365,0.40179546,4.6666667,-40.565383,-17.950023,3095.2947,798.67933,False,0,,,,,,,,,
+Hybrid_080000,single_009,single,1408038,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,76.666667,0.22988334,2.2545894,1.1836314,0.021139661,0.0069924114,0.19059602,0.25664223,0.19059602,0.25664223,0,329.41147,144.1526,3713.9067,1108.4267,False,76.666667,0,0,0,0,0,0,0.99445992,0.082502813,0.082308242
+Classical,single_010,single,1408039,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,27.333333,0.31060054,0.91762932,0.70432562,0.017770625,0.0076927398,0.14319239,0.26497098,0.14319239,0.26497098,0,215.10017,100.88907,2495.3687,301.45267,False,27.333333,,,,,,,,,
+Shielded,single_010,single,1408039,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,27.333333,0.31060054,0.91762932,0.70432562,0.017770625,0.0076927398,0.14319239,0.26497098,0.14319239,0.26497098,0,215.10017,100.88907,2890.0107,325.242,False,27.333333,0,0,0,0,0,0,0,0,0
+B60,single_010,single,1408039,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,12,0.84862319,0.96278386,0.67840502,0.30156884,0.11740003,0.68065064,0.34727659,0.68065064,0.34727659,0.66666667,64.828181,14.93926,2989.4147,763.836,False,12,,,,,,,,,
+Hybrid_080000,single_010,single,1408039,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,84.666667,0.22791495,0.94705102,0.70432562,0.03059082,0.007685865,0.14853633,0.27017432,0.14853633,0.27017432,0,335.94088,155.25493,3711.484,1098.9227,False,84.666667,0,0,0,0,0,0,1.0306032,0.087611338,0.088670117
+Classical,single_011,single,1408040,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,28,0.23323887,0.74640277,2.4562802,0.021145228,0.0063495982,0.15692846,0.23367835,0.15692846,0.23367835,0,228.80901,104.25935,2673.5753,322.35267,False,28,,,,,,,,,
+Shielded,single_011,single,1408040,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,28,0.23323887,0.74640277,2.4562802,0.021145228,0.0063495982,0.15692846,0.23367835,0.15692846,0.23367835,0,228.80901,104.25935,2949.4547,325.94067,False,28,0,0,0,0,0,0,0,0,0
+B60,single_011,single,1408040,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.7385878,0.21014539,3.0935631,0.26837395,0.044771132,0.64323072,0.26827923,0.64323072,0.26827923,23.333333,-88.498786,-19.178237,3074.196,782.03867,False,0,,,,,,,,,
+Hybrid_080000,single_011,single,1408040,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,91.333333,0.14508398,0.74640277,2.393497,0.027660796,0.0071287013,0.16423974,0.24061721,0.16423974,0.24061721,0,361.62265,176.66351,3821.7293,1121.674,False,91.333333,0,0,0,0,0,0,1.0366763,0.0964617,0.09558206
+Classical,single_012,single,1408041,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,34.666667,0.45399582,0.55671692,1.1744796,0.021421204,0.0069124382,0.21667839,0.29746143,0.21667839,0.29746143,2,200.93067,76.226509,2802.818,347.46133,False,34.666667,,,,,,,,,
+Shielded,single_012,single,1408041,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,34.666667,0.45399582,0.55671692,1.1744796,0.021421204,0.0069124382,0.21667839,0.29746143,0.21667839,0.29746143,2,200.93067,76.226509,2815.108,314.74933,False,34.666667,0,0,0,0,0,0,0,0,0
+B60,single_012,single,1408041,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.8420266,0.39829505,3.7943129,0.14605544,0.043563494,1.1501027,0.33895219,1.1501027,0.33895219,15.333333,-61.588952,-34.324993,3086.1227,763.802,False,0,,,,,,,,,
+Hybrid_080000,single_012,single,1408041,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,62,0.3950846,0.54930446,1.099736,0.024543018,0.007263885,0.22072412,0.31165141,0.22072412,0.31165141,0,266.55949,104.50006,4903.1453,1466.6447,False,62,0,0,0,0,0,0,1.0451722,0.076280558,0.13508471
+Classical,single_013,single,1408042,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,34,0.25646949,1.7385869,2.3957965,0.023957337,0.0082445856,0.23277387,0.21073783,0.23277387,0.21073783,3.3333333,233.52964,116.72102,2633.2987,315.43733,False,34,,,,,,,,,
+Shielded,single_013,single,1408042,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,34,0.25646949,1.7385869,2.3957965,0.023957337,0.0082445856,0.23277387,0.21073783,0.23277387,0.21073783,3.3333333,233.52964,116.72102,3007.858,335.698,False,34,0,0,0,0,0,0,0,0,0
+B60,single_013,single,1408042,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,9.3333333,0.77839911,2.5630504,2.0485579,0.38412813,0.097090647,0.69278418,0.40188847,0.69278418,0.40188847,0,48.277211,10.444224,3186.7473,794.82867,False,9.3333333,,,,,,,,,
+Hybrid_080000,single_013,single,1408042,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,87.333333,0.17850714,1.7452042,2.3704979,0.029024028,0.0089721301,0.24443836,0.22011795,0.24443836,0.22011795,0,348.2444,165.0099,4101.0693,1216.5733,False,87.333333,0,0,0,0,0,0,1.0087777,0.091963981,0.060903315
+Classical,single_014,single,1408043,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,20,0.38148391,2.2806097,2.1152224,0.02110153,0.0068045279,0.21392558,0.28257457,0.21392558,0.28257457,0.66666667,188.46627,77.336144,2782.8107,341.184,False,20,,,,,,,,,
+Shielded,single_014,single,1408043,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,20,0.38148391,2.2806097,2.1152224,0.02110153,0.0068045279,0.21392558,0.28257457,0.21392558,0.28257457,0.66666667,188.46627,77.336144,2997.5187,327.58467,False,20,0,0,0,0,0,0,0,0,0
+B60,single_014,single,1408043,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,0.92595383,1.5904526,2.1152224,0.17075535,0.065713965,0.55638927,0.29815548,0.55638927,0.29815548,4,23.767907,14.792979,3901.38,1003.71,False,0,,,,,,,,,
+Hybrid_080000,single_014,single,1408043,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.30059102,2.267071,2.0818943,0.027084943,0.0068024389,0.21447852,0.29226292,0.21447852,0.29226292,0,302.77574,129.73176,5090.998,1531.1813,False,74.666667,0,0,0,0,0,0,1.0570874,0.087324708,0.098057594
+Classical,single_015,single,1408044,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,20,0.29562448,2.463918,1.7070368,0.02107097,0.0067877977,0.28723642,0.22727463,0.28723642,0.22727463,5.3333333,198.59106,88.21642,3231.6827,397.91267,False,20,,,,,,,,,
+Shielded,single_015,single,1408044,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,20,0.29562448,2.463918,1.7070368,0.02107097,0.0067877977,0.28723642,0.22727463,0.28723642,0.22727463,5.3333333,198.59106,88.21642,3274.912,375.096,False,20,0,0,0,0,0,0,0,0,0
+B60,single_015,single,1408044,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.8605291,2.3693287,4.1835193,0.053942955,0.064937326,1.3163179,0.37567318,1.3163179,0.37567318,0,-33.394469,-13.071743,3202.178,806.03933,False,0,,,,,,,,,
+Hybrid_080000,single_015,single,1408044,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,82,0.22055897,2.4119631,1.625783,0.024412607,0.008419773,0.2921996,0.24166719,0.2921996,0.24166719,0,324.29479,145.67551,3644.8027,1079.5567,False,82,0,0,0,0,0,0,1.0657872,0.093658478,0.1020849
+Classical,single_016,single,1408045,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,58,0.27148401,0.90944022,1.3670242,0.020210549,0.0069944444,0.20580541,0.24676579,0.20580541,0.24676579,0,268.60221,114.69466,3208.4013,380.20333,False,58,,,,,,,,,
+Shielded,single_016,single,1408045,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,58,0.27148401,0.90944022,1.3670242,0.020210549,0.0069944444,0.20580541,0.24676579,0.20580541,0.24676579,0,268.60221,114.69466,3180.3573,349.02533,False,58,0,0,0,0,0,0,0,0,0
+B60,single_016,single,1408045,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,24.666667,0.91498714,1.8795891,1.1102346,0.33737965,0.034627843,0.79033218,0.38923827,0.79033218,0.38923827,7.3333333,85.614265,16.967019,3067.096,764.80133,False,24.666667,,,,,,,,,
+Hybrid_080000,single_016,single,1408045,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,77.333333,0.2027433,0.84874694,1.3648573,0.034644287,0.0077574723,0.21381194,0.26082657,0.21381194,0.26082657,0,327.07974,145.42938,3926.4673,1163.3913,False,77.333333,0,0,0,0,0,0,1.0395116,0.088041604,0.1057719
+Classical,single_017,single,1408046,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,32.666667,0.26300349,0.63522309,1.1337283,0.02105491,0.0077639655,0.24126622,0.22243222,0.24126622,0.22243222,1.3333333,229.70348,113.07465,3180.866,389.596,False,32.666667,,,,,,,,,
+Shielded,single_017,single,1408046,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,32.666667,0.26300349,0.63522309,1.1337283,0.02105491,0.0077639655,0.24126622,0.22243222,0.24126622,0.22243222,1.3333333,229.70348,113.07465,3354.25,399.98333,False,32.666667,0,0,0,0,0,0,0,0,0
+B60,single_017,single,1408046,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,16.666667,0.7352148,0.55894481,1.8190855,0.33445406,0.062807274,0.83309948,0.42363884,0.83309948,0.42363884,0.66666667,72.794343,51.092598,3293.7073,824.80133,False,16.666667,,,,,,,,,
+Hybrid_080000,single_017,single,1408046,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,87.333333,0.18106706,0.63731053,1.0957154,0.026731251,0.0081936896,0.24857062,0.23158984,0.24857062,0.23158984,2,346.78986,164.69005,3845.5533,1115.7207,False,87.333333,0,0,0,0,0,0,1.0367141,0.094221721,0.05431956
+Classical,single_018,single,1408047,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,56.666667,0.34413399,1.7998267,2.159912,0.020236032,0.0070083418,0.23430119,0.2634403,0.23430119,0.2634403,0,254.50098,103.69839,2623.4353,319.51933,False,56.666667,,,,,,,,,
+Shielded,single_018,single,1408047,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,56.666667,0.34413399,1.7998267,2.159912,0.020236032,0.0070083418,0.23430119,0.2634403,0.23430119,0.2634403,0,254.50098,103.69839,2952.8453,345.08267,False,56.666667,0,0,0,0,0,0,0,0,0
+B60,single_018,single,1408047,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.8736302,1.3344396,3.2086814,0.15448233,0.051950307,1.045209,0.35419605,1.045209,0.35419605,8,-45.682413,-23.093222,2638.7433,667.29533,False,0,,,,,,,,,
+Hybrid_080000,single_018,single,1408047,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,71.333333,0.28260769,1.7975906,2.0821522,0.025775271,0.0069991206,0.23977103,0.27730723,0.23977103,0.27730723,0,303.56704,127.56129,3780.124,1098.1407,False,71.333333,0,0,0,0,0,0,0.99546588,0.08121127,0.076548519
+Classical,single_019,single,1408048,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,31.333333,0.32936933,1.0557183,1.2884818,0.021160909,0.0068328047,0.29108955,0.24803381,0.29108955,0.24803381,6,207.3317,83.293588,2707.6067,327.57,False,31.333333,,,,,,,,,
+Shielded,single_019,single,1408048,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,31.333333,0.32936933,1.0557183,1.2884818,0.021160909,0.0068328047,0.29108955,0.24803381,0.29108955,0.24803381,6,207.3317,83.293588,3600.0153,398.1,False,31.333333,0,0,0,0,0,0,0,0,0
+B60,single_019,single,1408048,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.3932633,0.99298754,1.2489487,0.097850314,0.039461627,1.0188635,0.37979816,1.0188635,0.37979816,4,-22.126108,-7.8749016,4718.4793,1260.0693,False,0,,,,,,,,,
+Hybrid_080000,single_019,single,1408048,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70,0.26017982,0.98342715,1.2548898,0.021732666,0.008098656,0.3013773,0.26236915,0.3013773,0.26236915,0.66666667,296.22669,123.8882,4974.762,1478.8367,False,70,0,0,0,0,0,0,1.0967116,0.088642906,0.12787781
+Classical,single_020,single,1408049,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,11.333333,0.39859494,2.1573088,0.5381789,0.021041796,0.0072783577,0.24105305,0.26705906,0.24105305,0.26705906,2.6666667,175.08258,73.536852,3080.192,366.866,False,11.333333,,,,,,,,,
+Shielded,single_020,single,1408049,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,11.333333,0.39859494,2.1573088,0.5381789,0.021041796,0.0072783577,0.24105305,0.26705906,0.24105305,0.26705906,2.6666667,175.08258,73.536852,2938.79,327.72333,False,11.333333,0,0,0,0,0,0,0,0,0
+B60,single_020,single,1408049,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.1619014,1.7728646,0.38653215,0.335126,0.061517531,0.85535357,0.41722166,0.85535357,0.41722166,0,-14.048032,-11.469589,3471.9933,887.25533,False,0,,,,,,,,,
+Hybrid_080000,single_020,single,1408049,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,77.333333,0.31967914,2.1737185,0.50988097,0.025575732,0.0074920915,0.24141172,0.2775084,0.24141172,0.2775084,0,306.84014,132.37063,5091.504,1527.1013,False,77.333333,0,0,0,0,0,0,1.0755358,0.088034581,0.1162448
+Classical,single_021,single,1408050,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,56.666667,0.26386316,0.89574222,0.99894726,0.021244627,0.0068500577,0.29035492,0.2193794,0.29035492,0.2193794,4.6666667,263.43578,111.22385,2938.1733,355.838,False,56.666667,,,,,,,,,
+Shielded,single_021,single,1408050,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,56.666667,0.26386316,0.89574222,0.99894726,0.021244627,0.0068500577,0.29035492,0.2193794,0.29035492,0.2193794,4.6666667,263.43578,111.22385,2669.2213,303.546,False,56.666667,0,0,0,0,0,0,0,0,0
+B60,single_021,single,1408050,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,9.3333333,1.1286218,0.33362448,1.5978781,0.45418821,0.056594003,0.62130328,0.35231273,0.62130328,0.35231273,7.3333333,-0.29921557,-15.590576,4454.3053,1163.0653,False,9.3333333,,,,,,,,,
+Hybrid_080000,single_021,single,1408050,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,76.666667,0.19642198,0.86122682,0.94739516,0.033370645,0.0082127548,0.30564163,0.23765095,0.30564163,0.23765095,2,321.98474,142.04087,4089.8353,1207.0047,False,76.666667,0,0,0,0,0,0,1.0344774,0.092061736,0.061408494
+Classical,single_022,single,1408051,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,30,0.33565358,1.8134795,0.82936368,0.021467649,0.0087426285,0.21950259,0.24246168,0.21950259,0.24246168,0.66666667,219.10305,106.71111,2508.308,305.93067,False,30,,,,,,,,,
+Shielded,single_022,single,1408051,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,30,0.33565358,1.8134795,0.82936368,0.021467649,0.0087426285,0.21950259,0.24246168,0.21950259,0.24246168,0.66666667,219.10305,106.71111,2902.38,330.86467,False,30,0,0,0,0,0,0,0,0,0
+B60,single_022,single,1408051,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.5505081,2.813563,0.80900874,0.079212784,0.048184891,1.0556289,0.39106882,1.0556289,0.39106882,0,-27.344571,-12.055553,3365.5373,848.98333,False,0,,,,,,,,,
+Hybrid_080000,single_022,single,1408051,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,83.333333,0.25358131,1.7692958,0.78264153,0.030111843,0.0086823437,0.22250652,0.25139666,0.22250652,0.25139666,0,333.78564,152.74411,3970.154,1166.6687,False,83.333333,0,0,0,0,0,0,1.0614518,0.089042267,0.11173284
+Classical,single_023,single,1408052,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,38.666667,0.54323083,1.0158819,0.65465113,0.02119434,0.0069364729,0.17456861,0.33048075,0.17456861,0.33048075,0,200.95798,74.303265,2418.19,295.166,False,38.666667,,,,,,,,,
+Shielded,single_023,single,1408052,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,38.666667,0.54323083,1.0158819,0.65465113,0.02119434,0.0069364729,0.17456861,0.33048075,0.17456861,0.33048075,0,200.95798,74.303265,3136.7353,384.13867,False,38.666667,0,0,0,0,0,0,0,0,0
+B60,single_023,single,1408052,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,22,0.79908723,0.9859158,0.65465113,0.3785366,0.12949406,0.61610446,0.37041516,0.61610446,0.37041516,0,103.82069,35.661956,3298.0667,828.54667,False,22,,,,,,,,,
+Hybrid_080000,single_023,single,1408052,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,58.666667,0.47995377,1.0002435,0.65465113,0.023070374,0.0068425276,0.19046555,0.34648359,0.19046555,0.34648359,0,253.30846,96.708925,4157.004,1220.906,False,58.666667,0,0,0,0,0,0,1.0572273,0.072209817,0.12082922
+Classical,single_024,single,1408053,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.22113069,2.2915365,1.5183234,0.021243571,0.0063800298,0.16968642,0.22227791,0.16968642,0.22227791,0,278.49915,123.78749,2424.3307,298.786,False,57.333333,,,,,,,,,
+Shielded,single_024,single,1408053,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.22113069,2.2915365,1.5183234,0.021243571,0.0063800298,0.16968642,0.22227791,0.16968642,0.22227791,0,278.49915,123.78749,3021.6013,337.774,False,57.333333,0,0,0,0,0,0,0,0,0
+B60,single_024,single,1408053,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.4274236,1.4625815,3.0423434,0.15018699,0.076003406,1.0313912,0.35994175,1.0313912,0.35994175,0,-24.239067,-8.0314138,3208.1947,804.878,False,0,,,,,,,,,
+Hybrid_080000,single_024,single,1408053,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,85.333333,0.13782308,2.2801736,1.4175268,0.026809738,0.0069395051,0.18093688,0.23111086,0.18093688,0.23111086,0,357.29184,169.13514,3979.672,1175.01,False,85.333333,0,0,0,0,0,0,1.0419282,0.095692675,0.10035535
+Classical,single_025,single,1408054,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78.666667,0.19391344,0.67169188,1.945373,0.02129257,0.0058460172,0.21200945,0.19312447,0.21200945,0.19312447,0,320.9213,149.31839,2413.37,293.358,False,78.666667,,,,,,,,,
+Shielded,single_025,single,1408054,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78.666667,0.19391344,0.67169188,1.945373,0.02129257,0.0058460172,0.21200945,0.19312447,0.21200945,0.19312447,0,320.9213,149.31839,2832.5153,309.994,False,78.666667,0,0,0,0,0,0,0,0,0
+B60,single_025,single,1408054,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,26,0.37639039,0.78484832,1.945373,0.33061147,0.044962423,0.83256,0.36906624,0.83256,0.36906624,12.666667,145.49838,78.532891,3099.1607,784.958,False,26,,,,,,,,,
+Hybrid_080000,single_025,single,1408054,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,88.666667,0.11671395,0.65514715,1.945373,0.034231749,0.0066623733,0.23000675,0.20708412,0.23000675,0.20708412,0,371.26312,178.07168,3790.1313,1111.456,False,88.666667,0,0,0,0,0,0,1.056523,0.096303461,0.10462732
+Classical,single_026,single,1408055,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,22.666667,0.34139432,1.066351,0.63441713,0.021117133,0.0068179089,0.19559544,0.27812353,0.19559544,0.27812353,0,198.76755,83.368242,2632.7573,320.34467,False,22.666667,,,,,,,,,
+Shielded,single_026,single,1408055,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,22.666667,0.34139432,1.066351,0.63441713,0.021117133,0.0068179089,0.19559544,0.27812353,0.19559544,0.27812353,0,198.76755,83.368242,3620.878,404.26333,False,22.666667,0,0,0,0,0,0,0,0,0
+B60,single_026,single,1408055,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.3409177,0.54410276,0.615196,0.33271029,0.072610676,0.85412257,0.41341439,0.85412257,0.41341439,1.3333333,-25.899866,-10.333216,3376.2573,860.03733,False,0,,,,,,,,,
+Hybrid_080000,single_026,single,1408055,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78,0.25711032,1.0693594,0.62789191,0.0285181,0.0068520412,0.19266475,0.28539538,0.19266475,0.28539538,0,315.59675,139.06479,3732.8387,1093.6367,False,78,0,0,0,0,0,0,1.0797378,0.088505545,0.12727046
+Classical,single_027,single,1408056,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36,0.23256695,1.9710044,0.71177701,0.024036487,0.0072430634,0.23102512,0.19858753,0.23102512,0.19858753,2.6666667,242.82024,124.80957,2684.322,323.00733,False,36,,,,,,,,,
+Shielded,single_027,single,1408056,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36,0.23256695,1.9710044,0.71177701,0.024036487,0.0072430634,0.23102512,0.19858753,0.23102512,0.19858753,2.6666667,242.82024,124.80957,2947.74,329.20733,False,36,0,0,0,0,0,0,0,0,0
+B60,single_027,single,1408056,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,9.3333333,0.62365567,1.3595962,0.39742876,0.44804598,0.074078091,0.77096405,0.43324004,0.77096405,0.43324004,0.66666667,51.826132,12.156454,3061.0353,767.46333,False,9.3333333,,,,,,,,,
+Hybrid_080000,single_027,single,1408056,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,88.666667,0.15337411,1.9692014,0.69282341,0.13550269,0.0089176476,0.32460708,0.20718478,0.32460708,0.20718478,0.66666667,352.34323,168.94193,3912.332,1164.2273,False,88.666667,0,0,0,0,0,0,1.0362332,0.092339059,0.081711273
+Classical,single_028,single,1408057,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,50,0.24590736,1.4847062,1.4442132,0.012129791,0.0069676908,0.13976326,0.24304102,0.13976326,0.24304102,0,261.21505,113.907,2693.68,323.71867,False,50,,,,,,,,,
+Shielded,single_028,single,1408057,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,50,0.24590736,1.4847062,1.4442132,0.012129791,0.0069676908,0.13976326,0.24304102,0.13976326,0.24304102,0,261.21505,113.907,2665.4933,293.01333,False,50,0,0,0,0,0,0,0,0,0
+B60,single_028,single,1408057,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,0.96023982,1.4847062,0.94466428,0.23268078,0.030610589,0.29841567,0.46255915,0.29841567,0.46255915,0,2.4255182,1.4968142,3696.8213,924.48267,False,0,,,,,,,,,
+Hybrid_080000,single_028,single,1408057,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,81.333333,0.16515854,1.4847062,1.4442132,0.023706163,0.006935344,0.14571171,0.25079491,0.14571171,0.25079491,0,343.43567,158.42972,3846.1293,1133.8247,False,81.333333,0,0,0,0,0,0,1.0488617,0.091208546,0.1188257
+Classical,single_029,single,1408058,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,26.666667,0.31154762,2.1157536,0.5298216,0.023692501,0.0078396958,0.28240037,0.21881009,0.28240037,0.21881009,7.3333333,206.39511,95.746942,2607.9193,314.218,False,26.666667,,,,,,,,,
+Shielded,single_029,single,1408058,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,26.666667,0.31154762,2.1157536,0.5298216,0.023692501,0.0078396958,0.28240037,0.21881009,0.28240037,0.21881009,7.3333333,206.39511,95.746942,2778.4767,312.452,False,26.666667,0,0,0,0,0,0,0,0,0
+B60,single_029,single,1408058,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,0.78662617,3.2976927,0.1639848,0.18378925,0.047065954,0.59761078,0.40786229,0.59761078,0.40786229,0.66666667,-5.2842077,-11.570349,3204.7867,795.97467,False,0,,,,,,,,,
+Hybrid_080000,single_029,single,1408058,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,80.666667,0.24728787,2.125206,0.5165819,0.041171391,0.0084147082,0.29345553,0.23385271,0.29345553,0.23385271,0,316.04425,140.14243,3989.092,1167.6947,False,80.666667,0,0,0,0,0,0,1.0237927,0.089734294,0.066627231
+Classical,single_030,single,1408059,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,34.666667,0.28329128,1.676523,2.0663203,0.14004056,0.0099046874,0.26509945,0.21636757,0.26509945,0.21636757,18,238.62799,123.43226,2521.616,313.23933,False,34.666667,,,,,,,,,
+Shielded,single_030,single,1408059,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,34.666667,0.28329128,1.676523,2.0663203,0.14004056,0.0099046874,0.26509945,0.21636757,0.26509945,0.21636757,18,238.62799,123.43226,2851.5033,323.356,False,34.666667,0,0,0,0,0,0,0,0,0
+B60,single_030,single,1408059,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.0976753,2.589413,3.8827504,0.048859994,0.052531049,1.3199582,0.40264669,1.3199582,0.40264669,0,-41.799341,-22.222509,3243.3033,807.24467,False,0,,,,,,,,,
+Hybrid_080000,single_030,single,1408059,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,86,0.23759437,1.6458744,1.9911903,0.18219832,0.016403672,0.38247134,0.22296162,0.38247134,0.22296162,10,330.02298,152.04701,4235.2847,1257.7793,False,86,0,0,0,0,0,0,1.0379762,0.074793248,0.14935683
+Classical,multiple_001,multiple,1408060,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70.666667,0.15338424,1.1581853,2.6157896,0.15668375,0.0048710693,0.45734293,0.040990588,0.45734293,0.040990588,69.333333,305.12364,145.71735,2481.24,283.56867,False,70.666667,,,,,,,,,
+Shielded,multiple_001,multiple,1408060,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70.666667,0.15338424,1.1581853,2.6157896,0.15668375,0.0048710693,0.45734293,0.040990588,0.45734293,0.040990588,69.333333,305.12364,145.71735,3218.4373,359.754,False,70.666667,0,0,0,0,0,0,0,0,0
+B60,multiple_001,multiple,1408060,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,43.333333,0.50199157,1.1581853,2.3577257,0.19230881,0.077119499,1.0779642,0.33909491,1.0779642,0.33909491,4.6666667,156.78744,92.204407,3338.5847,807.34067,False,43.333333,,,,,,,,,
+Hybrid_080000,multiple_001,multiple,1408060,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,66,0.16297769,1.1581853,2.4702028,0.16511018,0.0096222532,0.51578223,0.12668848,0.51578223,0.12668848,5.3333333,294.66779,134.41195,3846.342,1096.2347,False,66,0,0,0,0,0,0,1.0434037,0.083553504,0.12283106
+Classical,multiple_002,multiple,1408061,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,73.333333,0.26525572,0.93557575,2.7852825,0.021313112,0.0071060567,0.27985671,0.20663419,0.27985671,0.20663419,2,297.93888,129.48216,2368.1767,276.214,False,73.333333,,,,,,,,,
+Shielded,multiple_002,multiple,1408061,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,73.333333,0.26525572,0.93557575,2.7852825,0.021313112,0.0071060567,0.27985671,0.20663419,0.27985671,0.20663419,2,297.93888,129.48216,3138.4773,343.632,False,73.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_002,multiple,1408061,69,True,True,False,False,True,False,False,False,False,True,collision,False,17.391304,0.58830188,0.61708643,2.7852825,0.61982714,0.094064271,0.66920299,0.45077733,0.66920299,0.45077733,0,-211.67203,-103.22917,3258.1826,773.91449,True,8,,,,,,,,,
+Hybrid_080000,multiple_002,multiple,1408061,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78.666667,0.19701891,0.89507357,2.7852825,0.041228168,0.0073038806,0.29612887,0.2215883,0.29612887,0.2215883,0,336.54444,148.99019,3711.3267,1055.8573,False,78.666667,0,0,0,0,0,0,1.0791184,0.087248406,0.12598241
+Classical,multiple_003,multiple,1408062,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,46,0.5472086,0.61088062,2.5350664,0.020774996,0.006980008,0.25151334,0.30293251,0.25151334,0.30293251,2.6666667,210.95351,77.007917,2981.3847,340.192,False,46,,,,,,,,,
+Shielded,multiple_003,multiple,1408062,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,46,0.5472086,0.61088062,2.5350664,0.020774996,0.006980008,0.25151334,0.30293251,0.25151334,0.30293251,2.6666667,210.95351,77.007917,3034.9493,331.28267,False,46,0,0,0,0,0,0,0,0,0
+B60,multiple_003,multiple,1408062,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.1078601,0.19984976,2.5413462,0.16024723,0.048342745,0.96419026,0.32911615,0.96419026,0.32911615,20,-70.275835,-41.474035,3358.5487,809.084,False,0,,,,,,,,,
+Hybrid_080000,multiple_003,multiple,1408062,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,58,0.49715194,0.60180493,2.5174643,0.029378689,0.0075308171,0.26217374,0.3191361,0.26217374,0.3191361,2,250.70031,93.376543,4419.0773,1248.8973,False,58,0,0,0,0,0,0,1.0769981,0.070060559,0.14406276
+Classical,multiple_004,multiple,1408063,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,43.333333,0.74450059,0.7224554,1.5935998,0.021256628,0.0070213842,0.29665853,0.31379333,0.29665853,0.31379333,6,188.99102,63.12363,2804.6433,331.17467,False,43.333333,,,,,,,,,
+Shielded,multiple_004,multiple,1408063,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,43.333333,0.74450059,0.7224554,1.5935998,0.021256628,0.0070213842,0.29665853,0.31379333,0.29665853,0.31379333,6,188.99102,63.12363,3095.506,329.95133,False,43.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_004,multiple,1408063,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.1294889,0.70546608,1.3669366,0.10136327,0.060203466,1.2130055,0.30857867,1.2130055,0.30857867,12,-44.239939,-22.849977,3137.9853,763.76533,False,0,,,,,,,,,
+Hybrid_080000,multiple_004,multiple,1408063,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,51.333333,0.70745992,0.69905392,1.5935998,0.044613265,0.0093324973,0.31176104,0.32802554,0.31176104,0.32802554,2.6666667,219.74461,74.546702,3959.066,1123.4807,False,51.333333,0,0,0,0,0,0,1.0623504,0.065127275,0.11389295
+Classical,multiple_005,multiple,1408064,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,53.333333,0.64001517,0.54388153,1.2179174,0.021329072,0.0071313199,0.34429696,0.2654944,0.34429696,0.2654944,7.3333333,218.77572,76.526344,2746.794,319.36333,False,53.333333,,,,,,,,,
+Shielded,multiple_005,multiple,1408064,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,53.333333,0.64001517,0.54388153,1.2179174,0.021329072,0.0071313199,0.34429696,0.2654944,0.34429696,0.2654944,7.3333333,218.77572,76.526344,3450.588,355.992,False,53.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_005,multiple,1408064,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.0491285,0.5034224,2.4703675,0.15064893,0.050744061,0.97610254,0.34645032,0.97610254,0.34645032,6.6666667,-48.282389,-25.143208,3566.4607,856.292,False,0,,,,,,,,,
+Hybrid_080000,multiple_005,multiple,1408064,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.59165618,0.54086876,1.0985061,0.032689968,0.0071226937,0.36561001,0.28797383,0.36561001,0.28797383,3.3333333,245.18979,86.842906,4013.5733,1133.578,False,57.333333,0,0,0,0,0,0,1.0001811,0.071713361,0.082524758
+Classical,multiple_006,multiple,1408065,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,88.666667,0.12731645,1.088496,1.6364911,0.021789403,0.0081765875,0.25416209,0.11472419,0.25416209,0.11472419,26.666667,370.93267,178.63021,2785.558,322.71267,False,88.666667,,,,,,,,,
+Shielded,multiple_006,multiple,1408065,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,88.666667,0.12731645,1.088496,1.6364911,0.021789403,0.0081765875,0.25416209,0.11472419,0.25416209,0.11472419,26.666667,370.93267,178.63021,3871.9893,415.808,False,88.666667,0,0,0,0,0,0,0,0,0
+B60,multiple_006,multiple,1408065,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,9.3333333,0.73654881,1.088496,1.7766803,0.16299858,0.087565088,1.1028212,0.38159453,1.1028212,0.38159453,0,49.630469,40.348354,3397.9367,841.264,False,9.3333333,,,,,,,,,
+Hybrid_080000,multiple_006,multiple,1408065,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,90,0.08679453,1.088496,1.4425391,0.13289687,0.0096973418,0.36938246,0.15966346,0.36938246,0.15966346,2,383.9527,184.04432,3874.924,1092.5813,False,90,0,0,0,0,0,0,0.99510993,0.087799859,0.080191254
+Classical,multiple_007,multiple,1408066,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,20,0.39576491,1.0193174,2.1008478,0.022754787,0.0068261549,0.21130383,0.2806738,0.21130383,0.2806738,2.6666667,185.3084,74.827079,2737.3047,317.48733,False,20,,,,,,,,,
+Shielded,multiple_007,multiple,1408066,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,20,0.39576491,1.0193174,2.1008478,0.022754787,0.0068261549,0.21130383,0.2806738,0.21130383,0.2806738,2.6666667,185.3084,74.827079,3119.7413,338.19533,False,20,0,0,0,0,0,0,0,0,0
+B60,multiple_007,multiple,1408066,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.2216338,0.79117569,2.1204195,0.2075151,0.051189961,0.80316645,0.40751009,0.80316645,0.40751009,6,-42.129931,-24.53458,3102.488,747.53733,False,0,,,,,,,,,
+Hybrid_080000,multiple_007,multiple,1408066,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,71.333333,0.32570339,0.99406707,1.9937988,0.03537678,0.0070645249,0.20682581,0.28977287,0.20682581,0.28977287,0,290.78007,121.61371,4025.3587,1130.6007,False,71.333333,0,0,0,0,0,0,1.0280467,0.082628801,0.099005069
+Classical,multiple_008,multiple,1408067,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,19.333333,0.55367723,0.31142451,2.3596042,0.021099152,0.0068169371,0.25458736,0.30768261,0.25458736,0.30768261,4,147.64726,47.491635,2759.4687,320.254,False,19.333333,,,,,,,,,
+Shielded,multiple_008,multiple,1408067,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,19.333333,0.55367723,0.31142451,2.3596042,0.021099152,0.0068169371,0.25458736,0.30768261,0.25458736,0.30768261,4,147.64726,47.491635,3221.7667,343.988,False,19.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_008,multiple,1408067,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.7990501,0.43443828,2.2881489,0.32557874,0.080329489,0.70647218,0.36805428,0.70647218,0.36805428,5.3333333,-39.716764,-19.349517,4095.1133,1005.6933,False,0,,,,,,,,,
+Hybrid_080000,multiple_008,multiple,1408067,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,58.666667,0.4925584,0.3217954,2.3491264,0.042949182,0.0072246128,0.26413547,0.32328687,0.26413547,0.32328687,0,232.60255,82.222201,4136.4,1177.3193,False,58.666667,0,0,0,0,0,0,1.0341156,0.077673927,0.095441768
+Classical,multiple_009,multiple,1408068,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,24,0.27527284,0.31732957,1.5903738,0.0041207229,0.0070440087,0.11471692,0.26060986,0.11471692,0.26060986,0,199.65388,82.221299,2613.118,296.10667,False,24,,,,,,,,,
+Shielded,multiple_009,multiple,1408068,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,24,0.27527284,0.31732957,1.5903738,0.0041207229,0.0070440087,0.11471692,0.26060986,0.11471692,0.26060986,0,199.65388,82.221299,3147.0667,346.89467,False,24,0,0,0,0,0,0,0,0,0
+B60,multiple_009,multiple,1408068,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.9454627,0.54349414,1.5903738,0.37261131,0.059015308,0.74958233,0.44504467,0.74958233,0.44504467,2.6666667,-42.423269,-22.354076,3434.1933,830.36067,False,0,,,,,,,,,
+Hybrid_080000,multiple_009,multiple,1408068,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,85.333333,0.19275195,0.34795716,1.5903738,0.023634111,0.0069835616,0.11616205,0.26566873,0.11616205,0.26566873,0,330.1639,149.61831,3648.1613,1032.882,False,85.333333,0,0,0,0,0,0,1.0298213,0.089019039,0.10132037
+Classical,multiple_010,multiple,1408069,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,55.333333,0.38406978,0.50228172,1.2927872,0.020399139,0.0070096205,0.22170697,0.2772963,0.22170697,0.2772963,0,247.6136,98.995366,2653.8673,303.31533,False,55.333333,,,,,,,,,
+Shielded,multiple_010,multiple,1408069,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,55.333333,0.38406978,0.50228172,1.2927872,0.020399139,0.0070096205,0.22170697,0.2772963,0.22170697,0.2772963,0,247.6136,98.995366,3186.266,339.762,False,55.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_010,multiple,1408069,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.6475642,0.36124681,1.8459066,0.52830967,0.047859156,0.51410243,0.22962452,0.51410243,0.22962452,40.666667,-119.02357,-48.230495,3283.2447,780.46133,False,0,,,,,,,,,
+Hybrid_080000,multiple_010,multiple,1408069,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,69.333333,0.31855737,0.50228172,1.2250869,0.035244964,0.0069441293,0.2292257,0.28866269,0.2292257,0.28866269,0,296.49491,122.22474,3801.1853,1076.724,False,69.333333,0,0,0,0,0,0,1.0429923,0.078062492,0.11639725
+Classical,multiple_011,multiple,1408070,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,72.666667,0.34979334,1.9371901,0.98293463,0.017108961,0.00750076,0.20723077,0.2243746,0.20723077,0.2243746,0,298.70593,126.30552,3073.586,348.096,False,72.666667,,,,,,,,,
+Shielded,multiple_011,multiple,1408070,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,72.666667,0.34979334,1.9371901,0.98293463,0.017108961,0.00750076,0.20723077,0.2243746,0.20723077,0.2243746,0,298.70593,126.30552,3284.182,353.268,False,72.666667,0,0,0,0,0,0,0,0,0
+B60,multiple_011,multiple,1408070,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.2860861,0.88880704,0.98293463,0.15929781,0.078619244,1.0494513,0.38672357,1.0494513,0.38672357,2.6666667,-23.609858,-11.896451,3362.9907,808.70867,False,0,,,,,,,,,
+Hybrid_080000,multiple_011,multiple,1408070,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.29297383,1.8957959,0.98293463,0.034720103,0.0073994343,0.22342581,0.24524247,0.22342581,0.24524247,0,329.24598,139.49309,3886.7827,1107.4987,False,74.666667,0,0,0,0,0,0,0.96116455,0.077887186,0.079268388
+Classical,multiple_012,multiple,1408071,49,True,True,False,False,True,False,False,False,False,True,collision,False,28.571429,0.50860254,0.72684199,2.2686951,0.32024261,0.024454254,0.59383472,0.22947544,0.59383472,0.22947544,48.979592,-198.45109,-114.87143,2753.9204,309.50408,True,9.3333333,,,,,,,,,
+Shielded,multiple_012,multiple,1408071,49,True,True,False,False,True,False,False,False,False,True,collision,False,28.571429,0.50860254,0.72684199,2.2686951,0.32024261,0.024454254,0.59383472,0.22947544,0.59383472,0.22947544,48.979592,-198.45109,-114.87143,3641.2837,396.14082,True,9.3333333,0,0,0,0,0,0,0,0,0
+B60,multiple_012,multiple,1408071,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,19.333333,0.55675597,0.56431682,1.7744662,0.36712802,0.1009765,0.70557059,0.28076326,0.70557059,0.28076326,16,95.15887,45.005969,3461.504,836.498,False,19.333333,,,,,,,,,
+Hybrid_080000,multiple_012,multiple,1408071,46,True,True,False,False,True,False,False,False,False,True,collision,False,26.086957,0.5295841,0.72605067,2.2191774,0.30647281,0.035855382,0.62000495,0.26844267,0.62000495,0.26844267,32.608696,-204.91908,-123.99572,4069.7065,1155.65,True,8,4,8.6956522,4,8.6956522,0,0,1.0797561,0.036373094,0.1817826
+Classical,multiple_013,multiple,1408072,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,35.333333,0.3184554,1.2506469,2.5554659,0.10010803,0.0096797468,0.41191192,0.17558892,0.41191192,0.17558892,26,228.31298,110.94518,2812.64,331.08,False,35.333333,,,,,,,,,
+Shielded,multiple_013,multiple,1408072,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,35.333333,0.3184554,1.2506469,2.5554659,0.10010803,0.0096797468,0.41191192,0.17558892,0.41191192,0.17558892,26,228.31298,110.94518,2910.4747,313.26067,False,35.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_013,multiple,1408072,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,0.80278964,1.1362352,2.0235282,0.25008029,0.079218112,0.86167595,0.38767148,0.86167595,0.38767148,0,40.065643,15.482682,3195.5433,767.26267,False,0,,,,,,,,,
+Hybrid_080000,multiple_013,multiple,1408072,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,81.333333,0.28477552,1.2459436,2.4677299,0.18229223,0.013773349,0.54937794,0.19813175,0.54937794,0.19813175,9.3333333,307.73467,134.02617,3981.564,1126.224,False,81.333333,0,0,0,0,0,0,1.094945,0.081270744,0.11375177
+Classical,multiple_014,multiple,1408073,63,True,True,False,False,True,False,False,False,False,True,collision,False,26.984127,0.60917059,0.79698167,1.3606412,0.34355921,0.019047595,0.5682966,0.23132449,0.5682966,0.23132449,49.206349,-189.70533,-91.749731,2865.5698,320.83651,True,11.333333,,,,,,,,,
+Shielded,multiple_014,multiple,1408073,63,True,True,False,False,True,False,False,False,False,True,collision,False,26.984127,0.60917059,0.79698167,1.3606412,0.34355921,0.019047595,0.5682966,0.23132449,0.5682966,0.23132449,49.206349,-189.70533,-91.749731,3278.4302,355.6,True,11.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_014,multiple,1408073,105,True,True,False,False,True,False,False,False,False,True,collision,False,10.47619,0.63425229,0.79698167,1.5267468,0.15082456,0.079647607,0.92482393,0.2258057,0.92482393,0.2258057,20,-192.93072,-61.970236,3354.7581,784.20762,True,7.3333333,,,,,,,,,
+Hybrid_080000,multiple_014,multiple,1408073,61,True,True,False,False,True,False,False,False,False,True,collision,False,22.95082,0.62763912,0.79698167,1.3563643,0.34673687,0.026631877,0.54018554,0.2706571,0.54018554,0.2706571,27.868852,-199.05605,-100.16601,4810.9508,1373.5131,True,9.3333333,8,13.114754,8,13.114754,0,0,1.0467509,0.042945304,0.12915886
+Classical,multiple_015,multiple,1408074,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,23.333333,0.28304142,1.5354564,1.9438449,0.023155855,0.0070278225,0.15332875,0.26045265,0.15332875,0.26045265,0,210.66782,92.621673,2136.1127,252.73933,False,23.333333,,,,,,,,,
+Shielded,multiple_015,multiple,1408074,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,23.333333,0.28304142,1.5354564,1.9438449,0.023155855,0.0070278225,0.15332875,0.26045265,0.15332875,0.26045265,0,210.66782,92.621673,3525.4293,377.11867,False,23.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_015,multiple,1408074,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.6758741,0.59614632,3.1102399,0.43213475,0.077357733,0.5161164,0.19642625,0.5161164,0.19642625,21.333333,-41.001206,-19.606665,3409.0567,811.01333,False,0,,,,,,,,,
+Hybrid_080000,multiple_015,multiple,1408074,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,84,0.20193317,1.5523291,1.8536818,0.037633481,0.0076187932,0.15269038,0.26581143,0.15269038,0.26581143,0,335.34501,154.84922,4031.6413,1142.5453,False,84,0,0,0,0,0,0,1.0405158,0.089559549,0.11080758
+Classical,multiple_016,multiple,1408075,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.25704163,0.65899962,1.57598,0.021313712,0.0071070896,0.22926538,0.21865123,0.22926538,0.21865123,0,303.97592,134.12081,3021.462,345.60267,False,74.666667,,,,,,,,,
+Shielded,multiple_016,multiple,1408075,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.25704163,0.65899962,1.57598,0.021313712,0.0071070896,0.22926538,0.21865123,0.22926538,0.21865123,0,303.97592,134.12081,3123.9273,331.51,False,74.666667,0,0,0,0,0,0,0,0,0
+B60,multiple_016,multiple,1408075,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,0.80514642,0.54814126,2.5123919,0.28870142,0.08877818,0.91722797,0.3229949,0.91722797,0.3229949,10,17.626685,12.43433,3465.3627,828.88867,False,0,,,,,,,,,
+Hybrid_080000,multiple_016,multiple,1408075,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,80.666667,0.18738851,0.65884839,1.4530428,0.041787331,0.0071983252,0.24558812,0.23465366,0.24558812,0.23465366,0,343.39328,154.42113,3993.6267,1122.7533,False,80.666667,0,0,0,0,0,0,1.005092,0.087405582,0.093555297
+Classical,multiple_017,multiple,1408076,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,35.333333,0.20958607,0.75405587,1.4680584,0.13756461,0.0059541738,0.3791487,0.14072076,0.3791487,0.14072076,33.333333,240.02128,127.2776,2820.798,334.85533,False,35.333333,,,,,,,,,
+Shielded,multiple_017,multiple,1408076,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,35.333333,0.20958607,0.75405587,1.4680584,0.13756461,0.0059541738,0.3791487,0.14072076,0.3791487,0.14072076,33.333333,240.02128,127.2776,2255.874,242.52133,False,35.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_017,multiple,1408076,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,8.6666667,0.64653576,0.82159368,1.0199389,0.30905586,0.085639755,0.89319561,0.37451512,0.89319561,0.37451512,1.3333333,61.214677,30.340858,3477.8033,844.876,False,8.6666667,,,,,,,,,
+Hybrid_080000,multiple_017,multiple,1408076,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,72.666667,0.1811244,0.74751605,1.4574886,0.17904458,0.010113385,0.41629682,0.15237419,0.41629682,0.15237419,24.666667,304.05748,138.19568,4200.506,1228.4793,False,72.666667,0,0,0,0,0,0,1.053446,0.067653415,0.12428979
+Classical,multiple_018,multiple,1408077,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,45.333333,0.29807941,0.46316851,1.9447152,0.021211478,0.0069370649,0.24230076,0.24942791,0.24230076,0.24942791,2,238.59103,97.919404,3045.3627,352.20867,False,45.333333,,,,,,,,,
+Shielded,multiple_018,multiple,1408077,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,45.333333,0.29807941,0.46316851,1.9447152,0.021211478,0.0069370649,0.24230076,0.24942791,0.24230076,0.24942791,2,238.59103,97.919404,4008.984,433.91667,False,45.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_018,multiple,1408077,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,20.666667,0.76946555,0.41545909,1.9447152,0.22066036,0.059251322,0.92858807,0.35816495,0.92858807,0.35816495,7.3333333,79.721638,51.43195,4856.5047,1224.1713,False,20.666667,,,,,,,,,
+Hybrid_080000,multiple_018,multiple,1408077,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74,0.22296529,0.46367486,1.9447152,0.040317156,0.0072381573,0.25763968,0.2613562,0.25763968,0.2613562,2.6666667,311.80891,135.0894,5804.346,1685.6027,False,74,0,0,0,0,0,0,1.0713127,0.089318335,0.10714092
+Classical,multiple_019,multiple,1408078,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,40,0.4110422,0.90651688,2.7716548,0.021194915,0.0069372286,0.22367564,0.28841344,0.22367564,0.28841344,1.3333333,215.45516,83.598883,3467.0687,404.352,False,40,,,,,,,,,
+Shielded,multiple_019,multiple,1408078,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,40,0.4110422,0.90651688,2.7716548,0.021194915,0.0069372286,0.22367564,0.28841344,0.22367564,0.28841344,1.3333333,215.45516,83.598883,3763.8807,403.69067,False,40,0,0,0,0,0,0,0,0,0
+B60,multiple_019,multiple,1408078,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.5027472,0.90651688,2.7716548,0.24912638,0.053765811,0.76834138,0.39997414,0.76834138,0.39997414,4,-26.837797,-14.342682,4291.6553,1060.3227,False,0,,,,,,,,,
+Hybrid_080000,multiple_019,multiple,1408078,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,66,0.34032479,0.90651688,2.7716548,0.030712181,0.0068999932,0.23659411,0.3014914,0.23659411,0.3014914,0,282.98378,114.52687,4670.7847,1333.9673,False,66,0,0,0,0,0,0,1.0601517,0.082170576,0.10962122
+Classical,multiple_020,multiple,1408079,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,30.666667,0.28935649,0.47647192,0.83018135,0.021157674,0.0067693901,0.2221885,0.25402431,0.2221885,0.25402431,0.66666667,217.7862,92.262991,3436.87,399.4,False,30.666667,,,,,,,,,
+Shielded,multiple_020,multiple,1408079,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,30.666667,0.28935649,0.47647192,0.83018135,0.021157674,0.0067693901,0.2221885,0.25402431,0.2221885,0.25402431,0.66666667,217.7862,92.262991,3815.914,397.11,False,30.666667,0,0,0,0,0,0,0,0,0
+B60,multiple_020,multiple,1408079,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.9289742,0.36131242,1.6217543,0.19409685,0.06569862,0.9437053,0.27517203,0.9437053,0.27517203,24.666667,-60.839818,-23.603488,3879.332,948.21333,False,0,,,,,,,,,
+Hybrid_080000,multiple_020,multiple,1408079,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78.666667,0.207446,0.47647192,0.80145564,0.030632228,0.00685765,0.22306412,0.26398306,0.22306412,0.26398306,0,323.65659,144.91632,4351.1587,1246.6333,False,78.666667,0,0,0,0,0,0,1.0542967,0.093377196,0.097075695
+Classical,multiple_021,multiple,1408080,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,37.333333,0.48782996,0.43157571,2.4934471,0.021123761,0.0069272274,0.25502651,0.29258467,0.25502651,0.29258467,4,196.23921,70.32451,3071.6827,363.69867,False,37.333333,,,,,,,,,
+Shielded,multiple_021,multiple,1408080,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,37.333333,0.48782996,0.43157571,2.4934471,0.021123761,0.0069272274,0.25502651,0.29258467,0.25502651,0.29258467,4,196.23921,70.32451,3746.034,403.69467,False,37.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_021,multiple,1408080,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,2.0041143,0.18930829,2.293964,0.16647756,0.047952413,0.79975771,0.35867243,0.79975771,0.35867243,9.3333333,-68.230042,-45.232306,3571.7507,866.93333,False,0,,,,,,,,,
+Hybrid_080000,multiple_021,multiple,1408080,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,60,0.43527088,0.43157571,2.4684318,0.026457224,0.0076529344,0.27208938,0.30820644,0.27208938,0.30820644,1.3333333,254.94456,95.78544,4147.3813,1188.5813,False,60,0,0,0,0,0,0,1.0735513,0.073588213,0.13169832
+Classical,multiple_022,multiple,1408081,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,41.333333,0.21965605,0.88896335,2.0651708,0.20359452,0.0099134129,0.3672385,0.18527658,0.3672385,0.18527658,24.666667,253.58771,136.13552,2871.2373,330.76467,False,41.333333,,,,,,,,,
+Shielded,multiple_022,multiple,1408081,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,41.333333,0.21965605,0.88896335,2.0651708,0.20359452,0.0099134129,0.3672385,0.18527658,0.3672385,0.18527658,24.666667,253.58771,136.13552,3373.2447,402.354,False,41.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_022,multiple,1408081,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,0.8794069,0.88896335,1.6153,0.35331596,0.063654493,0.76336065,0.22162273,0.76336065,0.22162273,21.333333,12.958997,13.442728,3317.846,796.244,False,0,,,,,,,,,
+Hybrid_080000,multiple_022,multiple,1408081,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,79.333333,0.18524116,0.88896335,2.0388202,0.15419245,0.013358684,0.27747158,0.19245582,0.27747158,0.19245582,23.333333,322.24518,150.57363,4023.9767,1159.0267,False,79.333333,0,0,0,0,0,0,1.0475272,0.068638362,0.12448174
+Classical,multiple_023,multiple,1408082,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,55.333333,0.34649533,0.43532183,1.3974703,0.019853071,0.0069998245,0.33908648,0.23305048,0.33908648,0.23305048,7.3333333,237.8441,92.1384,2821.7353,327.2,False,55.333333,,,,,,,,,
+Shielded,multiple_023,multiple,1408082,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,55.333333,0.34649533,0.43532183,1.3974703,0.019853071,0.0069998245,0.33908648,0.23305048,0.33908648,0.23305048,7.3333333,237.8441,92.1384,2853.924,303.01933,False,55.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_023,multiple,1408082,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.8942529,0.65443253,1.4334557,0.18423146,0.052877222,0.98742284,0.33503779,0.98742284,0.33503779,10.666667,-45.944238,-21.117857,3486.7547,843.12333,False,0,,,,,,,,,
+Hybrid_080000,multiple_023,multiple,1408082,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,68,0.29259196,0.43159317,1.3090649,0.040572086,0.008478976,0.34437918,0.24454215,0.34437918,0.24454215,3.3333333,284.5204,113.27621,4188.1647,1191.04,False,68,0,0,0,0,0,0,1.0529549,0.080246718,0.12913394
+Classical,multiple_024,multiple,1408083,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,48.666667,0.31228594,0.56049443,2.038661,0.020142069,0.0069441895,0.33489072,0.22934127,0.33489072,0.22934127,7.3333333,237.43708,95.088544,2861.226,331.21533,False,48.666667,,,,,,,,,
+Shielded,multiple_024,multiple,1408083,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,48.666667,0.31228594,0.56049443,2.038661,0.020142069,0.0069441895,0.33489072,0.22934127,0.33489072,0.22934127,7.3333333,237.43708,95.088544,3294.17,354.65333,False,48.666667,0,0,0,0,0,0,0,0,0
+B60,multiple_024,multiple,1408083,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,15.333333,0.74259172,0.58941851,1.8476106,0.284156,0.068877756,0.79276802,0.41475526,0.79276802,0.41475526,5.3333333,66.615536,18.103127,3617.956,882.70733,False,15.333333,,,,,,,,,
+Hybrid_080000,multiple_024,multiple,1408083,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,69.333333,0.25842849,0.51667107,2.0032731,0.039190674,0.0088052665,0.34019802,0.24607036,0.34019802,0.24607036,4,292.69987,121.35132,4189.5907,1185.9273,False,69.333333,0,0,0,0,0,0,0.98118816,0.082229473,0.062874496
+Classical,multiple_025,multiple,1408084,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,65.333333,0.27449773,0.49133762,0.45048714,0.019587002,0.0070031533,0.28054226,0.22460951,0.28054226,0.22460951,2,277.83683,117.86457,2855.536,328.24933,False,65.333333,,,,,,,,,
+Shielded,multiple_025,multiple,1408084,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,65.333333,0.27449773,0.49133762,0.45048714,0.019587002,0.0070031533,0.28054226,0.22460951,0.28054226,0.22460951,2,277.83683,117.86457,3298.4033,353.57733,False,65.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_025,multiple,1408084,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,5.3333333,1.4042511,0.14472955,0.28610591,0.26582725,0.083686526,0.87264512,0.28476808,0.87264512,0.28476808,5.3333333,-128.91821,-65.302824,3324.4987,793.976,False,5.3333333,,,,,,,,,
+Hybrid_080000,multiple_025,multiple,1408084,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,77.333333,0.20278979,0.49133762,0.44004321,0.036474403,0.008055427,0.28112494,0.23165478,0.28112494,0.23165478,0.66666667,328.6681,143.88865,4152.7973,1197.2027,False,77.333333,0,0,0,0,0,0,1.0693423,0.086182804,0.12666714
+Classical,multiple_026,multiple,1408085,62,True,True,False,False,True,False,False,False,False,True,collision,False,22.580645,0.78388549,0.8854879,2.5697868,0.22761519,0.019353472,0.78296817,0.197092,0.78296817,0.197092,53.225806,-201.24863,-103.38663,3282.9613,382.6,True,9.3333333,,,,,,,,,
+Shielded,multiple_026,multiple,1408085,62,True,True,False,False,True,False,False,False,False,True,collision,False,22.580645,0.78388549,0.8854879,2.5697868,0.22761519,0.019353472,0.78296817,0.197092,0.78296817,0.197092,53.225806,-201.24863,-103.38663,3370.7048,360.30161,True,9.3333333,0,0,0,0,0,0,0,0,0
+B60,multiple_026,multiple,1408085,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.1224957,0.43730904,2.3681338,0.15367049,0.064646796,0.96911381,0.34208288,0.96911381,0.34208288,4.6666667,-28.151609,-11.850683,3527.9933,845.92267,False,0,,,,,,,,,
+Hybrid_080000,multiple_026,multiple,1408085,58,True,True,False,False,True,False,False,False,False,True,collision,False,18.965517,0.82506286,0.84935561,2.5493954,0.28537409,0.03086368,0.88796623,0.23644013,0.88796623,0.23644013,37.931034,-210.95743,-114.94794,5114.3086,1402.6759,True,7.3333333,5,8.6206897,5,8.6206897,0,0,1.1264047,0.036870317,0.13539935
+Classical,multiple_027,multiple,1408086,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70.666667,0.28161857,0.39044888,1.5732673,0.021296498,0.0070804192,0.21813595,0.23481166,0.21813595,0.23481166,0,289.91966,124.44836,2970.154,339.90467,False,70.666667,,,,,,,,,
+Shielded,multiple_027,multiple,1408086,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70.666667,0.28161857,0.39044888,1.5732673,0.021296498,0.0070804192,0.21813595,0.23481166,0.21813595,0.23481166,0,289.91966,124.44836,3116.3467,340.56867,False,70.666667,0,0,0,0,0,0,0,0,0
+B60,multiple_027,multiple,1408086,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.3442187,0.39044888,1.5732673,0.12498665,0.069119857,1.1706759,0.29734941,1.1706759,0.29734941,5.3333333,-30.933231,-14.840143,3295.7447,801.22067,False,0,,,,,,,,,
+Hybrid_080000,multiple_027,multiple,1408086,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78,0.20883249,0.39044888,1.5732673,0.04402366,0.007095951,0.23343339,0.24646723,0.23343339,0.24646723,0,332.19091,146.28646,4103.784,1172.6307,False,78,0,0,0,0,0,0,1.0574763,0.085066868,0.12316748
+Classical,multiple_028,multiple,1408087,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,29.333333,0.22042704,0.42337303,1.9882983,0.11072291,0.0073308242,0.32058508,0.14137651,0.32058508,0.14137651,35.333333,197.61362,98.91861,2879.1533,327.32533,False,29.333333,,,,,,,,,
+Shielded,multiple_028,multiple,1408087,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,29.333333,0.22042704,0.42337303,1.9882983,0.11072291,0.0073308242,0.32058508,0.14137651,0.32058508,0.14137651,35.333333,197.61362,98.91861,3485.0833,377.05133,False,29.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_028,multiple,1408087,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,55.333333,0.53458376,0.42444832,2.0738162,0.27711737,0.06990464,0.87628376,0.36179985,0.87628376,0.36179985,5.3333333,187.84445,115.03237,3213.2273,799.006,False,55.333333,,,,,,,,,
+Hybrid_080000,multiple_028,multiple,1408087,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,66,0.20409286,0.41917465,1.9900463,0.15504657,0.013477253,0.37799996,0.15819996,0.37799996,0.15819996,18,270.45856,117.61028,4377.6147,1239.8973,False,66,0,0,0,0,0,0,1.0723286,0.076311181,0.16106761
+Classical,multiple_029,multiple,1408088,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,65.333333,0.43430787,0.62307846,1.6666592,0.019530275,0.007310289,0.35104684,0.21698747,0.35104684,0.21698747,5.3333333,266.6748,104.57341,2966.9587,349.02533,False,65.333333,,,,,,,,,
+Shielded,multiple_029,multiple,1408088,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,65.333333,0.43430787,0.62307846,1.6666592,0.019530275,0.007310289,0.35104684,0.21698747,0.35104684,0.21698747,5.3333333,266.6748,104.57341,3183.2773,337.44733,False,65.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_029,multiple,1408088,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.2524932,0.64033549,1.9406989,0.34561239,0.051430419,0.75250223,0.34744664,0.75250223,0.34744664,17.333333,-31.760078,-21.11889,3251.5627,780.05333,False,0,,,,,,,,,
+Hybrid_080000,multiple_029,multiple,1408088,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,67.333333,0.39515102,0.58737993,1.6631849,0.03375738,0.0080305703,0.35627944,0.24028108,0.35627944,0.24028108,2,291.64656,114.33962,3981.052,1131.0253,False,67.333333,0,0,0,0,0,0,0.96687673,0.07591482,0.096842441
+Classical,multiple_030,multiple,1408089,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,43.333333,0.20038921,0.44695235,0.90423807,0.11320977,0.0099006289,0.24586194,0.17519518,0.24586194,0.17519518,26,261.46498,142.51933,2935.224,339.314,False,43.333333,,,,,,,,,
+Shielded,multiple_030,multiple,1408089,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,43.333333,0.20038921,0.44695235,0.90423807,0.11320977,0.0099006289,0.24586194,0.17519518,0.24586194,0.17519518,26,261.46498,142.51933,3004.736,329.26467,False,43.333333,0,0,0,0,0,0,0,0,0
+B60,multiple_030,multiple,1408089,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,0,1.3529929,0.44695235,0.98578837,0.17464304,0.036885562,0.61457194,0.16096365,0.61457194,0.16096365,42,-39.14273,-14.595998,3438.2373,831.02333,False,0,,,,,,,,,
+Hybrid_080000,multiple_030,multiple,1408089,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,81.333333,0.1618785,0.44695235,0.84798346,0.10521827,0.011865014,0.24659929,0.1849128,0.24659929,0.1849128,20.666667,329.96682,156.84639,3994.8,1136.4487,False,81.333333,0,0,0,0,0,0,1.0253761,0.072390283,0.12998567
+

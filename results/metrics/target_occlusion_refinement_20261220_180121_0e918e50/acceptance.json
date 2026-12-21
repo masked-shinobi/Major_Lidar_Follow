@@ -1,0 +1,51 @@
+{
+  "smoke": false,
+  "promoted": false,
+  "trained": false,
+  "A": {
+    "status": "safety failed",
+    "accepted": false,
+    "safety": {
+      "no_contacts": false,
+      "no_boundary": true,
+      "completion": true,
+      "unresolved": false
+    },
+    "matched_exposure": true,
+    "margins_met": {
+      "horizon_following_pct": true,
+      "first_reacquired": true,
+      "first_stable": true,
+      "confirmation_cost_s": true,
+      "post_blackout_cost_s": true
+    },
+    "improved": {
+      "horizon_following_pct": false,
+      "post_blackout_cost_s": false
+    },
+    "demonstrated_harm": []
+  },
+  "B": {
+    "status": "inconclusive",
+    "accepted": false,
+    "safety": {
+      "no_contacts": true,
+      "no_boundary": true,
+      "completion": true,
+      "unresolved": true
+    },
+    "matched_exposure": true,
+    "margins_met": {
+      "horizon_following_pct": false,
+      "first_reacquired": false,
+      "first_stable": false,
+      "confirmation_cost_s": false,
+      "stable_cost_s": true
+    },
+    "improved": {
+      "first_reacquired": false,
+      "confirmation_cost_s": false
+    },
+    "demonstrated_harm": []
+  }
+}

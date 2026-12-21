@@ -1,0 +1,15 @@
+{
+  "selected": null,
+  "passed": false,
+  "eligible": [],
+  "ranking": [
+    "unsafe",
+    "completed",
+    "following_pct",
+    "mae",
+    "mean_dw"
+  ],
+  "benchmark_pct": 44.0,
+  "seed": 42,
+  "provisional": true
+}

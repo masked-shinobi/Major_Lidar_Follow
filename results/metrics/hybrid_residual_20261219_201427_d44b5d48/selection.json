@@ -1,0 +1,18 @@
+{
+  "selected": "Hybrid_080000",
+  "eligible": [
+    "Hybrid_080000",
+    "Hybrid_100000",
+    "Hybrid_090000",
+    "Hybrid_070000",
+    "Hybrid_060000",
+    "Hybrid_050000",
+    "Hybrid_040000",
+    "Hybrid_030000",
+    "Hybrid_020000",
+    "Hybrid_010000"
+  ],
+  "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_080000.zip",
+  "status": "Provisional acceptance",
+  "improvement_over_shield": true
+}

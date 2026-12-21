@@ -1,0 +1,254 @@
+Lesson 15A | D:\MAJOR PROJECT\results\metrics\dynamic_predictive_safety_filter_20261219_220357_23e7b917
+
+Stationary tails end in target or moving obstacle contact. See diagnosis.csv.
+
+V2 projected fixed LiDAR points and constant target velocity. Stops left no escape in the sampled search.
+
+V3 estimates turning and associates circular fits in measured body axes. Unknown returns retain static guards.
+
+Sparse beams, occlusion, ambiguous associations and motion changes can invalidate forecasts.
+
+Unresolved counts mark lack of a feasible sampled plan. Completion does not prove safety.
+
+Following and MAE use executed steps. Horizon following counts missed steps as outside the zone.
+
+Paired intervals resample scenarios within categories, conditional on frozen policies.
+
+Diagnostic comparisons are selected cases and cannot establish generalization.
+
+       scenario         partner partner_ids  step  stationary_tail  partner_beams            mode  unresolved  cv_target_error_15_ticks_m ClassicalV2  HybridV2 ClassicalV3   HybridV3
+A_direction_004          target        (1,)    72                7              7 emergency_stops        True                    0.133191   collision collision  time_limit time_limit
+ B_crossing_000 moving obstacle        (2,)    49               16              6 emergency_stops        True                    0.059841  time_limit collision  time_limit time_limit
+ B_crossing_002 moving obstacle        (2,)    41               12              7 emergency_stops        True                    0.059841  time_limit collision  time_limit time_limit
+ B_crossing_003 moving obstacle        (2,)    35                8              8 emergency_stops        True                    0.059841   collision collision  time_limit time_limit
+ B_crossing_004 moving obstacle        (2,)    37               12              7 emergency_stops        True                    0.059841  time_limit collision  time_limit time_limit
+ B_crossing_005 moving obstacle        (2,)    37               11              8 emergency_stops        True                    0.059841   collision collision  time_limit time_limit
+ B_crossing_006 moving obstacle        (2,)    57               17              8 emergency_stops        True                    0.059841  time_limit collision  time_limit time_limit
+ B_crossing_008 moving obstacle        (2,)    62               17              7 emergency_stops        True                    0.059841   collision collision  time_limit time_limit
+ B_crossing_010 moving obstacle        (2,)    39               10              7 emergency_stops        True                    0.059841   collision collision  time_limit time_limit
+    B_mixed_013 moving obstacle        (2,)    54               15              7 emergency_stops        True                    0.059841   collision collision  time_limit time_limit
+
+diagnostic
+
+phase      policy  n  failures  following_pct  horizon_following_pct      mae  physical_collision  boundary_violation  target_lost  unresolved_count  interventions_pct   filter_us      step_us
+    A ClassicalV2  6         1      47.222222              44.000000 0.351524            0.166667                 0.0          0.0          0.833333           7.111111  751.314111  3556.417222
+    A ClassicalV3  6         0      46.222222              46.222222 0.317651            0.000000                 0.0          0.0          0.000000           5.444444 1263.130444  4114.599778
+    A    HybridV2  6         1      63.212963              60.444444 0.312648            0.166667                 0.0          0.0          1.000000          10.750000  819.390917  4582.875315
+    A    HybridV3  6         0      62.000000              62.000000 0.281283            0.000000                 0.0          0.0          0.000000           9.555556 1418.465556  5238.605889
+    B ClassicalV2 13         5      20.659390              16.923077 0.585623            0.384615                 0.0          0.0         18.153846          36.478476 1707.855370  6499.722716
+    B ClassicalV3 13         0      36.153846              36.153846 0.420471            0.000000                 0.0          0.0          0.076923          30.871795 4538.235026 11063.042615
+    B    HybridV2 13         9      27.296326              21.846154 0.607516            0.692308                 0.0          0.0          8.769231          40.549106 3438.406291 14920.019756
+    B    HybridV3 13         0      55.692308              55.692308 0.375330            0.000000                 0.0          0.0          0.384615          36.205128 4074.221897 10904.735077
+    F ClassicalV2  3         0      42.888889              42.888889 0.401865            0.000000                 0.0          0.0          0.000000           7.555556 1219.269333  6026.634000
+    F ClassicalV3  3         0      36.888889              36.888889 0.662194            0.000000                 0.0          0.0          0.000000          17.777778 2105.958889  5900.870444
+    F    HybridV2  3         0      67.555556              67.555556 0.294355            0.000000                 0.0          0.0          0.000000           6.888889  848.854444  5818.242222
+    F    HybridV3  3         0      67.555556              67.555556 0.294355            0.000000                 0.0          0.0          0.000000           6.888889 2077.413778  7795.104222
+
+   category      policy  failures  following_pct      mae
+   constant ClassicalV2         0      49.333333 0.413556
+   constant ClassicalV3         0      49.333333 0.413556
+   constant    HybridV2         0      65.333333 0.358237
+   constant    HybridV3         0      65.333333 0.358237
+  direction ClassicalV2         1      51.666667 0.424187
+  direction ClassicalV3         0      48.666667 0.322566
+  direction    HybridV2         1      49.972222 0.429511
+  direction    HybridV3         0      46.333333 0.334914
+    gradual ClassicalV2         0      39.333333 0.240353
+    gradual ClassicalV3         0      39.333333 0.240353
+    gradual    HybridV2         0      79.333333 0.160470
+    gradual    HybridV3         0      79.333333 0.160470
+stop_resume ClassicalV2         0      46.666667 0.227297
+stop_resume ClassicalV3         0      46.666667 0.227297
+stop_resume    HybridV2         0      86.000000 0.182300
+stop_resume    HybridV3         0      86.000000 0.183298
+     sudden ClassicalV2         0      44.666667 0.379566
+     sudden ClassicalV3         0      44.666667 0.379566
+     sudden    HybridV2         0      48.666667 0.315862
+     sudden    HybridV3         0      48.666667 0.315862
+   crossing ClassicalV2         4      12.693193 0.708546
+   crossing ClassicalV3         0      29.037037 0.490183
+   crossing    HybridV2         8      17.345723 0.749594
+   crossing    HybridV3         0      49.703704 0.440932
+      mixed ClassicalV2         1      25.166667 0.343249
+      mixed ClassicalV3         0      47.333333 0.245907
+      mixed    HybridV2         1      25.370370 0.347024
+      mixed    HybridV3         0      73.333333 0.215793
+   multiple ClassicalV2         0      35.333333 0.195302
+   multiple ClassicalV3         0      45.333333 0.208285
+   multiple    HybridV2         0      76.666667 0.159114
+   multiple    HybridV3         0      58.666667 0.181122
+     single ClassicalV2         0      68.666667 0.354383
+     single ClassicalV3         0      68.666667 0.354383
+     single    HybridV2         0      71.333333 0.298196
+     single    HybridV3         0      71.333333 0.298196
+      fixed ClassicalV2         0      42.888889 0.401865
+      fixed ClassicalV3         0      36.888889 0.662194
+      fixed    HybridV2         0      67.555556 0.294355
+      fixed    HybridV3         0      67.555556 0.294355
+
+       scenario      policy  steps    reason  target_contact  dynamic_collision  static_collision  boundary_violation  target_lost
+A_direction_004 ClassicalV2     75 collision            True              False             False               False        False
+A_direction_004    HybridV2     72 collision            True              False             False               False        False
+ B_crossing_000    HybridV2     49 collision           False               True             False               False        False
+ B_crossing_002    HybridV2     41 collision           False               True             False               False        False
+ B_crossing_003 ClassicalV2     35 collision           False               True             False               False        False
+ B_crossing_003    HybridV2     35 collision           False               True             False               False        False
+ B_crossing_004    HybridV2     37 collision           False               True             False               False        False
+ B_crossing_005 ClassicalV2     35 collision           False               True             False               False        False
+ B_crossing_005    HybridV2     37 collision           False               True             False               False        False
+ B_crossing_006    HybridV2     57 collision           False               True             False               False        False
+ B_crossing_008 ClassicalV2     72 collision           False               True             False               False        False
+ B_crossing_008    HybridV2     62 collision           False               True             False               False        False
+ B_crossing_010 ClassicalV2     37 collision           False               True             False               False        False
+ B_crossing_010    HybridV2     39 collision           False               True             False               False        False
+    B_mixed_013 ClassicalV2     52 collision           False               True             False               False        False
+    B_mixed_013    HybridV2     54 collision           False               True             False               False        False
+
+held_out
+
+phase      policy  n  failures  following_pct  horizon_following_pct      mae  physical_collision  boundary_violation  target_lost  unresolved_count  interventions_pct   filter_us     step_us
+    A ClassicalV2 60         2      49.029630              48.311111 0.323753            0.033333                 0.0          0.0          0.183333           4.055556  834.700044 4642.453548
+    A ClassicalV3 60         0      49.166667              49.166667 0.319401            0.000000                 0.0          0.0          0.000000           3.133333 1785.462167 5644.679989
+    A    HybridV2 60         1      69.988889              69.700000 0.270228            0.016667                 0.0          0.0          0.116667           7.303704  963.396067 6048.161347
+    A    HybridV3 60         0      69.755556              69.755556 0.271389            0.000000                 0.0          0.0          0.000000           6.622222 2130.301722 7536.971811
+    B ClassicalV2 60         9      37.821678              36.777778 0.442946            0.150000                 0.0          0.0          6.166667          11.861290 1015.174145 5588.593012
+    B ClassicalV3 60         0      48.300000              48.300000 0.362300            0.000000                 0.0          0.0          0.266667          14.533333 2443.088722 6908.956867
+    B    HybridV2 60        12      62.262948              60.088889 0.380474            0.200000                 0.0          0.0          5.200000          15.824723 1099.952155 6850.446676
+    B    HybridV3 60         0      68.422222              68.422222 0.312539            0.000000                 0.0          0.0          0.183333          19.255556 2570.129978 8239.279200
+
+   category      policy  failures  following_pct      mae
+   constant ClassicalV2         0      50.444444 0.311403
+   constant ClassicalV3         0      50.444444 0.310766
+   constant    HybridV2         0      78.111111 0.254797
+   constant    HybridV3         0      78.277778 0.254691
+  direction ClassicalV2         1      42.833333 0.382081
+  direction ClassicalV3         0      42.388889 0.375181
+  direction    HybridV2         1      68.111111 0.340722
+  direction    HybridV3         0      67.722222 0.344653
+    gradual ClassicalV2         0      47.500000 0.316693
+    gradual ClassicalV3         0      47.222222 0.316545
+    gradual    HybridV2         0      64.166667 0.255274
+    gradual    HybridV3         0      63.944444 0.255841
+stop_resume ClassicalV2         0      48.444444 0.317195
+stop_resume ClassicalV3         0      48.500000 0.316882
+stop_resume    HybridV2         0      72.222222 0.287326
+stop_resume    HybridV3         0      71.555556 0.288125
+     sudden ClassicalV2         1      55.925926 0.291393
+     sudden ClassicalV3         0      57.277778 0.277631
+     sudden    HybridV2         0      67.333333 0.213020
+     sudden    HybridV3         0      67.277778 0.213636
+   crossing ClassicalV2         6      25.498955 0.698942
+   crossing ClassicalV3         0      50.177778 0.466993
+   crossing    HybridV2         8      35.741316 0.653959
+   crossing    HybridV3         0      56.977778 0.419466
+      mixed ClassicalV2         2      37.259843 0.349053
+      mixed ClassicalV3         0      46.133333 0.313976
+      mixed    HybridV2         1      69.822222 0.278074
+      mixed    HybridV3         0      70.844444 0.266635
+   multiple ClassicalV2         0      42.044444 0.396814
+   multiple ClassicalV3         0      48.088889 0.355797
+   multiple    HybridV2         2      66.953086 0.333047
+   multiple    HybridV3         0      67.688889 0.317725
+     single ClassicalV2         1      46.483469 0.326974
+     single ClassicalV3         0      48.800000 0.312435
+     single    HybridV2         1      76.535166 0.256817
+     single    HybridV3         0      78.177778 0.246331
+
+category     left       right             metric  n      mean        sd     lower     upper phase
+ overall HybridV3 ClassicalV3      following_pct 60 20.588889 17.889004 16.300000 24.766667     A
+ overall HybridV3 ClassicalV3                mae 60 -0.048012  0.033203 -0.055444 -0.040078     A
+ overall HybridV3 ClassicalV3          completed 60  0.000000  0.000000  0.000000  0.000000     A
+ overall HybridV3 ClassicalV3 physical_collision 60  0.000000  0.000000  0.000000  0.000000     A
+ overall HybridV3    HybridV2      following_pct 60 -0.233333  1.686660 -0.688889  0.155556     A
+ overall HybridV3    HybridV2                mae 60  0.001162  0.020397 -0.003547  0.006850     A
+ overall HybridV3    HybridV2          completed 60  0.016667  0.129099  0.000000  0.050000     A
+ overall HybridV3    HybridV2 physical_collision 60 -0.016667  0.129099 -0.050000  0.000000     A
+ overall HybridV3 ClassicalV2      following_pct 60 20.725926 18.282701 16.259167 25.044630     A
+ overall HybridV3 ClassicalV2                mae 60 -0.052363  0.037404 -0.060564 -0.043661     A
+ overall HybridV3 ClassicalV2          completed 60  0.033333  0.181020  0.000000  0.083333     A
+ overall HybridV3 ClassicalV2 physical_collision 60 -0.033333  0.181020 -0.083333  0.000000     A
+ overall HybridV3 ClassicalV3      following_pct 60 20.122222 21.483052 15.066389 25.022778     B
+ overall HybridV3 ClassicalV3                mae 60 -0.049761  0.039197 -0.059525 -0.040035     B
+ overall HybridV3 ClassicalV3          completed 60  0.000000  0.000000  0.000000  0.000000     B
+ overall HybridV3 ClassicalV3 physical_collision 60  0.000000  0.000000  0.000000  0.000000     B
+ overall HybridV3    HybridV2      following_pct 60  6.159274 20.037874  1.759065 10.715835     B
+ overall HybridV3    HybridV2                mae 60 -0.067935  0.200483 -0.115109 -0.026360     B
+ overall HybridV3    HybridV2          completed 60  0.200000  0.403376  0.116667  0.283333     B
+ overall HybridV3    HybridV2 physical_collision 60 -0.200000  0.403376 -0.283333 -0.116667     B
+ overall HybridV3 ClassicalV2      following_pct 60 30.600544 26.048060 24.184062 37.072477     B
+ overall HybridV3 ClassicalV2                mae 60 -0.130407  0.186468 -0.173325 -0.091247     B
+ overall HybridV3 ClassicalV2          completed 60  0.150000  0.360085  0.066667  0.233333     B
+ overall HybridV3 ClassicalV2 physical_collision 60 -0.150000  0.360085 -0.233333 -0.066667     B
+
+       scenario      policy  steps    reason  target_contact  dynamic_collision  static_collision  boundary_violation  target_lost
+   A_sudden_006 ClassicalV2     45 collision            True              False             False               False        False
+A_direction_002 ClassicalV2     75 collision            True              False             False               False        False
+A_direction_002    HybridV2     72 collision            True              False             False               False        False
+   B_single_010 ClassicalV2     82 collision           False               True             False               False        False
+   B_single_010    HybridV2     97 collision           False               True             False               False        False
+ B_crossing_001    HybridV2     69 collision           False               True             False               False        False
+ B_crossing_002 ClassicalV2     34 collision           False               True             False               False        False
+ B_crossing_002    HybridV2     36 collision           False               True             False               False        False
+ B_crossing_003 ClassicalV2     47 collision           False               True             False               False        False
+ B_crossing_003    HybridV2     39 collision           False               True             False               False        False
+ B_crossing_005 ClassicalV2     34 collision           False               True             False               False        False
+ B_crossing_005    HybridV2     33 collision           False               True             False               False        False
+ B_crossing_008    HybridV2    115 collision           False               True             False               False        False
+ B_crossing_009 ClassicalV2    135 collision           False               True             False               False        False
+ B_crossing_009    HybridV2    119 collision           False               True             False               False        False
+ B_crossing_012 ClassicalV2     56 collision           False               True             False               False        False
+ B_crossing_012    HybridV2     54 collision           False               True             False               False        False
+ B_crossing_013 ClassicalV2     65 collision           False               True             False               False        False
+ B_crossing_013    HybridV2     49 collision           False               True             False               False        False
+ B_multiple_000    HybridV2    108 collision           False               True             False               False        False
+ B_multiple_001    HybridV2     45 collision           False               True             False               False        False
+    B_mixed_005 ClassicalV2     61 collision           False               True             False               False        False
+    B_mixed_009 ClassicalV2    127 collision           False               True             False               False        False
+    B_mixed_009    HybridV2    130 collision           False               True             False               False        False
+
+{
+  "diagnostics_passed": true,
+  "held_out": true,
+  "accepted": true,
+  "phases": {
+    "A": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": -0.23333333333333375,
+      "vs_hybrid_v2_mae": 0.0011616807944383398,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 20.588888888888892,
+      "mae_delta_m": -0.04801161262426856,
+      "failed_scenarios": []
+    },
+    "B": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 6.159274430757745,
+      "vs_hybrid_v2_mae": -0.06793523056211904,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 20.12222222222222,
+      "mae_delta_m": -0.04976121161315949,
+      "failed_scenarios": []
+    }
+  },
+  "seconds": 673.1827976999994
+}
+
+No automatic promotion. Preserve failures for diagnosis and use fresh seeds for corrections.

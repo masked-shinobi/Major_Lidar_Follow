@@ -1,0 +1,72 @@
+{
+  "passed": false,
+  "groups": {
+    "overall": {
+      "passed": false,
+      "checks": {
+        "no_physical": false,
+        "completion": true,
+        "following": true,
+        "mae": true,
+        "gain": true
+      },
+      "following_delta": 28.43345264093915,
+      "mae_delta": -0.05426390599856762,
+      "failures": [
+        "empty_016",
+        "empty_027",
+        "multiple_012",
+        "multiple_014",
+        "multiple_026"
+      ]
+    },
+    "empty": {
+      "passed": false,
+      "checks": {
+        "no_physical": false,
+        "completion": true,
+        "following": true,
+        "mae": true,
+        "gain": true
+      },
+      "following_delta": 25.349232609981755,
+      "mae_delta": -0.045512301029042246,
+      "failures": [
+        "empty_016",
+        "empty_027"
+      ]
+    },
+    "multiple": {
+      "passed": false,
+      "checks": {
+        "no_physical": false,
+        "completion": true,
+        "following": true,
+        "mae": true,
+        "gain": true
+      },
+      "following_delta": 20.884458646169,
+      "mae_delta": -0.04546342648248508,
+      "failures": [
+        "multiple_012",
+        "multiple_014",
+        "multiple_026"
+      ]
+    },
+    "single": {
+      "passed": true,
+      "checks": {
+        "no_physical": true,
+        "completion": true,
+        "following": true,
+        "mae": true,
+        "gain": true
+      },
+      "following_delta": 39.06666666666667,
+      "mae_delta": -0.07181599048417536,
+      "failures": []
+    }
+  },
+  "tolerance": 1e-06,
+  "scope": "Overall development gate. Category checks are diagnostic. No automatic promotion."
+}

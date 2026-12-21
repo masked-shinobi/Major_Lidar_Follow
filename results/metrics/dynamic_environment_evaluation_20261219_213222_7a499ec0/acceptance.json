@@ -1,0 +1,185 @@
+{
+  "A": {
+    "overall": {
+      "passed": false,
+      "checks": {
+        "no_collision": false,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "safety_passed": false,
+      "tracking_passed": true,
+      "following_delta_pp": 16.121296296296297,
+      "mae_delta_m": -0.04661302706893292,
+      "failed_scenarios": [
+        "A_direction_004"
+      ]
+    },
+    "constant": {
+      "passed": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 18.333333333333336,
+      "mae_delta_m": -0.05156717803029706,
+      "failed_scenarios": []
+    },
+    "direction": {
+      "passed": false,
+      "checks": {
+        "no_collision": false,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "safety_passed": false,
+      "tracking_passed": true,
+      "following_delta_pp": 15.662037037037038,
+      "mae_delta_m": -0.029875803990812518,
+      "failed_scenarios": [
+        "A_direction_004"
+      ]
+    },
+    "gradual": {
+      "passed": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 12.499999999999998,
+      "mae_delta_m": -0.05316466798297346,
+      "failed_scenarios": []
+    },
+    "stop_resume": {
+      "passed": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 23.38888888888889,
+      "mae_delta_m": -0.03572706442349189,
+      "failed_scenarios": []
+    },
+    "sudden": {
+      "passed": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 10.722222222222223,
+      "mae_delta_m": -0.06273042091708973,
+      "failed_scenarios": []
+    }
+  },
+  "B": {
+    "overall": {
+      "passed": false,
+      "checks": {
+        "no_collision": false,
+        "no_boundary": true,
+        "completion": false,
+        "tracking": true
+      },
+      "safety_passed": false,
+      "tracking_passed": true,
+      "following_delta_pp": 21.04949032453349,
+      "mae_delta_m": -0.04027224575995836,
+      "failed_scenarios": [
+        "B_crossing_000",
+        "B_crossing_002",
+        "B_crossing_003",
+        "B_crossing_004",
+        "B_crossing_005",
+        "B_crossing_006",
+        "B_crossing_008",
+        "B_crossing_010",
+        "B_mixed_013"
+      ]
+    },
+    "crossing": {
+      "passed": false,
+      "checks": {
+        "no_collision": false,
+        "no_boundary": true,
+        "completion": false,
+        "tracking": true
+      },
+      "safety_passed": false,
+      "tracking_passed": true,
+      "following_delta_pp": 15.206730191638066,
+      "mae_delta_m": -0.022089788333373682,
+      "failed_scenarios": [
+        "B_crossing_000",
+        "B_crossing_002",
+        "B_crossing_003",
+        "B_crossing_004",
+        "B_crossing_005",
+        "B_crossing_006",
+        "B_crossing_008",
+        "B_crossing_010"
+      ]
+    },
+    "mixed": {
+      "passed": false,
+      "checks": {
+        "no_collision": false,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "safety_passed": false,
+      "tracking_passed": true,
+      "following_delta_pp": 23.671604938271606,
+      "mae_delta_m": -0.04106524531637258,
+      "failed_scenarios": [
+        "B_mixed_013"
+      ]
+    },
+    "multiple": {
+      "passed": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 19.630737279335413,
+      "mae_delta_m": -0.04220487216624474,
+      "failed_scenarios": []
+    },
+    "single": {
+      "passed": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 25.688888888888886,
+      "mae_delta_m": -0.0557290772238424,
+      "failed_scenarios": []
+    }
+  }
+}

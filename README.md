@@ -1,4 +1,4 @@
-# Major Project — AI/ML environment
+﻿# Major Project — AI/ML environment
 
 Run the PowerShell commands from the project root. The existing .venv uses Python 3.12.6. Python 3.11 is preferred for a fresh environment.
 

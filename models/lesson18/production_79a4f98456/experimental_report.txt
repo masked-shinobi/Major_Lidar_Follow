@@ -1,0 +1,6 @@
+Fixed-budget training
+    seed                                                    initial_actor    seconds  cpu_seconds  interventions  step  updates     rss_mb
+51000101 8bf713eaa143b309f7be02d981cb5c4b1d8f867dca490c28d8bcc1d42cdebf13 818.770258  1588.984375              0 80000    19750 183.951360
+51000102 f996fc6716baea870137784a8cf972da9f41f4c0f37eb660f606865abb790613 814.590228  1583.218750              0 80000    19750 364.019712
+51000103 c2dac52d9805a3fcd4f053b828e921383f9b2a88193aff6beeb7cb95665af750 830.185357  1615.781250              0 80000    19750 164.454400
+CPU seconds and elapsed time cover committed learning segments. RSS sampled at checkpoints.

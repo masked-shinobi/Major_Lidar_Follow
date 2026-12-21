@@ -1,0 +1,21 @@
+{
+  "smoke": false,
+  "promoted": false,
+  "trained": false,
+  "replay_resolved": true,
+  "historical_regressions": [],
+  "status": "safety failed",
+  "accepted": false,
+  "safety_pass": false,
+  "matched": true,
+  "margins_met": {
+    "horizon_following_pct": true,
+    "mae": true,
+    "min_clearance": true,
+    "first_reacquired": true,
+    "first_stable": true,
+    "confirmation_cost_s": true,
+    "stable_cost_s": true
+  },
+  "demonstrated_harm": []
+}

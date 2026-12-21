@@ -1,0 +1,47 @@
+world:
+  width: 10
+  height: 10
+  step_time: 0.1
+  sample_time: 0.1
+robot:
+  kinematics:
+    name: diff
+  shape:
+    name: circle
+    radius: 0.2
+  state:
+  - 2
+  - 2
+  - 0
+  goal:
+  - 8
+  - 8
+  - 0
+  vel_min:
+  - 0
+  - -1.5
+  vel_max:
+  - 0.6
+  - 1.5
+obstacle:
+- shape:
+    name: circle
+    radius: 0.6
+  state:
+  - 5
+  - 2
+  - 0
+- shape:
+    name: circle
+    radius: 0.8
+  state:
+  - 6
+  - 6
+  - 0
+- shape:
+    name: circle
+    radius: 0.5
+  state:
+  - 3
+  - 7
+  - 0

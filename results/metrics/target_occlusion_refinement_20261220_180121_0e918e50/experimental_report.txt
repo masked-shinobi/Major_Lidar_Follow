@@ -1,0 +1,426 @@
+Lesson 16A | D:\MAJOR PROJECT\results\metrics\target_occlusion_refinement_20261220_180121_0e918e50
+
+Independent validation
+
+# Lesson 16A | Pre-implementation audit
+
+Source: target_occlusion_20261220_154057_fd6bf4a8. Read the archived episodes,
+trajectories, reacquisition and summary CSVs, plus the observer and V3 code.
+All comparisons below are hybrid stop versus hybrid search. No replay was used.
+
+## Hidden following and exposure
+
+Phase B had 34 exposed worlds per arm (12 static, 22 moving). Rechecking
+post-step target center distances on detector-hidden rows gives 0/1515 stop
+and 0/1523 search in [0.8, 1.2] m. The minimum was 1.631 m in each arm.
+This zero is real. The blocking disk and initial separation placed the robot
+outside the following band during these events. The old summary averaged
+episode percentages. Report pooled hidden ticks too and mark empty exposure
+undefined. Do not use the preceding command's recovery state as visibility.
+
+## Confirmation time and censoring
+
+The 3.7698 and 4.2010 s figures average within-episode successful event
+means, then average across successful episodes. They mix different successes
+and repeated losses. For 32 joint first successes stop averaged 4.103125 s
+and search 4.143750 s. Four delays (moving 030 and static 001, 011, 025)
+sum to 1.3 s. On static 022 search also confirmed a 13.2 s loss at tick
+149 while stop was censored. Static 025 gave stop an extra 0.3 s recovery
+which lowered that episode's average. Static 026 had three events per arm.
+Confirmation adds 0.2 s after detection in successful events under both
+policies. The 0.43 s gap thus largely reflects composition and averaging.
+
+Both arms had 35 confirmations, out of 37 stop and 36 search losses.
+Static 013 never confirmed in either arm. Four episodes per arm ended with
+unfinished recovery or stabilization. Each arm had five censored stable runs
+(including interruptions by another loss). A tick-149 confirmation leaves
+too little time for five stable frames. Keep all failures, separate these
+clocks and use a fixed time penalty for missing milestones in paired tests.
+
+## Safety and motion
+
+The 15 vs 22 counts are unresolved decisions, a subset of 1818 vs 1834
+interventions. Fourteen tracking decisions were common. Stop had one further
+unresolved tick on static 022. Search had one obstacle forecast rejection
+during prediction on static 001 and seven moving-target rejections during
+SEARCHING on static 013, 022 and 026. The latter occurred with post-step
+ages 106-130 and allowances from uncertainty alone of 1.27-1.56 m. Position
+extrapolation ends at tick 15 while this envelope continues growing. Different
+poses and headings affect sampled escape plans. The traces identify the
+binding guards but do not prove which alternative commands would be safe.
+
+Search proposed zero translation on 457/479 PREDICTION and 1066/1075
+SEARCHING commands, with mean absolute executed yaw rate 0.586 rad/s in
+SEARCHING. The 0.8 rad sweep competes with a 0.6 rad forward gate and
+a 0.8 m clearance test. Rotation alone cannot uncover a center ray for
+an omnidirectional detector. Combined with 26 unexposed worlds and short
+remaining follow-up, this helps explain the net gain of just 15 in-zone
+ticks out of 9000 (+0.167 percentage points). Motion also caused losses
+on some pairs. Phase A returned on schedule in every episode. Search
+raised horizon following from 60.46 to 63.38 percent and reduced mean
+confirmation-to-stable time from 1.77 to 1.47 s.
+
+## Design implications registered before implementation
+
+Keep V3, its uncertainty allowance and three-hit confirmation intact. Replace
+blind sweeps with motion-oriented, clearance-aware proposals and fall back
+to a shielded stop when confidence expires. Judge scheduled recovery by
+tracking and time after the blackout. Judge geometric recovery by first
+loss including failures, with a separate report on subsequent events.
+
+
+Recomputed from archived traces
+       policy  hidden_ticks  in_band  min_hidden_m  joint_first_n  joint_first_s  success_episode_s  unresolved_tracking  unresolved_recovery  censored  stable_censored
+  Hybrid_stop          1515        0      1.630958             32       4.103125           3.769792                   14                    1         2                5
+Hybrid_search          1523        0      1.630958             32       4.143750           4.201010                   14                    8         1                5
+
+Predefined before rollout. Refined minus original search is confirmatory.
+Stop is a paired reference. Require clean physical outcomes in all three arms,
+no lower refined safe completion than either baseline, and no more unresolved
+decisions than original search. Never promote. A tests full-horizon tracking
+and time from scheduled return to stable following. B tests first-loss
+confirmation success and time to confirmation. Require at least one favorable
+97.5% two-sided bootstrap interval per phase (Bonferroni for two endpoints).
+Require the adverse 95% bound against search to stay within every margin.
+Margins allow three following frames (2 percentage points), one loss per
+20 exposures (0.05), five confirmation ticks (0.5 s) and 0.75 s to stability.
+A applies the stability time margin after scheduled return, B from first loss.
+A missing scheduled milestone, or an exposed first loss with no milestone,
+costs 15 s even on early termination. This is a failure penalty, not an
+observed time. No B loss means undefined recovery outcomes. Require matching
+first exposure and at least two exposed pairs for inference. Repeated events
+are descriptive. Bootstrap scenarios within category with 5000 draws.
+First visibility and conditional clocks are descriptive. Identical outcomes
+can yield zero-width intervals. These do not establish population equivalence.
+
+Controller uses an ideal center detector and obstacle-only hidden scans. V3 can override stops. No retraining or promotion.
+
+Actual hidden percentage pools hidden in-band ticks. Paired hidden_pct uses joint episode percentages. Empty exposure is undefined.
+
+First visibility and confirmation start at loss. Confirmation needs three hits. Stable time starts at confirmation and ends on the fifth in-band confirmed tick.
+
+Conditional clocks use observed milestones only. Censored counts include subsequent losses. A new loss interrupts stability. Unresolved decisions are counted per tick.
+
+Horizon following divides by 150 even for early exits. Distances in m, times in seconds, compute times in microseconds. Rates are fractions unless marked pct.
+
+All deltas are test minus reference. n counts paired worlds with data. Lower costs and counts favor test. See category summaries and event tables for denominators.
+
+Phase A
+
+{
+  "status": "safety failed",
+  "accepted": false,
+  "safety": {
+    "no_contacts": false,
+    "no_boundary": true,
+    "completion": true,
+    "unresolved": false
+  },
+  "matched_exposure": true,
+  "margins_met": {
+    "horizon_following_pct": true,
+    "first_reacquired": true,
+    "first_stable": true,
+    "confirmation_cost_s": true,
+    "post_blackout_cost_s": true
+  },
+  "improved": {
+    "horizon_following_pct": false,
+    "post_blackout_cost_s": false
+  },
+  "demonstrated_harm": []
+}
+
+policy                    Hybrid_refined  Hybrid_search  Hybrid_stop
+n                              60.000000      60.000000    60.000000
+exposed                        60.000000      60.000000    60.000000
+planned_ticks                1100.000000    1100.000000  1100.000000
+hidden_ticks                 1100.000000    1100.000000  1100.000000
+hidden_in_band                420.000000     417.000000   360.000000
+losses                         60.000000      60.000000    60.000000
+recovered                      60.000000      60.000000    60.000000
+never_reacquired                0.000000       0.000000     0.000000
+censored                        0.000000       0.000000     0.000000
+stable_censored                 1.000000       1.000000     1.000000
+horizon_censored                0.000000       0.000000     0.000000
+interventions                 739.000000     718.000000   744.000000
+unresolved                     22.000000      14.000000    13.000000
+physical_collision              1.000000       1.000000     1.000000
+target_contact                  1.000000       1.000000     1.000000
+static_collision                0.000000       0.000000     0.000000
+dynamic_collision               0.000000       0.000000     0.000000
+boundary_violation              0.000000       0.000000     0.000000
+target_lost                     0.000000       0.000000     0.000000
+safe_completion                 0.983333       0.983333     0.983333
+horizon_following_pct          59.211111      59.755556    56.555556
+mae                             0.318201       0.317329     0.337667
+visible_pct                    61.758298      62.379025    59.436107
+prediction_mae_m                0.082789       0.082789     0.082789
+first_reacquired                1.000000       1.000000     1.000000
+first_stable                    0.983333       0.983333     0.983333
+first_visibility_s              1.833333       1.833333     1.833333
+first_confirmation_s            2.033333       2.033333     2.033333
+confirmation_to_stable_s        1.703390       1.620339     1.971186
+confirmation_cost_s             2.033333       2.033333     2.033333
+stable_cost_s                   3.930000       3.848333     4.193333
+post_blackout_cost_s            2.121667       2.040000     2.385000
+sensor_us                     103.594097     111.637435   105.734081
+control_us                   4082.938622    4092.398731  3990.291743
+filter_us                    2256.128759    2276.273144  2239.338341
+step_us                      8476.217430    8537.553819  8462.687572
+actual_hidden_pct              38.181818      37.909091    32.727273
+event_rate                      1.000000       1.000000     1.000000
+
+                          n  exposed  losses  recovered  censored  stable_censored  actual_hidden_pct  horizon_following_pct
+category policy                                                                                                             
+long     Hybrid_refined  20       20      20         20         0                0          36.857143              48.000000
+         Hybrid_search   20       20      20         20         0                0          36.285714              47.933333
+         Hybrid_stop     20       20      20         20         0                0          31.428571              44.566667
+medium   Hybrid_refined  20       20      20         20         0                1          34.666667              57.800000
+         Hybrid_search   20       20      20         20         0                1          35.000000              58.500000
+         Hybrid_stop     20       20      20         20         0                1          29.333333              54.533333
+short    Hybrid_refined  20       20      20         20         0                0          58.000000              71.833333
+         Hybrid_search   20       20      20         20         0                0          58.000000              72.833333
+         Hybrid_stop     20       20      20         20         0                0          52.000000              70.566667
+
+          test     reference                   metric  n  first_loss_mismatch     delta       low      high  adjusted_low  adjusted_high
+Hybrid_refined Hybrid_search    horizon_following_pct 60                    0 -0.544444 -0.888889 -0.222222     -0.944444      -0.177778
+Hybrid_refined Hybrid_search         first_reacquired 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search             first_stable 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search      confirmation_cost_s 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search            stable_cost_s 60                    0  0.081667  0.035000  0.130000      0.030000       0.136667
+Hybrid_refined Hybrid_search                      mae 60                    0  0.000872 -0.000612  0.002433     -0.000761       0.002651
+Hybrid_refined Hybrid_search          safe_completion 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search                  exposed 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search             hidden_ticks 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search               hidden_pct 60                    0  0.079365 -0.253968  0.476190     -0.333333       0.523810
+Hybrid_refined Hybrid_search       first_visibility_s 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search     first_confirmation_s 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search confirmation_to_stable_s 59                    0  0.083051  0.038983  0.130508      0.032203       0.136462
+Hybrid_refined Hybrid_search            interventions 60                    0  0.350000 -0.250000  0.983333     -0.333333       1.100000
+Hybrid_refined Hybrid_search               unresolved 60                    0  0.133333  0.000000  0.300000      0.000000       0.333333
+Hybrid_refined Hybrid_search                 censored 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search         never_reacquired 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search     post_blackout_cost_s 60                    0  0.081667  0.038333  0.126667      0.031667       0.135000
+Hybrid_refined   Hybrid_stop    horizon_following_pct 60                    0  2.655556  2.033333  3.288889      1.933333       3.394583
+Hybrid_refined   Hybrid_stop         first_reacquired 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop             first_stable 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop      confirmation_cost_s 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop            stable_cost_s 60                    0 -0.263333 -0.328333 -0.198333     -0.336667      -0.188333
+Hybrid_refined   Hybrid_stop                      mae 60                    0 -0.019466 -0.025440 -0.013773     -0.026190      -0.012912
+Hybrid_refined   Hybrid_stop          safe_completion 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop                  exposed 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop             hidden_ticks 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop               hidden_pct 60                    0  5.587302  3.158333  8.365079      2.864881       8.777778
+Hybrid_refined   Hybrid_stop       first_visibility_s 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop     first_confirmation_s 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop confirmation_to_stable_s 59                    0 -0.267797 -0.333898 -0.203390     -0.344936      -0.192352
+Hybrid_refined   Hybrid_stop            interventions 60                    0 -0.083333 -0.683333  0.500000     -0.750000       0.566667
+Hybrid_refined   Hybrid_stop               unresolved 60                    0  0.150000  0.016667  0.316667      0.000000       0.341875
+Hybrid_refined   Hybrid_stop                 censored 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop         never_reacquired 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop     post_blackout_cost_s 60                    0 -0.263333 -0.330000 -0.198333     -0.340000      -0.190000
+ Hybrid_search   Hybrid_stop    horizon_following_pct 60                    0  3.200000  2.499722  3.911111      2.422222       4.022222
+ Hybrid_search   Hybrid_stop         first_reacquired 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop             first_stable 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop      confirmation_cost_s 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop            stable_cost_s 60                    0 -0.345000 -0.431667 -0.263333     -0.444188      -0.248333
+ Hybrid_search   Hybrid_stop                      mae 60                    0 -0.020338 -0.025914 -0.015180     -0.026717      -0.014471
+ Hybrid_search   Hybrid_stop          safe_completion 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop                  exposed 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop             hidden_ticks 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop               hidden_pct 60                    0  5.507937  3.111111  8.206746      2.793651       8.571429
+ Hybrid_search   Hybrid_stop       first_visibility_s 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop     first_confirmation_s 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop confirmation_to_stable_s 59                    0 -0.350847 -0.438983 -0.264407     -0.447458      -0.250847
+ Hybrid_search   Hybrid_stop            interventions 60                    0 -0.433333 -1.566667  0.566667     -1.758542       0.700000
+ Hybrid_search   Hybrid_stop               unresolved 60                    0  0.016667 -0.050000  0.100000     -0.050000       0.100000
+ Hybrid_search   Hybrid_stop                 censored 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop         never_reacquired 60                    0  0.000000  0.000000  0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop     post_blackout_cost_s 60                    0 -0.345000 -0.431667 -0.259958     -0.445000      -0.248333
+
+Unfinished events
+
+         scenario         policy  loss  reacquired  end censor_reason
+A_stop_resume_004    Hybrid_stop    58          75   82     collision
+A_stop_resume_004  Hybrid_search    58          75   82     collision
+A_stop_resume_004 Hybrid_refined    58          75   82     collision
+
+Phase B
+
+{
+  "status": "inconclusive",
+  "accepted": false,
+  "safety": {
+    "no_contacts": true,
+    "no_boundary": true,
+    "completion": true,
+    "unresolved": true
+  },
+  "matched_exposure": true,
+  "margins_met": {
+    "horizon_following_pct": false,
+    "first_reacquired": false,
+    "first_stable": false,
+    "confirmation_cost_s": false,
+    "stable_cost_s": true
+  },
+  "improved": {
+    "first_reacquired": false,
+    "confirmation_cost_s": false
+  },
+  "demonstrated_harm": []
+}
+
+policy                    Hybrid_refined  Hybrid_search  Hybrid_stop
+n                              60.000000      60.000000    60.000000
+exposed                        38.000000      38.000000    38.000000
+planned_ticks                   0.000000       0.000000     0.000000
+hidden_ticks                 2152.000000    1904.000000  1899.000000
+hidden_in_band                  0.000000       0.000000     0.000000
+losses                         43.000000      41.000000    46.000000
+recovered                      39.000000      37.000000    42.000000
+never_reacquired                4.000000       4.000000     4.000000
+censored                        4.000000       4.000000     4.000000
+stable_censored                12.000000       8.000000    13.000000
+horizon_censored               11.000000       9.000000     9.000000
+interventions                1806.000000    1675.000000  1662.000000
+unresolved                     21.000000      34.000000    27.000000
+physical_collision              0.000000       0.000000     0.000000
+target_contact                  0.000000       0.000000     0.000000
+static_collision                0.000000       0.000000     0.000000
+dynamic_collision               0.000000       0.000000     0.000000
+boundary_violation              0.000000       0.000000     0.000000
+target_lost                     0.000000       0.000000     0.000000
+safe_completion                 1.000000       1.000000     1.000000
+horizon_following_pct          43.055556      43.822222    43.877778
+mae                             0.739811       0.714730     0.721767
+visible_pct                    47.778120      49.081897    49.032724
+prediction_mae_m                0.370026       0.303569     0.299469
+first_reacquired                0.894737       0.894737     0.894737
+first_stable                    0.710526       0.763158     0.763158
+first_visibility_s              5.022857       4.305714     4.023529
+first_confirmation_s            5.005882       4.261765     4.223529
+confirmation_to_stable_s        3.933333       4.027586     4.034483
+confirmation_cost_s             6.057895       5.392105     5.357895
+stable_cost_s                   9.602632       9.321053     9.307895
+post_blackout_cost_s                 NaN            NaN          NaN
+sensor_us                     183.075700     174.722400   174.915800
+control_us                   3724.369844    3683.767622  3619.765389
+filter_us                    2318.866744    2257.576089  2222.449544
+step_us                      7688.616822    7602.794356  7557.572911
+actual_hidden_pct               0.000000       0.000000     0.000000
+event_rate                      0.906977       0.902439     0.913043
+
+                          n  exposed  losses  recovered  censored  stable_censored  actual_hidden_pct  horizon_following_pct
+category policy                                                                                                             
+moving   Hybrid_refined  30       23      23         23         0                0                0.0              49.955556
+         Hybrid_search   30       23      23         23         0                0                0.0              48.933333
+         Hybrid_stop     30       23      23         23         0                0                0.0              49.266667
+static   Hybrid_refined  30       15      20         16         4               12                0.0              36.155556
+         Hybrid_search   30       15      18         14         4                8                0.0              38.711111
+         Hybrid_stop     30       15      23         19         4               13                0.0              38.488889
+
+          test     reference                   metric  n  first_loss_mismatch     delta       low     high  adjusted_low  adjusted_high
+Hybrid_refined Hybrid_search    horizon_following_pct 60                    0 -0.766667 -2.033333 0.333333     -2.222222       0.477778
+Hybrid_refined Hybrid_search         first_reacquired 38                    0  0.000000 -0.131579 0.131579     -0.131579       0.157895
+Hybrid_refined Hybrid_search             first_stable 38                    0 -0.052632 -0.131579 0.000000     -0.131579       0.000000
+Hybrid_refined Hybrid_search      confirmation_cost_s 38                    0  0.665789  0.076316 1.323684     -0.003980       1.428947
+Hybrid_refined Hybrid_search            stable_cost_s 38                    0  0.281579 -0.034211 0.631645     -0.068421       0.679013
+Hybrid_refined Hybrid_search                      mae 60                    0  0.025080  0.001053 0.050997     -0.002372       0.054649
+Hybrid_refined Hybrid_search          safe_completion 60                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search                  exposed 60                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search             hidden_ticks 60                    0  4.133333  1.466250 7.216667      1.166667       7.691875
+Hybrid_refined Hybrid_search               hidden_pct 38                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+Hybrid_refined Hybrid_search       first_visibility_s 33                    0  0.418182  0.203030 0.618182      0.174205       0.645455
+Hybrid_refined Hybrid_search     first_confirmation_s 31                    0  0.425806  0.290323 0.580645      0.274194       0.606452
+Hybrid_refined Hybrid_search confirmation_to_stable_s 27                    0 -0.085185 -0.296296 0.159259     -0.322222       0.203704
+Hybrid_refined Hybrid_search            interventions 60                    0  2.183333  0.400000 4.100000      0.200000       4.433333
+Hybrid_refined Hybrid_search               unresolved 60                    0 -0.216667 -0.533333 0.000000     -0.600000       0.000000
+Hybrid_refined Hybrid_search                 censored 60                    0  0.000000 -0.083333 0.083333     -0.083333       0.083333
+Hybrid_refined Hybrid_search         never_reacquired 60                    0  0.000000 -0.083333 0.083333     -0.083333       0.100000
+Hybrid_refined   Hybrid_stop    horizon_following_pct 60                    0 -0.822222 -1.855556 0.066667     -1.983472       0.161250
+Hybrid_refined   Hybrid_stop         first_reacquired 38                    0  0.000000 -0.131579 0.131579     -0.131579       0.157895
+Hybrid_refined   Hybrid_stop             first_stable 38                    0 -0.052632 -0.131579 0.000000     -0.157895       0.000000
+Hybrid_refined   Hybrid_stop      confirmation_cost_s 38                    0  0.700000  0.097303 1.326382      0.010526       1.423684
+Hybrid_refined   Hybrid_stop            stable_cost_s 38                    0  0.294737  0.031579 0.592105     -0.002632       0.639474
+Hybrid_refined   Hybrid_stop                      mae 60                    0  0.018043 -0.002063 0.040397     -0.004716       0.043531
+Hybrid_refined   Hybrid_stop          safe_completion 60                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop                  exposed 60                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop             hidden_ticks 60                    0  4.216667  1.500000 7.433333      1.233333       7.916667
+Hybrid_refined   Hybrid_stop               hidden_pct 38                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+Hybrid_refined   Hybrid_stop       first_visibility_s 32                    0  0.506250  0.375000 0.646953      0.357773       0.671875
+Hybrid_refined   Hybrid_stop     first_confirmation_s 31                    0  0.467742  0.338710 0.612903      0.324153       0.632258
+Hybrid_refined   Hybrid_stop confirmation_to_stable_s 27                    0 -0.066667 -0.196296 0.074074     -0.211111       0.096296
+Hybrid_refined   Hybrid_stop            interventions 60                    0  2.400000  0.700000 4.433333      0.516667       4.783333
+Hybrid_refined   Hybrid_stop               unresolved 60                    0 -0.100000 -0.233333 0.000000     -0.250000       0.000000
+Hybrid_refined   Hybrid_stop                 censored 60                    0  0.000000 -0.083333 0.083333     -0.083333       0.083333
+Hybrid_refined   Hybrid_stop         never_reacquired 60                    0  0.000000 -0.083333 0.083333     -0.083333       0.083333
+ Hybrid_search   Hybrid_stop    horizon_following_pct 60                    0 -0.055556 -0.477778 0.388889     -0.544444       0.444444
+ Hybrid_search   Hybrid_stop         first_reacquired 38                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop             first_stable 38                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop      confirmation_cost_s 38                    0  0.034211  0.002632 0.073684      0.002632       0.078947
+ Hybrid_search   Hybrid_stop            stable_cost_s 38                    0  0.013158 -0.092171 0.113158     -0.113158       0.123684
+ Hybrid_search   Hybrid_stop                      mae 60                    0 -0.007037 -0.016762 0.001514     -0.018290       0.002666
+ Hybrid_search   Hybrid_stop          safe_completion 60                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop                  exposed 60                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop             hidden_ticks 60                    0  0.083333 -0.166667 0.383333     -0.216667       0.416667
+ Hybrid_search   Hybrid_stop               hidden_pct 38                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop       first_visibility_s 34                    0  0.038235  0.005882 0.079412      0.002941       0.085294
+ Hybrid_search   Hybrid_stop     first_confirmation_s 34                    0  0.038235  0.005882 0.079412      0.002941       0.085294
+ Hybrid_search   Hybrid_stop confirmation_to_stable_s 29                    0 -0.006897 -0.141379 0.124138     -0.160388       0.137931
+ Hybrid_search   Hybrid_stop            interventions 60                    0  0.216667 -0.266667 0.733333     -0.333333       0.816667
+ Hybrid_search   Hybrid_stop               unresolved 60                    0  0.116667 -0.050000 0.400000     -0.050000       0.516667
+ Hybrid_search   Hybrid_stop                 censored 60                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+ Hybrid_search   Hybrid_stop         never_reacquired 60                    0  0.000000  0.000000 0.000000      0.000000       0.000000
+
+Unfinished events
+
+    scenario         policy  loss  reacquired  end censor_reason
+B_static_000    Hybrid_stop    19       104.0  106      new_loss
+B_static_000    Hybrid_stop   106       109.0  112      new_loss
+B_static_000    Hybrid_stop   112       115.0  150    time_limit
+B_static_000  Hybrid_search    19       104.0  150    time_limit
+B_static_000 Hybrid_refined    19       133.0  139      new_loss
+B_static_000 Hybrid_refined   139       143.0  150    time_limit
+B_static_003    Hybrid_stop    23        96.0  101      new_loss
+B_static_003    Hybrid_stop   101       104.0  150    time_limit
+B_static_003  Hybrid_search    23        96.0   99      new_loss
+B_static_003  Hybrid_search    99       102.0  150    time_limit
+B_static_003 Hybrid_refined    23         NaN  150    time_limit
+B_static_005 Hybrid_refined    26         NaN  150    time_limit
+B_static_009    Hybrid_stop    22       131.0  136      new_loss
+B_static_009    Hybrid_stop   136       140.0  141      new_loss
+B_static_009    Hybrid_stop   141       144.0  150    time_limit
+B_static_009  Hybrid_search    22       131.0  133      new_loss
+B_static_009  Hybrid_search   133       136.0  150    time_limit
+B_static_009 Hybrid_refined    22         NaN  150    time_limit
+B_static_010    Hybrid_stop    21        99.0  100      new_loss
+B_static_010    Hybrid_stop   100       103.0  105      new_loss
+B_static_010    Hybrid_stop   105       109.0  150    time_limit
+B_static_010  Hybrid_search    21        99.0  150    time_limit
+B_static_010 Hybrid_refined    21       127.0  129      new_loss
+B_static_010 Hybrid_refined   129       132.0  134      new_loss
+B_static_010 Hybrid_refined   134       138.0  139      new_loss
+B_static_010 Hybrid_refined   139       143.0  150    time_limit
+B_static_012 Hybrid_refined    22        99.0  150    time_limit
+B_static_013    Hybrid_stop    23         NaN  150    time_limit
+B_static_013  Hybrid_search    23         NaN  150    time_limit
+B_static_013 Hybrid_refined    23       140.0  150    time_limit
+B_static_016    Hybrid_stop    18        92.0   94      new_loss
+B_static_016    Hybrid_stop    94        97.0  150    time_limit
+B_static_016  Hybrid_search    18        98.0  101      new_loss
+B_static_016  Hybrid_search   101       104.0  150    time_limit
+B_static_016 Hybrid_refined    18       114.0  119      new_loss
+B_static_016 Hybrid_refined   119       122.0  150    time_limit
+B_static_022    Hybrid_stop    21         NaN  150    time_limit
+B_static_022  Hybrid_search    21         NaN  150    time_limit
+B_static_022 Hybrid_refined    21         NaN  150    time_limit
+B_static_023    Hybrid_stop    19         NaN  150    time_limit
+B_static_023  Hybrid_search    19         NaN  150    time_limit
+B_static_023 Hybrid_refined    19       150.0  150    time_limit
+B_static_024    Hybrid_stop    20         NaN  150    time_limit
+B_static_024  Hybrid_search    20         NaN  150    time_limit
+B_static_024 Hybrid_refined    20       144.0  150    time_limit
+
+Archive hashes verified. Elapsed 483.3 s

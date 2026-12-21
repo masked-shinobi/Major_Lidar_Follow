@@ -1,0 +1,18 @@
+{
+  "status": "practical improvement",
+  "consistent_direction": true,
+  "primary_delta_pp": 24.12962962962963,
+  "primary_ci95_pp": [
+    19.521759259259262,
+    28.851944444444445
+  ],
+  "filter_comparison": {
+    "horizon_following_pct": "demonstrated degradation",
+    "mae": "demonstrated degradation",
+    "min_clearance": "supported improvement"
+  },
+  "new_v5_mean_step_ms": 15.130322548148111,
+  "historical_v5_within_new_following_range": true,
+  "observed_safety_V4": true,
+  "observed_safety_V5": true
+}

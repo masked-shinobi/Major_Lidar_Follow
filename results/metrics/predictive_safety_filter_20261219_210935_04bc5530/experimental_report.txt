@@ -1,0 +1,637 @@
+Lesson 14H3 Diagnostic checks passed. Independent evaluation pending. D:\MAJOR PROJECT\results\metrics\predictive_safety_filter_20261219_210935_04bc5530 D:\MAJOR PROJECT\results\plots\predictive_safety_filter_20261219_210935_04bc5530
+{
+  "status": "Diagnostic checks passed. Independent evaluation pending.",
+  "diagnostics": true,
+  "fixed": true,
+  "integrity": true,
+  "independent": null,
+  "promoted": false
+} {
+  "run": "predictive_safety_filter_20261219_210935_04bc5530",
+  "forecast": {
+    "ticks": 15,
+    "margin": 0.05,
+    "acceleration": 0.09,
+    "unknown_speed": 0.4,
+    "speeds": [
+      0.3,
+      0.6
+    ],
+    "turns": [
+      -1.5,
+      -0.8,
+      0.0,
+      0.8,
+      1.5
+    ],
+    "delays": [
+      3,
+      6,
+      9
+    ]
+  },
+  "shield": {
+    "linear": 0.1,
+    "angular": 0.3,
+    "shield": true,
+    "ticks": 3,
+    "margin": 0.025,
+    "radius": 0.2,
+    "controller": {
+      "desired_distance": 1.0,
+      "distance_gain": 1.0,
+      "heading_gain": 2.8,
+      "angular_damping": 0.12,
+      "corridor_half_width": 0.34,
+      "stop_distance": 0.3,
+      "slow_distance": 0.85,
+      "lookahead": 0.76,
+      "reaction_time": 0.2,
+      "heading_samples": 36,
+      "preferred_turn": -1
+    }
+  },
+  "common": {
+    "tracking_weight": 2.0,
+    "tracking_decay": 2.0,
+    "following_bonus": 1.0,
+    "following_tolerance": 0.2,
+    "heading_weight": 0.2,
+    "linear_change_weight": 0.2,
+    "angular_change_weight": 0.3,
+    "obstacle_weight": 3.0,
+    "obstacle_margin": 0.5,
+    "boundary_weight": 2.0,
+    "boundary_margin": 0.5,
+    "physical_penalty": 250.0,
+    "target_loss_penalty": 250.0
+  },
+  "model": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_080000.zip",
+  "sha256": "92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc",
+  "held_out": true,
+  "design": {
+    "seed": 1409000,
+    "count": 30,
+    "radius_min": 0.25,
+    "radius_max": 0.45,
+    "distance_min": 1.5,
+    "distance_max": 3.0,
+    "multiple": 3,
+    "attempts": 5000
+  },
+  "device": "cpu",
+  "threads": 2,
+  "horizon": 150,
+  "bootstrap_seed": 149988,
+  "draws": 5000,
+  "diagnostics": "D:\\MAJOR PROJECT\\results\\metrics\\generalization_safety_analysis_20261219_205811_fe70a856",
+  "source_cells": [
+    "997b7543f31113714ae1f7d5368d42a5e201127f542def0b66b3126df1a0d465",
+    "f9b1f0c90333a98764119353000056c83fbb73d31ce084b738810f144bb83b83",
+    "4198ab57517967a947a8e159ed9526276c9a94c777b5b6ac291a0ff2f561a596",
+    "47b0b7110a7f5b2663562b1e046c00e8906a8665faf16f46f2397f9823e85ca1",
+    "53733774cc246032773329206b2f603cac47c223ade5c6bac87bbe570ff88138",
+    "807a9ef7fac790d5dd8205e9f95ffcf1862e6307a2bcc3b40b80f438339aef76",
+    "aa80eabe7adb423595706dd77dccc77f66e74dc4a07b8296e2997318c7dfd535",
+    "1fa7669d57c8ce235f35a95766df23543a511b964036daae8f07f59c3744121c",
+    "4cf0a9b3250f676f51288989318d75c1121cfa60764a39b899e149996e7b4fa7",
+    "2fba24175c02e9914a5e6c449b3901108882b6e0234a288b247ed15d873e4048"
+  ],
+  "versions": {
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0+cpu",
+    "gymnasium": "1.4.0",
+    "ir-sim": "2.12.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}
+Protected 434 changed []
+# Lesson 14H3 | Moving-target-aware predictive safety
+Run All in Major Project - AI ML. Reproduce both V1 baselines and test frozen V2 on the nine diagnostic scenes and three original maps. Only after both checks pass, lock the filter and create the independent 90-scene set. This is a single evaluation with no training, tuning or promotion. Preserve these seeds as held out. Do not tune against this set or use it for future final evaluation after changes.
+
+The current body-frame target velocity estimate adds the follower displacement velocity along its previous heading to the measured relative velocity. Predictions use only the observation. A constant-velocity forecast grows its clearance allowance with elapsed time. At reset the target has no measured velocity, so use an expanding uncertainty disc. No target actions or future simulator state are used by the shield.
+
+Check swept target separation for all commands, even stops and pure turns. Preserve the wall diamond and all static LiDAR hits, including possible target hits, with extra spacing for angular sampling. This can reject good maneuvers. The fallback search considers arcs and turns followed by forward motion. Among feasible plans it prioritizes padded separation up to 20 cm of surplus, then tracking and deviation costs. Execute only the first command. If all plans fail, maximize worst predicted target slack subject to static checks, braking when none pass static checks. Log unresolved risk. Finite sensor coverage, discrete plans and uncertainty assumptions preclude a guarantee.
+## Comparison protocol
+ClassicalV1 and ClassicalV2 apply zero residual. HybridV1 and HybridV2 use the same frozen 80k SAC weights. All four use the 50-feature interface and common V4 reward. Full-horizon following counts missing steps as zero. Report one-step prediction errors against executed motion. V1 one-step estimates are offline diagnostics. Horizon minima describe planned paths and are not errors against a changing control sequence.
+
+Each scenario has equal weight. Report paired left-minus-right differences and 5,000 stratified paired bootstrap replicates. Intervals describe the sampled scenarios conditional on the frozen policies. Fixed and failure-enriched diagnostic summaries describe only those maps. The independent gate compares HybridV2 with ClassicalV2 on safe completions, following and MAE. Require no physical collisions or boundary violations, no lower completion, and strict gain in one tracking measure without degradation in the other beyond 1e-6. Report the 5 percentage point and 0.05 m preservation limits against HybridV1 separately.
+## Diagnostic gate
+Replay the exact archived YAML and seed for the failure union. Compare V1 against prior steps, tracking, safety and reward. Any V2 early termination blocks independent evaluation. Unresolved predictions count separately from observed failures.
+## Conditional independent evaluation
+Freeze the configuration before generating 30 empty, 30 single and 30 multiple worlds. Reject duplicate layouts against Lesson 14H using pose and sorted circle data, excluding identifiers and seeds. Save the manifest and worlds before inference. Never adjust the filter using these results.
+Units m, s, rad. Rates are fractions except _pct. Following within 0.2 m of 1 m. Low speed <=0.05 m/s. Gamma .99. Raw counts per episode. Empty cells inapplicable. Gate time in microseconds measures wrapper processing before physics. Positive prediction error overestimates clearance. Unresolved means no plan met all margins. V1 never computes this flag.
+Each phase contains episodes, trajectories, summary, category_summary, distribution_shift, safety_interventions, prediction_errors and paired_comparisons CSVs. Shift compares V2 minus V1 on matching steps. Inspect extra_steps for survivor bias.
+diagnostic {"overall": {"primary": true, "checks": {"no_collision": true, "no_boundary": true, "completion": true, "tracking": true}, "preservation": {"following": true, "mae": true}, "tracking_preserved": true, "failures": []}, "empty": {"primary": true, "checks": {"no_collision": true, "no_boundary": true, "completion": true, "tracking": true}, "preservation": {"following": true, "mae": true}, "tracking_preserved": true, "failures": []}, "multiple": {"primary": true, "checks": {"no_collision": true, "no_boundary": true, "completion": true, "tracking": true}, "preservation": {"following": true, "mae": true}, "tracking_preserved": true, "failures": []}, "single": {"primary": true, "checks": {"no_collision": true, "no_boundary": true, "completion": true, "tracking": true}, "preservation": {"following": true, "mae": true}, "tracking_preserved": true, "failures": []}}
+Worst gap and total counts                   gap  safe  collisions  boundaries  losses  evasions  unresolved
+policy                                                                           
+ClassicalV1 -0.014254     4           5           0       0         0         NaN
+ClassicalV2  0.121265     9           0           0       0       106        12.0
+HybridV1    -0.021040     4           5           0       0         0         NaN
+HybridV2     0.121896     9           0           0       0       112         7.0
+All means and sample SD category,policy,n,failures,worst_obstacle,worst_boundary,following_pct,following_pct_sd,mae,mae_sd,completed,completed_sd,physical_collision,physical_collision_sd,boundary_violation,boundary_violation_sd,target_lost,target_lost_sd,steps,steps_sd,horizon_following_pct,horizon_following_pct_sd,min_obstacle,min_obstacle_sd,min_boundary,min_boundary_sd,mean_dv,mean_dv_sd,mean_dw,mean_dw_sd,mean_v,mean_v_sd,mean_abs_w,mean_abs_w_sd,low_translation_pct,low_translation_pct_sd,common_reward,common_reward_sd,discounted_return,discounted_return_sd,interventions_pct,interventions_pct_sd,classical_fallbacks_pct,classical_fallbacks_pct_sd,emergency_stops_pct,emergency_stops_pct_sd,proposed_norm,proposed_norm_sd,applied_v_abs,applied_v_abs_sd,applied_w_abs,applied_w_abs_sd,inference_us,inference_us_sd,step_us,step_us_sd,min_target_gap,min_target_gap_sd,gate_us,gate_us_sd,evasions,evasions_sd,evasive_pct,evasive_pct_sd,moving_rejections,moving_rejections_sd,unresolved_count,unresolved_count_sd,min_predicted,min_predicted_sd,prediction_mae,prediction_mae_sd,predicted_next_mean,predicted_next_mean_sd,actual_gap_mean,actual_gap_mean_sd,filter_us,filter_us_sd
+overall,ClassicalV1,9,5,0.72684199,1.303515,48.860808,28.139483,0.43499941,0.23041771,0.44444444,0.52704628,0.55555556,0.52704628,0,0,0,0,97.888889,49.672539,40,36.423436,1.0214267,0.42184682,2.3096874,0.81941432,0.014760214,0.0083513256,0.22059498,0.1559538,0.18259611,0.057631422,0.56714209,0.21446605,37.1719,25.449216,28.985051,269.71226,3.0251135,130.49112,0,0,0,0,0,0,0,0,0,0,0,0,139.17296,6.8526477,1228.4475,62.714209,0.26822751,0.33654556,90.189533,18.366255,0,0,0,0,,,,,,,0.00053059641,3.5728495e-05,0.82892106,0.14127877,0.82851049,0.14131244,,
+overall,ClassicalV2,9,0,0.72684199,1.303515,53.259259,24.71267,0.29647978,0.096599024,1,0,0,0,0,0,0,0,150,0,53.259259,24.71267,1.0214267,0.42184682,2.1654341,0.86219685,0.017027559,0.011314744,0.19391436,0.1407608,0.15289595,0.047476979,0.49539522,0.1353417,35.259259,24.940918,248.08346,62.877638,109.72849,30.173732,12.074074,11.687812,0,0,4.2222222,4.1766547,0,0,0.032544211,0.033473215,0.11702291,0.11462839,146.66052,14.25312,1585.906,155.9217,0.36524922,0.25007496,371.89437,100.14455,11.777778,11.355371,7.8518519,7.5702472,16.666667,16.492423,1.3333333,2.8284271,0.3109371,0.20216268,0.00045630859,8.844102e-05,0.72349173,0.10645063,0.72319521,0.10659355,364.35489,100.13036
+overall,HybridV1,9,5,0.72605067,1.303515,47.12126,28.725231,0.43394345,0.26404968,0.44444444,0.52704628,0.55555556,0.52704628,0,0,0,0,95.888889,51.578689,38.740741,36.556569,0.99974557,0.41373847,2.263105,0.79915493,0.020735647,0.012032113,0.21247887,0.14270996,0.22139616,0.046226416,0.58905653,0.2291157,19.547844,17.254429,33.011285,284.22354,0.73017237,140.06913,5.6640188,5.5413659,5.6640188,5.5413659,0,0,1.0758332,0.051569417,0.060802985,0.025808767,0.12663772,0.038922637,564.7932,31.972304,1798.4257,45.889414,0.22622145,0.29889029,148.18711,12.562113,0,0,0,0,,,,,,,0.00053497137,5.9269403e-05,0.81241428,0.16827168,0.81198267,0.16825701,,
+overall,HybridV2,9,0,0.72605067,1.303515,61.037037,16.268959,0.26940829,0.097316013,1,0,0,0,0,0,0,0,150,0,61.037037,16.268959,0.99974557,0.41373847,2.1250365,0.84492832,0.021248004,0.012775889,0.20041267,0.13143478,0.17931266,0.026834146,0.53968181,0.16263364,17.111111,15.140087,270.24455,61.217512,115.74502,30.933797,19.555556,17.694946,7.5555556,6.624869,3.7037037,3.6072629,1.0484792,0.026774481,0.10053764,0.022651271,0.20526179,0.10947455,565.23311,36.420324,2077.1823,179.49896,0.32290155,0.21491894,413.3517,108.4969,12.444444,12.309662,8.2962963,8.2064413,21.333333,20.748494,0.77777778,2.3333333,0.26891684,0.15983696,0.00045306076,7.0494191e-05,0.67243895,0.10238419,0.6721213,0.10252802,404.50252,108.47566
+empty,ClassicalV1,4,2,,1.303515,52.736101,33.086191,0.38578776,0.24209621,0.5,0.57735027,0.5,0.57735027,0,0,0,0,101.75,55.835323,44.833333,42.08061,,,1.9875109,0.67801468,0.014282048,0.0097272963,0.26348967,0.16494969,0.15730672,0.076517526,0.62203167,0.25503553,43.617171,27.721985,59.416817,300.96744,16.935099,148.87085,0,0,0,0,0,0,0,0,0,0,0,0,142.8911,7.5418227,1202.9555,65.172489,0.27029161,0.33896266,89.841481,24.053859,0,0,0,0,,,,,,,0.00053488903,1.9925317e-05,0.7762829,0.14592464,0.77588272,0.14599283,,
+empty,ClassicalV2,4,0,,1.303515,53.833333,31.811365,0.26594868,0.1081347,1,0,0,0,0,0,0,0,150,0,53.833333,31.811365,,,1.9482769,0.68272699,0.014403022,0.0097452994,0.23835392,0.16005085,0.14312736,0.068283541,0.51043886,0.14621548,38.166667,26.203619,256.42163,74.619518,117.03636,34.875407,10.5,12.12741,0,0,3.8333333,4.5010287,0,0,0.028092516,0.033238534,0.11144804,0.12916856,153.48083,18.466477,1587.9763,130.35414,0.36636795,0.23688877,369.87217,92.113458,10,11.575837,6.6666667,7.7172246,15.75,18.191115,0,0,0.31610023,0.18941181,0.0004351134,0.00010419515,0.72070838,0.099729347,0.72046429,0.099866481,361.90283,92.474776
+empty,HybridV1,4,2,,1.303515,49.355346,29.920028,0.39376055,0.26806145,0.5,0.57735027,0.5,0.57735027,0,0,0,0,99.5,58.403767,41.333333,39.036545,,,1.9163016,0.60834541,0.019437286,0.012224968,0.22604356,0.14919709,0.20560995,0.05443475,0.63950163,0.25510405,19.04717,19.053141,57.013776,307.12564,10.484503,154.65254,5.1362683,5.9702435,5.1362683,5.9702435,0,0,1.0857452,0.065273168,0.063497739,0.027514162,0.12599061,0.040830472,590.20041,31.779664,1793.0956,27.652493,0.2168342,0.30080703,157.24576,5.3811972,0,0,0,0,,,,,,,0.00052802064,5.2788752e-05,0.76653367,0.17534804,0.7661147,0.17534337,,
+empty,HybridV2,4,0,,1.303515,62,17.333333,0.24950256,0.092077971,1,0,0,0,0,0,0,0,150,0,62,17.333333,,,1.8749287,0.60976312,0.019019651,0.01121137,0.20965642,0.13165707,0.17198972,0.034615229,0.5603234,0.17274358,16.666667,15.916449,273.13552,62.793923,118.33864,31.005645,18.666667,20.763215,6.8333333,7.781745,3.6666667,4.233902,1.0561724,0.026596258,0.10442367,0.029574916,0.21321229,0.13372625,572.06967,36.356613,2028.872,153.38514,0.31318894,0.20621135,408.04267,120.83773,12.25,14.614491,8.1666667,9.7429937,20.5,23.895606,0,0,0.26992312,0.16241011,0.00044649884,7.4264617e-05,0.64757828,0.11881442,0.64726675,0.11897421,399.24183,120.79802
+multiple,ClassicalV1,4,3,0.72684199,1.3606412,37.867384,23.779389,0.54172859,0.21658176,0.25,0.5,0.75,0.5,0,0,0,0,81,46.439925,25.833333,31.680699,0.83622183,0.092739935,2.2461014,0.62717322,0.017490344,0.0073535873,0.22818253,0.14672209,0.21613153,0.016946873,0.55623905,0.20764722,38.352937,24.313649,-72.866544,247.2525,-45.131406,116.79114,0,0,0,0,0,0,0,0,0,0,0,0,137.4409,4.9874039,1263.1903,57.519192,0.16588122,0.34573392,87.074801,15.616716,0,0,0,0,,,,,,,0.00053360944,5.1823962e-05,0.89996457,0.14036095,0.89953356,0.14040645,,
+multiple,ClassicalV2,4,0,0.72684199,1.374134,46.666667,19.105942,0.3498985,0.073137567,1,0,0,0,0,0,0,0,150,0,46.666667,19.105942,0.83622183,0.092739935,1.9607654,0.66971115,0.022470897,0.012464244,0.19328687,0.11978725,0.16348552,0.032677933,0.50640139,0.15292135,39.5,25.776101,223.10006,50.717396,94.849922,23.227845,16.666667,11.712608,0,0,5.6666667,4.163332,0,0,0.045131958,0.035949255,0.15185351,0.11013997,143.22933,7.8579296,1639.5705,165.60737,0.28810372,0.26811639,405.25417,107.38747,16.5,11.387127,11,7.5914182,21.75,16.317169,3,3.8297084,0.2394199,0.2068141,0.00046623748,9.270468e-05,0.7183231,0.14102775,0.7179926,0.14122368,398.01817,107.09932
+multiple,HybridV1,4,3,0.72605067,1.3563643,36.66749,28.150698,0.54482625,0.26242002,0.25,0.5,0.75,0.5,0,0,0,0,78.75,47.940067,25.833333,35.232035,0.81686538,0.072605808,2.2275549,0.62548239,0.025163705,0.012489069,0.24495299,0.13818142,0.24928205,0.024192843,0.5860714,0.24390173,24.602146,16.908588,-69.59703,270.80457,-47.529871,131.38102,7.607774,5.4898249,7.607774,5.4898249,0,0,1.0830075,0.032779834,0.05085928,0.024442723,0.1430808,0.026096037,543.31446,12.564624,1818.281,56.232907,0.14516619,0.30860912,138.94592,12.977076,0,0,0,0,,,,,,,0.00055377094,7.2777452e-05,0.88602351,0.17501108,0.88556036,0.17501624,,
+multiple,HybridV2,4,0,0.72605067,1.3046625,55.333333,15.520596,0.31888013,0.09122665,1,0,0,0,0,0,0,0,150,0,55.333333,15.520596,0.81686538,0.072605808,1.9582736,0.69614316,0.026734145,0.01436011,0.23419119,0.13124999,0.18821441,0.023054867,0.55415649,0.18239495,21.5,15.779734,248.05607,58.282053,103.3994,29.512476,25.333333,15.192591,10.166667,5.2599113,4.6666667,3.3110365,1.0510339,0.023592239,0.099336326,0.020809559,0.23276327,0.079249835,562.69017,45.233942,2167.8137,196.91718,0.26634168,0.22985921,447.5995,103.54343,15.75,11.146748,10.5,7.4311656,27.5,19.33046,1.75,3.5,0.22974248,0.17869927,0.00045099387,8.5301668e-05,0.6900344,0.11098714,0.68972021,0.11117431,438.70383,103.55142
+single,ClassicalV1,1,0,1.7622462,3.8527378,77.333333,,0.20492932,,1,,0,,0,,0,,150,,77.333333,,1.7622462,,3.8527378,,0.0057523571,,0.018666048,,0.14961201,,0.39119593,,6.6666667,,314.66437,,140.01125,,0,,0,,0,,0,,0,,0,,131.22867,,1191.4447,,0.66935631,,104.04067,,0,,0,,,,,,,,0.00050137383,,0.75529965,,0.75492932,,,
+single,ClassicalV2,1,0,1.7622462,3.8527378,77.333333,,0.20492932,,1,,0,,0,,0,,150,,77.333333,,1.7622462,,3.8527378,,0.0057523571,,0.018666048,,0.14961201,,0.39119593,,6.6666667,,314.66437,,140.01125,,0,,0,,0,,0,,0,,0,,133.104,,1362.9667,,0.66935631,,246.544,,0,,0,,0,,0,,0.57635337,,0.00050137383,,0.75529965,,0.75492932,,239.51,
+single,HybridV1,1,0,1.7312663,3.7925187,80,,0.15114382,,1,,0,,0,,0,,150,,80,,1.7312663,,3.7925187,,0.0082168561,,0.028323632,,0.17299745,,0.3992167,,1.3333333,,347.43458,,154.75302,,0,,0,,0,,1.0074881,,0.089798785,,0.063453809,,549.07933,,1740.3247,,0.58799149,,148.91733,,0,,0,,,,,,,,0.00048757601,,0.70149981,,0.70114382,,,
+single,HybridV2,1,0,1.7312663,3.7925187,80,,0.15114382,,1,,0,,0,,0,,150,,80,,1.7312663,,3.7925187,,0.0082168561,,0.028323632,,0.17299745,,0.3992167,,1.3333333,,347.43458,,154.75302,,0,,0,,0,,1.0074881,,0.089798785,,0.063453809,,548.05867,,1907.898,,0.58799149,,297.59667,,0,,0,,0,,0,,0.42158916,,0.00048757599,,0.70149981,,0.70114382,,288.74,
+
+Common-prefix shift family,paired_steps,extra_steps,distance_shift,distance_abs_change,v_cmd_shift,v_cmd_abs_change,w_cmd_shift,w_cmd_abs_change,nominal_command_v_shift,nominal_command_v_abs_change,nominal_command_w_shift,nominal_command_w_abs_change,proposed_norm_shift,proposed_norm_abs_change,boundary_shift,boundary_abs_change,obstacle_shift,obstacle_abs_change
+Classical,97.888889,52.111111,0.060349358,0.060350256,0.024033171,0.068489912,0.20513489,0.39897529,0.024523154,0.024572985,0.092155229,0.28068223,0,0,-0.012860184,0.033927577,-0.050099817,0.053516523
+Hybrid,95.888889,54.111111,0.077560851,0.077890025,0.0012192562,0.065689749,0.17017019,0.38308334,0.030100021,0.030426372,0.12675849,0.28485097,-0.018078012,0.064162836,-0.0080007057,0.035884166,-0.056677978,0.063013253
+
+Hybrid V2 differences category,left,right,metric,n,mean,sd,lower,upper
+overall,HybridV2,ClassicalV2,following_pct,9,7.7777778,14.035669,-0.81481481,16.296296
+overall,HybridV2,ClassicalV2,mae,9,-0.027071492,0.031605616,-0.044864276,-0.0093306786
+overall,HybridV2,ClassicalV2,completed,9,0,0,0,0
+overall,HybridV2,ClassicalV2,physical_collision,9,0,0,0,0
+overall,HybridV2,ClassicalV2,boundary_violation,9,0,0,0,0
+overall,HybridV2,ClassicalV2,target_lost,9,0,0,0,0
+overall,HybridV2,ClassicalV2,steps,9,0,0,0,0
+overall,HybridV2,ClassicalV2,horizon_following_pct,9,7.7777778,14.035669,-0.81481481,16.296296
+overall,HybridV2,ClassicalV2,min_obstacle,5,-0.021681127,0.019723015,-0.036849756,-0.0065124981
+overall,HybridV2,ClassicalV2,min_boundary,9,-0.04039764,0.066436457,-0.076703518,-0.0077365914
+overall,HybridV2,ClassicalV2,mean_dv,9,0.0042204454,0.0024194405,0.0028166063,0.0056243798
+overall,HybridV2,ClassicalV2,mean_dw,9,0.0064983153,0.080073883,-0.041698615,0.047055187
+overall,HybridV2,ClassicalV2,mean_v,9,0.026416717,0.025859427,0.012682151,0.044053651
+overall,HybridV2,ClassicalV2,mean_abs_w,9,0.044286588,0.04847856,0.019044252,0.07503076
+overall,HybridV2,ClassicalV2,low_translation_pct,9,-18.148148,19.913083,-30.888889,-8
+overall,HybridV2,ClassicalV2,common_reward,9,22.161092,28.273733,4.9274418,39.259928
+overall,HybridV2,ClassicalV2,discounted_return,9,6.0165343,13.921989,-2.1162034,13.825676
+overall,HybridV2,ClassicalV2,interventions_pct,9,7.4814815,7.2936637,3.9259259,12.075926
+overall,HybridV2,ClassicalV2,classical_fallbacks_pct,9,7.5555556,6.624869,4.2222222,11.407407
+overall,HybridV2,ClassicalV2,emergency_stops_pct,9,-0.51851852,1.2813958,-1.2592593,0.14814815
+overall,HybridV2,ClassicalV2,proposed_norm,9,1.0484792,0.026774481,1.0347091,1.0620843
+overall,HybridV2,ClassicalV2,applied_v_abs,9,0.067993432,0.021078783,0.059118449,0.077620816
+overall,HybridV2,ClassicalV2,applied_w_abs,9,0.088238873,0.03149262,0.07143364,0.10633872
+overall,HybridV2,ClassicalV2,inference_us,9,418.57259,41.058162,394.19348,443.75104
+overall,HybridV2,ClassicalV2,step_us,9,491.2763,188.3323,383.04674,602.96357
+overall,HybridV2,ClassicalV2,min_target_gap,9,-0.042347669,0.047082221,-0.069115831,-0.016747485
+overall,HybridV2,ClassicalV2,gate_us,9,41.457333,45.234414,17.305259,71.700519
+overall,HybridV2,ClassicalV2,evasions,9,0.66666667,3.5707142,-0.77777778,3
+overall,HybridV2,ClassicalV2,evasive_pct,9,0.44444444,2.3804761,-0.51851852,2
+overall,HybridV2,ClassicalV2,moving_rejections,9,4.6666667,5.0744458,1.7777778,7.5555556
+overall,HybridV2,ClassicalV2,unresolved_count,9,-0.55555556,1.3333333,-1.3333333,0
+overall,HybridV2,ClassicalV2,min_predicted,9,-0.042020263,0.059137828,-0.067135194,-0.021836327
+overall,HybridV2,ClassicalV2,prediction_mae,9,-3.247835e-06,4.483423e-05,-2.5733978e-05,2.5790006e-05
+overall,HybridV2,ClassicalV2,predicted_next_mean,9,-0.051052785,0.053486946,-0.083391405,-0.024430378
+overall,HybridV2,ClassicalV2,actual_gap_mean,9,-0.051073911,0.053592947,-0.083492671,-0.024408294
+overall,HybridV2,ClassicalV2,filter_us,9,40.14763,44.329367,16.635613,69.835556
+overall,HybridV2,HybridV1,following_pct,9,13.915777,15.646156,5.0795386,23.135469
+overall,HybridV2,HybridV1,mae,9,-0.16453516,0.16874346,-0.25710601,-0.069096792
+overall,HybridV2,HybridV1,completed,9,0.55555556,0.52704628,0.22222222,0.77777778
+overall,HybridV2,HybridV1,physical_collision,9,-0.55555556,0.52704628,-0.77777778,-0.22222222
+overall,HybridV2,HybridV1,boundary_violation,9,0,0,0,0
+overall,HybridV2,HybridV1,target_lost,9,0,0,0,0
+overall,HybridV2,HybridV1,steps,9,54.111111,51.578689,21.888889,79.002778
+overall,HybridV2,HybridV1,horizon_following_pct,9,22.296296,22.303739,8.887037,34.744444
+overall,HybridV2,HybridV1,min_obstacle,5,0,0,0,0
+overall,HybridV2,HybridV1,min_boundary,9,-0.13806851,0.25014373,-0.28112759,-0.0241326
+overall,HybridV2,HybridV1,mean_dv,9,0.00051235759,0.0070407384,-0.0035709608,0.0048083014
+overall,HybridV2,HybridV1,mean_dw,9,-0.012066193,0.029787786,-0.031471709,0.0035948743
+overall,HybridV2,HybridV1,mean_v,9,-0.042083495,0.040742886,-0.06222013,-0.018551072
+overall,HybridV2,HybridV1,mean_abs_w,9,-0.049374728,0.08654673,-0.10154683,-0.001984282
+overall,HybridV2,HybridV1,low_translation_pct,9,-2.4367328,4.0704532,-5.0078443,-0.39819503
+overall,HybridV2,HybridV1,common_reward,9,237.23326,226.39293,94.500541,344.90101
+overall,HybridV2,HybridV1,discounted_return,9,115.01485,110.03141,45.733409,165.89824
+overall,HybridV2,HybridV1,interventions_pct,9,13.891537,12.841832,7.0967095,21.298385
+overall,HybridV2,HybridV1,classical_fallbacks_pct,9,1.8915367,3.8407402,-0.38332479,4.1663983
+overall,HybridV2,HybridV1,emergency_stops_pct,9,3.7037037,3.6072629,1.5555556,5.6296296
+overall,HybridV2,HybridV1,proposed_norm,9,-0.027353963,0.035176981,-0.04934001,-0.0090533633
+overall,HybridV2,HybridV1,applied_v_abs,9,0.039734658,0.043213182,0.015103905,0.065250157
+overall,HybridV2,HybridV1,applied_w_abs,9,0.078624066,0.084418133,0.027948886,0.12764148
+overall,HybridV2,HybridV1,inference_us,9,0.43991014,39.253576,-18.734277,23.384744
+overall,HybridV2,HybridV1,step_us,9,278.75663,145.74939,208.67882,362.19353
+overall,HybridV2,HybridV1,min_target_gap,9,0.096680099,0.097567769,0.039752618,0.15388018
+overall,HybridV2,HybridV1,gate_us,9,265.16459,115.06111,202.82875,329.38516
+overall,HybridV2,HybridV1,evasions,9,12.444444,12.309662,5.1111111,19.444444
+overall,HybridV2,HybridV1,evasive_pct,9,8.2962963,8.2064413,3.4074074,12.962963
+overall,HybridV2,HybridV1,prediction_mae,9,-8.1910611e-05,8.3349166e-05,-0.00013007426,-3.3346336e-05
+overall,HybridV2,HybridV1,predicted_next_mean,9,-0.13997533,0.13730783,-0.21298022,-0.060279157
+overall,HybridV2,HybridV1,actual_gap_mean,9,-0.13986138,0.13719101,-0.21277299,-0.060231482
+empty,HybridV2,ClassicalV2,following_pct,4,8.1666667,20.238394,-9.1666667,25
+empty,HybridV2,ClassicalV2,mae,4,-0.016446113,0.041389672,-0.049612654,0.016720427
+empty,HybridV2,ClassicalV2,completed,4,0,0,0,0
+empty,HybridV2,ClassicalV2,physical_collision,4,0,0,0,0
+empty,HybridV2,ClassicalV2,boundary_violation,4,0,0,0,0
+empty,HybridV2,ClassicalV2,target_lost,4,0,0,0,0
+empty,HybridV2,ClassicalV2,steps,4,0,0,0,0
+empty,HybridV2,ClassicalV2,horizon_following_pct,4,8.1666667,20.238394,-9.1666667,25
+empty,HybridV2,ClassicalV2,min_boundary,4,-0.073348189,0.075944439,-0.14213787,-0.019227818
+empty,HybridV2,ClassicalV2,mean_dv,4,0.0046166292,0.0026775145,0.0025552782,0.0069308175
+empty,HybridV2,ClassicalV2,mean_dw,4,-0.028697505,0.1112683,-0.13543064,0.057821505
+empty,HybridV2,ClassicalV2,mean_v,4,0.028862358,0.037534014,0.0046674229,0.066270398
+empty,HybridV2,ClassicalV2,mean_abs_w,4,0.049884535,0.062978217,0.012554885,0.11343394
+empty,HybridV2,ClassicalV2,low_translation_pct,4,-21.5,26.879016,-48.333333,-5.1666667
+empty,HybridV2,ClassicalV2,common_reward,4,16.713893,41.987226,-16.699056,50.126842
+empty,HybridV2,ClassicalV2,discounted_return,4,1.302284,20.10986,-15.75812,18.362688
+empty,HybridV2,ClassicalV2,interventions_pct,4,8.1666667,10.361967,1.3333333,18.5
+empty,HybridV2,ClassicalV2,classical_fallbacks_pct,4,6.8333333,7.781745,1.3333333,14.5
+empty,HybridV2,ClassicalV2,emergency_stops_pct,4,-0.16666667,0.83887049,-1,0.5
+empty,HybridV2,ClassicalV2,proposed_norm,4,1.0561724,0.026596258,1.0346022,1.0768654
+empty,HybridV2,ClassicalV2,applied_v_abs,4,0.076331158,0.016518725,0.059850545,0.085615972
+empty,HybridV2,ClassicalV2,applied_w_abs,4,0.10176425,0.03412744,0.074600954,0.12804459
+empty,HybridV2,ClassicalV2,inference_us,4,418.58883,49.871347,375.98233,461.19533
+empty,HybridV2,ClassicalV2,step_us,4,440.89567,256.17581,229.03733,652.754
+empty,HybridV2,ClassicalV2,min_target_gap,4,-0.053179009,0.056080282,-0.096560107,-0.0093689253
+empty,HybridV2,ClassicalV2,gate_us,4,38.1705,70.262047,-12.206333,100.79017
+empty,HybridV2,ClassicalV2,evasions,4,2.25,5.1881275,-0.75,7.5
+empty,HybridV2,ClassicalV2,evasive_pct,4,1.5,3.4587516,-0.5,5
+empty,HybridV2,ClassicalV2,moving_rejections,4,4.75,6.1846584,0,9.75
+empty,HybridV2,ClassicalV2,unresolved_count,4,0,0,0,0
+empty,HybridV2,ClassicalV2,min_predicted,4,-0.046177117,0.053452988,-0.095475703,-0.0095494013
+empty,HybridV2,ClassicalV2,prediction_mae,4,1.1385441e-05,6.8606792e-05,-3.8657328e-05,7.8745005e-05
+empty,HybridV2,ClassicalV2,predicted_next_mean,4,-0.0731301,0.071916904,-0.13989572,-0.02550685
+empty,HybridV2,ClassicalV2,actual_gap_mean,4,-0.073197537,0.072088441,-0.14014384,-0.025482053
+empty,HybridV2,ClassicalV2,filter_us,4,37.339,69.013454,-11.932333,99.149
+empty,HybridV2,HybridV1,following_pct,4,12.644654,18.664472,-0.33333333,29.433962
+empty,HybridV2,HybridV1,mae,4,-0.14425799,0.17881682,-0.28911002,0.00059403543
+empty,HybridV2,HybridV1,completed,4,0.5,0.57735027,0,1
+empty,HybridV2,HybridV1,physical_collision,4,-0.5,0.57735027,-1,0
+empty,HybridV2,HybridV1,boundary_violation,4,0,0,0,0
+empty,HybridV2,HybridV1,target_lost,4,0,0,0,0
+empty,HybridV2,HybridV1,steps,4,50.5,58.403767,0,101
+empty,HybridV2,HybridV1,horizon_following_pct,4,20.666667,25.860022,-0.33333333,41.666667
+empty,HybridV2,HybridV1,min_boundary,4,-0.041372896,0.085654054,-0.12736317,0.0032444808
+empty,HybridV2,HybridV1,mean_dv,4,-0.00041763539,0.0028934297,-0.0031978507,0.0014611477
+empty,HybridV2,HybridV1,mean_dw,4,-0.016387139,0.021639605,-0.033635127,0.00086084925
+empty,HybridV2,HybridV1,mean_v,4,-0.033620225,0.037700789,-0.066253858,-0.00098659233
+empty,HybridV2,HybridV1,mean_abs_w,4,-0.079178229,0.096033523,-0.15823756,-0.00011889598
+empty,HybridV2,HybridV1,low_translation_pct,4,-2.3805031,5.5504003,-8,0.85849057
+empty,HybridV2,HybridV1,common_reward,4,216.12174,251.47628,-0.5898743,432.83336
+empty,HybridV2,HybridV1,discounted_return,4,107.85414,125.30553,-0.5433539,216.25164
+empty,HybridV2,HybridV1,interventions_pct,4,13.530398,15.101018,2,26.166667
+empty,HybridV2,HybridV1,classical_fallbacks_pct,4,1.697065,4.7871992,-2.0754717,5.4444444
+empty,HybridV2,HybridV1,emergency_stops_pct,4,3.6666667,4.233902,0,7.3333333
+empty,HybridV2,HybridV1,proposed_norm,4,-0.029572758,0.04680732,-0.075971799,-0.0029550149
+empty,HybridV2,HybridV1,applied_v_abs,4,0.040925935,0.052393543,-0.0016885508,0.08354042
+empty,HybridV2,HybridV1,applied_w_abs,4,0.087221681,0.1074015,-0.004522604,0.17896597
+empty,HybridV2,HybridV1,inference_us,4,-18.130741,37.302699,-44.46089,16.677444
+empty,HybridV2,HybridV1,step_us,4,235.77643,126.84878,140.26717,354.7626
+empty,HybridV2,HybridV1,min_target_gap,4,0.096354739,0.11670024,-0.0011414614,0.19385094
+empty,HybridV2,HybridV1,gate_us,4,250.79691,122.39475,150.58233,351.01149
+empty,HybridV2,HybridV1,evasions,4,12.25,14.614491,0,24.5
+empty,HybridV2,HybridV1,evasive_pct,4,8.1666667,9.7429937,0,16.333333
+empty,HybridV2,HybridV1,prediction_mae,4,-8.1521794e-05,0.00010135682,-0.00016437571,1.3321215e-06
+empty,HybridV2,HybridV1,predicted_next_mean,4,-0.11895539,0.13811554,-0.23850615,0.00059536755
+empty,HybridV2,HybridV1,actual_gap_mean,4,-0.11884795,0.1379935,-0.23828994,0.00059403543
+multiple,HybridV2,ClassicalV2,following_pct,4,8.6666667,10.284832,2.6666667,19
+multiple,HybridV2,ClassicalV2,mae,4,-0.031018369,0.023269874,-0.054094134,-0.018114124
+multiple,HybridV2,ClassicalV2,completed,4,0,0,0,0
+multiple,HybridV2,ClassicalV2,physical_collision,4,0,0,0,0
+multiple,HybridV2,ClassicalV2,boundary_violation,4,0,0,0,0
+multiple,HybridV2,ClassicalV2,target_lost,4,0,0,0,0
+multiple,HybridV2,ClassicalV2,steps,4,0,0,0,0
+multiple,HybridV2,ClassicalV2,horizon_following_pct,4,8.6666667,10.284832,2.6666667,19
+multiple,HybridV2,ClassicalV2,min_obstacle,4,-0.019356448,0.021968968,-0.038317234,-0.00039566221
+multiple,HybridV2,ClassicalV2,min_boundary,4,-0.0024917265,0.050081502,-0.05012168,0.038682498
+multiple,HybridV2,ClassicalV2,mean_dv,4,0.0042632481,0.0026835154,0.0021320535,0.0063793941
+multiple,HybridV2,ClassicalV2,mean_dw,4,0.040904319,0.038525535,0.019653453,0.079490801
+multiple,HybridV2,ClassicalV2,mean_v,4,0.024728897,0.018962812,0.0089606749,0.040497118
+multiple,HybridV2,ClassicalV2,mean_abs_w,4,0.047755097,0.042481048,0.016121845,0.083528089
+multiple,HybridV2,ClassicalV2,low_translation_pct,4,-18,16.284508,-32,-4
+multiple,HybridV2,ClassicalV2,common_reward,4,24.95601,16.772626,10.557533,39.354486
+multiple,HybridV2,ClassicalV2,discounted_return,4,8.5494752,6.992023,3.3632465,14.472713
+multiple,HybridV2,ClassicalV2,interventions_pct,4,8.6666667,3.6514837,5.5,11.5
+multiple,HybridV2,ClassicalV2,classical_fallbacks_pct,4,10.166667,5.2599113,6,14.333333
+multiple,HybridV2,ClassicalV2,emergency_stops_pct,4,-1,1.7638342,-2.5,0.33333333
+multiple,HybridV2,ClassicalV2,proposed_norm,4,1.0510339,0.023592239,1.0315467,1.070521
+multiple,HybridV2,ClassicalV2,applied_v_abs,4,0.054204368,0.020181004,0.04285114,0.074322819
+multiple,HybridV2,ClassicalV2,applied_w_abs,4,0.08090976,0.030980251,0.058081206,0.10808343
+multiple,HybridV2,ClassicalV2,inference_us,4,419.46083,44.752955,384.254,454.66767
+multiple,HybridV2,ClassicalV2,step_us,4,528.24317,150.97067,408.249,648.23733
+multiple,HybridV2,ClassicalV2,min_target_gap,4,-0.021762042,0.039209729,-0.05751688,0.0057946737
+multiple,HybridV2,ClassicalV2,gate_us,4,42.345333,21.760164,23.639667,61.051
+multiple,HybridV2,ClassicalV2,evasions,4,-0.75,0.95742711,-1.5,0
+multiple,HybridV2,ClassicalV2,evasive_pct,4,-0.5,0.63828474,-1,0
+multiple,HybridV2,ClassicalV2,moving_rejections,4,5.75,4.6457866,2,9.5
+multiple,HybridV2,ClassicalV2,unresolved_count,4,-1.25,1.8929694,-3,0
+multiple,HybridV2,ClassicalV2,min_predicted,4,-0.0096774194,0.028530919,-0.038524729,0.0083767328
+multiple,HybridV2,ClassicalV2,prediction_mae,4,-1.524361e-05,1.1786451e-05,-2.4914811e-05,-5.5724084e-06
+multiple,HybridV2,ClassicalV2,predicted_next_mean,4,-0.028288706,0.033370213,-0.056351659,-0.00022575444
+multiple,HybridV2,ClassicalV2,actual_gap_mean,4,-0.02827239,0.033379594,-0.056343939,-0.00020083962
+multiple,HybridV2,ClassicalV2,filter_us,4,40.685667,20.952094,22.644667,58.726667
+multiple,HybridV2,HybridV1,following_pct,4,18.665843,14.410247,5.7622951,29.087456
+multiple,HybridV2,HybridV1,mae,4,-0.22594612,0.17133474,-0.36191889,-0.067145998
+multiple,HybridV2,HybridV1,completed,4,0.75,0.5,0.25,1
+multiple,HybridV2,HybridV1,physical_collision,4,-0.75,0.5,-1,-0.25
+multiple,HybridV2,HybridV1,boundary_violation,4,0,0,0,0
+multiple,HybridV2,HybridV1,target_lost,4,0,0,0,0
+multiple,HybridV2,HybridV1,steps,4,71.25,47.940067,23,100.25
+multiple,HybridV2,HybridV1,horizon_following_pct,4,29.5,20.478534,9.1666667,42.333333
+multiple,HybridV2,HybridV1,min_obstacle,4,0,0,0,0
+multiple,HybridV2,HybridV1,min_boundary,4,-0.26928125,0.34313993,-0.57719738,-0.025850911
+multiple,HybridV2,HybridV1,mean_dv,4,0.00157044,0.011003938,-0.0076170265,0.012064736
+multiple,HybridV2,HybridV1,mean_dw,4,-0.010761795,0.04268723,-0.05233982,0.016122914
+multiple,HybridV2,HybridV1,mean_v,4,-0.061067639,0.042882376,-0.090572164,-0.021232588
+multiple,HybridV2,HybridV1,mean_abs_w,4,-0.031914909,0.09136947,-0.12410697,0.026086475
+multiple,HybridV2,HybridV1,low_translation_pct,4,-3.1021456,3.2866637,-5.9054407,-0.29885057
+multiple,HybridV2,HybridV1,common_reward,4,317.6531,213.2114,103.34395,432.8771
+multiple,HybridV2,HybridV1,discounted_return,4,150.92927,101.91168,50.043677,207.67134
+multiple,HybridV2,HybridV1,interventions_pct,4,17.725559,11.29725,8.0114943,27.366239
+multiple,HybridV2,HybridV1,classical_fallbacks_pct,4,2.5588927,3.8187174,-0.53438854,5.6521739
+multiple,HybridV2,HybridV1,emergency_stops_pct,4,4.6666667,3.3110365,1.6666667,7
+multiple,HybridV2,HybridV1,proposed_norm,4,-0.031973659,0.028712867,-0.05521867,-0.0087286477
+multiple,HybridV2,HybridV1,applied_v_abs,4,0.048477046,0.040056401,0.013588472,0.079508721
+multiple,HybridV2,HybridV1,applied_w_abs,4,0.089682466,0.071739227,0.023478504,0.14996487
+multiple,HybridV2,HybridV1,inference_us,4,19.375706,42.175841,-9.2144149,58.48575
+multiple,HybridV2,HybridV1,step_us,4,349.53265,165.2103,241.62499,509.72162
+multiple,HybridV2,HybridV1,min_target_gap,4,0.12117548,0.088602781,0.034848775,0.19200517
+multiple,HybridV2,HybridV1,gate_us,4,308.65358,114.03413,214.78066,396.15097
+multiple,HybridV2,HybridV1,evasions,4,15.75,11.146748,5,23.75
+multiple,HybridV2,HybridV1,evasive_pct,4,10.5,7.4311656,3.3333333,15.833333
+multiple,HybridV2,HybridV1,prediction_mae,4,-0.00010277708,7.3723509e-05,-0.00015442327,-3.5201327e-05
+multiple,HybridV2,HybridV1,predicted_next_mean,4,-0.19598911,0.14105461,-0.30196358,-0.057911611
+multiple,HybridV2,HybridV1,actual_gap_mean,4,-0.19584015,0.14092838,-0.30169219,-0.057870605
+single,HybridV2,ClassicalV2,following_pct,1,2.6666667,,2.6666667,2.6666667
+single,HybridV2,ClassicalV2,mae,1,-0.053785494,,-0.053785494,-0.053785494
+single,HybridV2,ClassicalV2,completed,1,0,,0,0
+single,HybridV2,ClassicalV2,physical_collision,1,0,,0,0
+single,HybridV2,ClassicalV2,boundary_violation,1,0,,0,0
+single,HybridV2,ClassicalV2,target_lost,1,0,,0,0
+single,HybridV2,ClassicalV2,steps,1,0,,0,0
+single,HybridV2,ClassicalV2,horizon_following_pct,1,2.6666667,,2.6666667,2.6666667
+single,HybridV2,ClassicalV2,min_obstacle,1,-0.030979841,,-0.030979841,-0.030979841
+single,HybridV2,ClassicalV2,min_boundary,1,-0.060219101,,-0.060219101,-0.060219101
+single,HybridV2,ClassicalV2,mean_dv,1,0.002464499,,0.002464499,0.002464499
+single,HybridV2,ClassicalV2,mean_dw,1,0.0096575834,,0.0096575834,0.0096575834
+single,HybridV2,ClassicalV2,mean_v,1,0.023385437,,0.023385437,0.023385437
+single,HybridV2,ClassicalV2,mean_abs_w,1,0.0080207666,,0.0080207666,0.0080207666
+single,HybridV2,ClassicalV2,low_translation_pct,1,-5.3333333,,-5.3333333,-5.3333333
+single,HybridV2,ClassicalV2,common_reward,1,32.770214,,32.770214,32.770214
+single,HybridV2,ClassicalV2,discounted_return,1,14.741771,,14.741771,14.741771
+single,HybridV2,ClassicalV2,interventions_pct,1,0,,0,0
+single,HybridV2,ClassicalV2,classical_fallbacks_pct,1,0,,0,0
+single,HybridV2,ClassicalV2,emergency_stops_pct,1,0,,0,0
+single,HybridV2,ClassicalV2,proposed_norm,1,1.0074881,,1.0074881,1.0074881
+single,HybridV2,ClassicalV2,applied_v_abs,1,0.089798785,,0.089798785,0.089798785
+single,HybridV2,ClassicalV2,applied_w_abs,1,0.063453809,,0.063453809,0.063453809
+single,HybridV2,ClassicalV2,inference_us,1,414.95467,,414.95467,414.95467
+single,HybridV2,ClassicalV2,step_us,1,544.93133,,544.93133,544.93133
+single,HybridV2,ClassicalV2,min_target_gap,1,-0.081364817,,-0.081364817,-0.081364817
+single,HybridV2,ClassicalV2,gate_us,1,51.052667,,51.052667,51.052667
+single,HybridV2,ClassicalV2,evasions,1,0,,0,0
+single,HybridV2,ClassicalV2,evasive_pct,1,0,,0,0
+single,HybridV2,ClassicalV2,moving_rejections,1,0,,0,0
+single,HybridV2,ClassicalV2,unresolved_count,1,0,,0,0
+single,HybridV2,ClassicalV2,min_predicted,1,-0.15476422,,-0.15476422,-0.15476422
+single,HybridV2,ClassicalV2,prediction_mae,1,-1.3797839e-05,,-1.3797839e-05,-1.3797839e-05
+single,HybridV2,ClassicalV2,predicted_next_mean,1,-0.053799842,,-0.053799842,-0.053799842
+single,HybridV2,ClassicalV2,actual_gap_mean,1,-0.053785494,,-0.053785494,-0.053785494
+single,HybridV2,ClassicalV2,filter_us,1,49.23,,49.23,49.23
+single,HybridV2,HybridV1,following_pct,1,0,,0,0
+single,HybridV2,HybridV1,mae,1,0,,0,0
+single,HybridV2,HybridV1,completed,1,0,,0,0
+single,HybridV2,HybridV1,physical_collision,1,0,,0,0
+single,HybridV2,HybridV1,boundary_violation,1,0,,0,0
+single,HybridV2,HybridV1,target_lost,1,0,,0,0
+single,HybridV2,HybridV1,steps,1,0,,0,0
+single,HybridV2,HybridV1,horizon_following_pct,1,0,,0,0
+single,HybridV2,HybridV1,min_obstacle,1,0,,0,0
+single,HybridV2,HybridV1,min_boundary,1,0,,0,0
+single,HybridV2,HybridV1,mean_dv,1,0,,0,0
+single,HybridV2,HybridV1,mean_dw,1,0,,0,0
+single,HybridV2,HybridV1,mean_v,1,0,,0,0
+single,HybridV2,HybridV1,mean_abs_w,1,0,,0,0
+single,HybridV2,HybridV1,low_translation_pct,1,0,,0,0
+single,HybridV2,HybridV1,common_reward,1,0,,0,0
+single,HybridV2,HybridV1,discounted_return,1,0,,0,0
+single,HybridV2,HybridV1,interventions_pct,1,0,,0,0
+single,HybridV2,HybridV1,classical_fallbacks_pct,1,0,,0,0
+single,HybridV2,HybridV1,emergency_stops_pct,1,0,,0,0
+single,HybridV2,HybridV1,proposed_norm,1,0,,0,0
+single,HybridV2,HybridV1,applied_v_abs,1,0,,0,0
+single,HybridV2,HybridV1,applied_w_abs,1,0,,0,0
+single,HybridV2,HybridV1,inference_us,1,-1.0206667,,-1.0206667,-1.0206667
+single,HybridV2,HybridV1,step_us,1,167.57333,,167.57333,167.57333
+single,HybridV2,HybridV1,min_target_gap,1,0,,0,0
+single,HybridV2,HybridV1,gate_us,1,148.67933,,148.67933,148.67933
+single,HybridV2,HybridV1,evasions,1,0,,0,0
+single,HybridV2,HybridV1,evasive_pct,1,0,,0,0
+single,HybridV2,HybridV1,prediction_mae,1,-1.5849323e-11,,-1.5849323e-11,-1.5849323e-11
+single,HybridV2,HybridV1,predicted_next_mean,1,-1.5849433e-11,,-1.5849433e-11,-1.5849433e-11
+single,HybridV2,HybridV1,actual_gap_mean,1,0,,0,0
+
+Episodes policy,scenario,category,seed,steps,collision,target_collision,follower_obstacle_collision,target_obstacle_collision,robot_to_robot_collision,boundary_violation,follower_boundary_violation,target_boundary_violation,target_lost,unsafe,reason,completed,following_pct,mae,min_obstacle,min_boundary,mean_dw,mean_dv,mean_abs_w,mean_v,mean_abs_w_cmd,mean_v_cmd,low_translation_pct,common_reward,discounted_return,step_us,interventions,interventions_pct,classical_fallbacks,classical_fallbacks_pct,emergency_stops,emergency_stops_pct,proposed_norm,applied_v_abs,applied_w_abs,inference_us,physical_collision,horizon_following_pct,min_target_gap,gate_us,evasions,evasive_pct,moving_rejections,unresolved_count,min_predicted,prediction_mae,predicted_next_mean,actual_gap_mean,filter_us
+ClassicalV1,empty_004,empty,1408003,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,87.333333,0.12111104,,2.911959,0.3882093,0.0048821302,0.53020527,0.042598663,0.53020527,0.042598663,66.666667,337.49217,159.34263,1149.0233,0,0,0,0,0,0,0,0,0,134.338,False,87.333333,0.41590886,72.934,0,0,,,,0.00050521391,0.58567687,0.58517166,
+HybridV1,empty_004,empty,1408003,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70.666667,0.15058253,,2.7352604,0.2065679,0.010005094,0.53868425,0.12659636,0.53868425,0.12659636,5.3333333,305.98311,138.75484,1782.9373,0,0,0,0,0,0,1.0740429,0.084388887,0.14071262,571.764,False,70.666667,0.29789728,160.17467,0,0,,,,0.00045374196,0.56176201,0.56130827,
+ClassicalV2,empty_004,empty,1408003,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,87.333333,0.12111104,,2.911959,0.3882093,0.0048821302,0.53020527,0.042598663,0.53020527,0.042598663,66.666667,337.49217,159.34263,1455.598,0,0,0,0,0,0,0,0,0,149.204,False,87.333333,0.41590886,271.518,0,0,0,0,0.41640875,0.00050521391,0.58567687,0.58517166,264.04933
+HybridV2,empty_004,empty,1408003,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,70.666667,0.15058253,,2.7352604,0.2065679,0.010005094,0.53868425,0.12659636,0.53868425,0.12659636,5.3333333,305.98311,138.75484,2016.892,0,0,0,0,0,0,1.0740429,0.084388887,0.14071262,605.49,False,70.666667,0.29789728,312.186,0,0,0,0,0.29384216,0.00045374195,0.56176201,0.56130827,303.26
+ClassicalV1,empty_009,empty,1408008,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.25693837,,1.749496,0.021327641,0.0071245612,0.30275825,0.19260297,0.30275825,0.19260297,3.3333333,302.02808,131.54182,1297.7507,0,0,0,0,0,0,0,0,0,152.10267,False,74.666667,0.68102016,125.446,0,0,,,,0.00054333482,0.80720688,0.80693837,
+HybridV1,empty_009,empty,1408008,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,79.333333,0.19174914,,1.6669315,0.022807577,0.0078368362,0.325543,0.21278615,0.325543,0.21278615,0.66666667,339.47089,149.90989,1775.6493,0,0,0,0,0,0,1.0273654,0.089976721,0.070095172,565.07,False,79.333333,0.60829279,159.93133,0,0,,,,0.0005290213,0.74200413,0.74174914,
+ClassicalV2,empty_009,empty,1408008,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,74.666667,0.25693837,,1.749496,0.021327641,0.0071245612,0.30275825,0.19260297,0.30275825,0.19260297,3.3333333,302.02808,131.54182,1673.1493,0,0,0,0,0,0,0,0,0,179.056,False,74.666667,0.68102016,315.204,0,0,0,0,0.53313141,0.00054333482,0.80720688,0.80693837,305.612
+HybridV2,empty_009,empty,1408008,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78.666667,0.19293721,,1.6712574,0.024529275,0.008823944,0.3253052,0.21081297,0.3253052,0.21081297,0.66666667,338.29115,148.82318,1884.6873,6,4,6,4,0,0,1.0214553,0.086599619,0.061049964,546.32067,False,78.666667,0.60600986,309.08467,0,0,0,0,0.49008834,0.00053168556,0.74319487,0.74293721,300.178
+ClassicalV1,empty_016,empty,1408015,58,True,True,False,False,True,False,False,False,False,True,collision,False,22.413793,0.65918107,,1.9850735,0.33851138,0.020663514,0.83898821,0.19502345,0.83898821,0.19502345,53.448276,-201.55627,-106.83791,1185.0397,0,0,0,0,0,0,0,0,0,140.07069,True,8.6666667,-0.0043886423,78.565517,0,0,,,,0.00054287992,0.93932811,0.93896196,
+HybridV1,empty_016,empty,1408015,53,True,True,False,False,True,False,False,False,False,True,collision,False,20.754717,0.70726689,,1.9594996,0.32525622,0.031300239,0.86238959,0.2388383,0.86238959,0.2388383,30.188679,-210.05484,-119.55544,1779.4623,5,9.4339623,5,9.4339623,0,0,1.0625588,0.037409944,0.12641897,588.43208,True,7.3333333,-0.017813718,149.17925,0,0,,,,0.0005558052,0.98939275,0.98895187,
+ClassicalV2,empty_016,empty,1408015,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,28,0.37593034,,1.8281376,0.32211815,0.023102782,0.64286072,0.16056499,0.64286072,0.16056499,44,189.32114,84.45515,1723.57,31,20.666667,0,0,10,6.6666667,0,0.047306895,0.23651379,150.70067,False,28,0.20115676,469.67067,21,14,31,0,0.16497754,0.00035067357,0.78334546,0.78325621,461.67467
+HybridV2,empty_016,empty,1408015,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,60,0.34070619,,1.789682,0.30194976,0.026707402,0.66764332,0.1736535,0.66764332,0.1736535,31.333333,253.31176,103.89916,1970.1067,39,26,8,5.3333333,11,7.3333333,1.0495035,0.098977992,0.32655428,535.40067,False,60,0.21366829,451.37733,20,13.333333,37,0,0.16008178,0.00035046012,0.75624663,0.75615549,443.244
+ClassicalV1,empty_027,empty,1408026,49,True,True,False,False,True,False,False,False,False,True,collision,False,26.530612,0.50592055,,1.303515,0.30591034,0.024457985,0.81617495,0.19900181,0.81617495,0.19900181,51.020408,-200.29671,-116.30614,1180.0082,0,0,0,0,0,0,0,0,0,145.05306,True,8.6666667,-0.011373947,82.420408,0,0,,,,0.00054812747,0.77291972,0.77245889,
+HybridV1,empty_027,empty,1408026,45,True,True,False,False,True,False,False,False,False,True,collision,False,26.666667,0.52544366,,1.303515,0.34954254,0.028606976,0.83138967,0.24421898,0.83138967,0.24421898,40,-207.34407,-127.17129,1834.3333,5,11.111111,5,11.111111,0,0,1.1790136,0.042215406,0.16673569,635.53556,True,8,-0.021039552,159.69778,0,0,,,,0.00057351408,0.77297578,0.77244953,
+ClassicalV2,empty_027,empty,1408026,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,25.333333,0.30981496,,1.303515,0.2217606,0.022502613,0.56593122,0.17674284,0.56593122,0.17674284,38.666667,196.84511,92.805844,1499.588,32,21.333333,0,0,13,8.6666667,0,0.065063168,0.20927838,134.96267,False,25.333333,0.16738601,423.096,19,12.666667,32,0,0.14988322,0.00034123131,0.70660429,0.70649091,416.27533
+HybridV2,empty_027,empty,1408026,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,38.666667,0.31378433,,1.303515,0.30557874,0.030542163,0.70966082,0.17689607,0.70966082,0.17689607,29.333333,194.95605,81.877392,2243.802,67,44.666667,27,18,11,7.3333333,1.0796879,0.1477282,0.3245323,601.06733,False,38.666667,0.13518031,559.52267,29,19.333333,45,0,0.13568018,0.00045010774,0.52910961,0.52866603,550.28533
+ClassicalV1,single_008,single,1408037,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,77.333333,0.20492932,1.7622462,3.8527378,0.018666048,0.0057523571,0.39119593,0.14961201,0.39119593,0.14961201,6.6666667,314.66437,140.01125,1191.4447,0,0,0,0,0,0,0,0,0,131.22867,False,77.333333,0.66935631,104.04067,0,0,,,,0.00050137383,0.75529965,0.75492932,
+HybridV1,single_008,single,1408037,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,80,0.15114382,1.7312663,3.7925187,0.028323632,0.0082168561,0.3992167,0.17299745,0.3992167,0.17299745,1.3333333,347.43458,154.75302,1740.3247,0,0,0,0,0,0,1.0074881,0.089798785,0.063453809,549.07933,False,80,0.58799149,148.91733,0,0,,,,0.00048757601,0.70149981,0.70114382,
+ClassicalV2,single_008,single,1408037,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,77.333333,0.20492932,1.7622462,3.8527378,0.018666048,0.0057523571,0.39119593,0.14961201,0.39119593,0.14961201,6.6666667,314.66437,140.01125,1362.9667,0,0,0,0,0,0,0,0,0,133.104,False,77.333333,0.66935631,246.544,0,0,0,0,0.57635337,0.00050137383,0.75529965,0.75492932,239.51
+HybridV2,single_008,single,1408037,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,80,0.15114382,1.7312663,3.7925187,0.028323632,0.0082168561,0.3992167,0.17299745,0.3992167,0.17299745,1.3333333,347.43458,154.75302,1907.898,0,0,0,0,0,0,1.0074881,0.089798785,0.063453809,548.05867,False,80,0.58799149,297.59667,0,0,0,0,0.42158916,0.00048757599,0.70149981,0.70114382,288.74
+ClassicalV1,multiple_002,multiple,1408061,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,73.333333,0.26525572,0.93557575,2.7852825,0.021313112,0.0071060567,0.27985671,0.20663419,0.27985671,0.20663419,2,297.93888,129.48216,1236.9187,0,0,0,0,0,0,0,0,0,134.124,False,73.333333,0.68442441,109.03467,0,0,,,,0.0005381106,0.81550097,0.81525572,
+HybridV1,multiple_002,multiple,1408061,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78.666667,0.19701891,0.89507357,2.7852825,0.041228168,0.0073038806,0.29612887,0.2215883,0.29612887,0.2215883,0,336.54444,148.99019,1853.3033,0,0,0,0,0,0,1.0791184,0.087248406,0.12598241,555.82467,False,78.666667,0.60804042,156.83133,0,0,,,,0.00052738474,0.7472541,0.74701891,
+ClassicalV2,multiple_002,multiple,1408061,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,73.333333,0.26525572,0.93557575,2.7852825,0.021313112,0.0071060567,0.27985671,0.20663419,0.27985671,0.20663419,2,297.93888,129.48216,1457.266,0,0,0,0,0,0,0,0,0,140.022,False,73.333333,0.68442441,261.27,0,0,0,0,0.54856695,0.0005381106,0.81550097,0.81525572,254.35933
+HybridV2,multiple_002,multiple,1408061,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78,0.19946019,0.89507357,2.7852825,0.039256611,0.008207064,0.29611374,0.22115794,0.29611374,0.22115794,0,334.77375,147.6377,2068.3273,6,4,6,4,0,0,1.0789501,0.084323721,0.1226706,571.818,False,78,0.607525,322.012,0,0,0,0,0.49666709,0.0005280547,0.74969606,0.74946019,312.66333
+ClassicalV1,multiple_012,multiple,1408071,49,True,True,False,False,True,False,False,False,False,True,collision,False,28.571429,0.50860254,0.72684199,2.2686951,0.32024261,0.024454254,0.59383472,0.22947544,0.59383472,0.22947544,48.979592,-198.45109,-114.87143,1204.4449,0,0,0,0,0,0,0,0,0,132.34286,True,9.3333333,-0.0030733792,75.579592,0,0,,,,0.00059372942,0.79441195,0.79381822,
+HybridV1,multiple_012,multiple,1408071,46,True,True,False,False,True,False,False,False,False,True,collision,False,26.086957,0.5295841,0.72605067,2.2191774,0.30647281,0.035855382,0.62000495,0.26844267,0.62000495,0.26844267,32.608696,-204.91908,-123.99572,1864.8261,4,8.6956522,4,8.6956522,0,0,1.0797561,0.036373094,0.1817826,542.45435,True,8,-0.0036462954,135.3587,0,0,,,,0.00064428322,0.800602,0.79995772,
+ClassicalV2,multiple_012,multiple,1408071,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,41.333333,0.32518333,0.72684199,1.4588868,0.29395333,0.022066884,0.57174671,0.1337813,0.57174671,0.1337813,58,200.31234,83.81253,1768.0167,41,27.333333,0,0,15,10,0,0.086922614,0.20481926,144.85333,False,41.333333,0.12633645,502.72,26,17.333333,37,4,0.12683631,0.00050426879,0.55941945,0.55891518,495.542
+HybridV2,multiple_012,multiple,1408071,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,43.333333,0.30794502,0.72605067,1.4668148,0.31630742,0.025398285,0.62457163,0.17093761,0.62457163,0.17093761,27.333333,209.8695,87.114782,2453.43,60,40,24,16,10,6.6666667,1.0336315,0.12853807,0.2691412,622.39267,False,43.333333,0.13729506,564.08,26,17.333333,41,0,0.13779502,0.00047825187,0.5616297,0.56115145,554.69133
+ClassicalV1,multiple_014,multiple,1408073,63,True,True,False,False,True,False,False,False,False,True,collision,False,26.984127,0.60917059,0.79698167,1.3606412,0.34355921,0.019047595,0.5682966,0.23132449,0.5682966,0.23132449,49.206349,-189.70533,-91.749731,1338.6397,0,0,0,0,0,0,0,0,0,142.70317,True,11.333333,-0.014254019,87.433333,0,0,,,,0.00053546429,0.88826036,0.8877249,
+HybridV1,multiple_014,multiple,1408073,61,True,True,False,False,True,False,False,False,False,True,collision,False,22.95082,0.62763912,0.79698167,1.3563643,0.34673687,0.026631877,0.54018554,0.2706571,0.54018554,0.2706571,27.868852,-199.05605,-100.16601,1740.3033,8,13.114754,8,13.114754,0,0,1.0467509,0.042945304,0.12915886,526.34262,True,9.3333333,-0.010508015,137.72295,0,0,,,,0.0005714316,0.85634083,0.8557694,
+ClassicalV2,multiple_014,multiple,1408073,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,44,0.37072122,0.79698167,1.374134,0.24888893,0.03761832,0.55898589,0.14317991,0.55898589,0.14317991,54.666667,208.07394,86.136628,1541.8127,28,18.666667,0,0,9,6,0,0.040165133,0.14820227,134.77267,False,44,0.12126491,387.99667,19,12.666667,19,8,0.12176481,0.00049231258,0.64179062,0.64129831,381.09933
+HybridV2,multiple_014,multiple,1408073,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,48,0.35173127,0.79698167,1.3046625,0.27367225,0.042843512,0.57497255,0.18701784,0.57497255,0.18701784,21.333333,219.63184,89.560869,2013.378,43,28.666667,19,12.666667,7,4.6666667,1.029462,0.084485246,0.2330083,520.47067,False,48,0.12189564,414.85467,17,11.333333,28,7,0.12239559,0.00046849987,0.63912886,0.63866036,406.45533
+ClassicalV1,multiple_026,multiple,1408085,62,True,True,False,False,True,False,False,False,False,True,collision,False,22.580645,0.78388549,0.8854879,2.5697868,0.22761519,0.019353472,0.78296817,0.197092,0.78296817,0.197092,53.225806,-201.24863,-103.38663,1272.7581,0,0,0,0,0,0,0,0,0,140.59355,True,9.3333333,-0.0035721173,76.251613,0,0,,,,0.00046713346,1.101685,1.1013354,
+HybridV1,multiple_026,multiple,1408085,58,True,True,False,False,True,False,False,False,False,True,collision,False,18.965517,0.82506286,0.84935561,2.5493954,0.28537409,0.03086368,0.88796623,0.23644013,0.88796623,0.23644013,37.931034,-210.95743,-114.94794,1814.6914,5,8.6206897,5,8.6206897,0,0,1.1264047,0.036870317,0.13539935,548.63621,True,7.3333333,-0.013221327,125.87069,0,0,,,,0.00047198421,1.1398971,1.1394954,
+ClassicalV2,multiple_026,multiple,1408085,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,28,0.43843372,0.8854879,2.2247582,0.20899212,0.023092325,0.61501627,0.17034666,0.61501627,0.17034666,43.333333,186.07508,79.968366,1791.1867,31,20.666667,0,0,10,6.6666667,0,0.053440085,0.25439251,153.26933,False,28,0.22038912,469.03,21,14,31,0,0.16051152,0.00033025794,0.85658138,0.85650119,461.072
+HybridV2,multiple_026,multiple,1408085,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,52,0.41638402,0.84935561,2.2763348,0.30752849,0.030487717,0.72096804,0.17374426,0.72096804,0.17374426,37.333333,227.94918,89.284237,2136.1193,43,28.666667,12,8,11,7.3333333,1.0620919,0.099998262,0.30623298,536.07933,False,52,0.19865102,489.45133,20,13.333333,41,0,0.16211221,0.00032916902,0.80968297,0.80960884,481.00533
+
+fixed {"overall": {"primary": true, "checks": {"no_collision": true, "no_boundary": true, "completion": true, "tracking": true}, "preservation": {"following": true, "mae": true}, "tracking_preserved": true, "failures": []}, "fixed": {"primary": true, "checks": {"no_collision": true, "no_boundary": true, "completion": true, "tracking": true}, "preservation": {"following": true, "mae": true}, "tracking_preserved": true, "failures": []}}
+Worst gap and total counts                   gap  safe  collisions  boundaries  losses  evasions  unresolved
+policy                                                                           
+ClassicalV1  0.699647     3           0           0       0         0         NaN
+ClassicalV2  0.699647     3           0           0       0        34         0.0
+HybridV1     0.617735     3           0           0       0         0         NaN
+HybridV2     0.617386     3           0           0       0         2         0.0
+All means and sample SD category,policy,n,failures,worst_obstacle,worst_boundary,following_pct,following_pct_sd,mae,mae_sd,completed,completed_sd,physical_collision,physical_collision_sd,boundary_violation,boundary_violation_sd,target_lost,target_lost_sd,steps,steps_sd,horizon_following_pct,horizon_following_pct_sd,min_obstacle,min_obstacle_sd,min_boundary,min_boundary_sd,mean_dv,mean_dv_sd,mean_dw,mean_dw_sd,mean_v,mean_v_sd,mean_abs_w,mean_abs_w_sd,low_translation_pct,low_translation_pct_sd,common_reward,common_reward_sd,discounted_return,discounted_return_sd,interventions_pct,interventions_pct_sd,classical_fallbacks_pct,classical_fallbacks_pct_sd,emergency_stops_pct,emergency_stops_pct_sd,proposed_norm,proposed_norm_sd,applied_v_abs,applied_v_abs_sd,applied_w_abs,applied_w_abs_sd,inference_us,inference_us_sd,step_us,step_us_sd,min_target_gap,min_target_gap_sd,gate_us,gate_us_sd,evasions,evasions_sd,evasive_pct,evasive_pct_sd,moving_rejections,moving_rejections_sd,unresolved_count,unresolved_count_sd,min_predicted,min_predicted_sd,prediction_mae,prediction_mae_sd,predicted_next_mean,predicted_next_mean_sd,actual_gap_mean,actual_gap_mean_sd,filter_us,filter_us_sd
+overall,ClassicalV1,3,0,0.16442605,1.0375411,44,11.547005,0.38121961,0.10772996,1,0,0,0,0,0,0,0,150,0,44,11.547005,0.16442605,0,1.2916941,0.44020586,0.0095120502,0.0021727679,0.045966544,0.038731172,0.28280242,0.032186123,0.21594282,0.073409271,0,0,167.81971,90.66674,46.346779,62.45196,0,0,0,0,0,0,0,0,0,0,0,0,137.29222,4.6145806,1251.5344,60.278012,0.70708845,0.006444748,117.24556,5.3719201,0,0,0,0,,,,,,,0.00041739323,4.0305306e-05,0.93130368,0.10768965,0.93121961,0.10772996,,
+overall,ClassicalV2,3,0,0.16609161,1.0196959,42.888889,12.513696,0.40186478,0.12561044,1,0,0,0,0,0,0,0,150,0,42.888889,12.513696,0.16609161,0,1.2797973,0.45050875,0.012312625,0.0046482008,0.033561848,0.02798839,0.28462166,0.0337617,0.21550842,0.07303307,0,0,162.39005,95.511862,43.600957,64.910185,7.5555556,6.5433031,0,0,0,0,0,0,0.0094152973,0.0081680777,0.015835153,0.013713645,137.51,4.4869749,1446.7247,119.19854,0.70758099,0.0068714285,312.56044,54.497424,11.333333,9.8149546,7.5555556,6.5433031,0,0,0,0,0.62710107,0.0040748877,0.00041712108,4.0541362e-05,0.95194857,0.1255699,0.95186478,0.12561044,305.66822,54.577056
+overall,HybridV1,3,0,0.18105632,1.0607973,68.888889,9.0512942,0.28600359,0.086709726,1,0,0,0,0,0,0,0,150,0,68.888889,9.0512942,0.18273984,0.0023808528,1.2882725,0.3906982,0.0089599438,0.0020474034,0.058392954,0.046057122,0.29020084,0.026555238,0.23340298,0.073958798,0,0,243.24622,80.68554,83.018973,60.025783,0,0,0,0,0,0,1.1122418,0.029298817,0.082173014,0.0054736111,0.15586044,0.016506943,527.71244,8.9469612,1743.6758,49.932479,0.62343098,0.0056095652,151.71489,5.8075474,0,0,0,0,,,,,,,0.00040902904,2.9505101e-05,0.83607919,0.086680143,0.83600359,0.086709726,,
+overall,HybridV2,3,0,0.18575096,1.0515394,67.555556,9.6455709,0.29435511,0.092469777,1,0,0,0,0,0,0,0,150,0,67.555556,9.6455709,0.18627603,0.00074256063,1.2888,0.40077215,0.011674716,0.0034902633,0.050030653,0.034804445,0.29025386,0.027484912,0.235101,0.073197561,0,0,238.79824,83.01405,80.391967,61.074157,6.8888889,2.5239593,6.4444444,2.1430335,0,0,1.1108908,0.029783736,0.078505567,0.0059798715,0.1432635,0.013296981,537.59111,13.349961,1914.5293,26.422473,0.62339378,0.0059531465,301.93756,5.444181,0.66666667,0.57735027,0.44444444,0.38490018,0,0,0,0,0.57925648,0.0048915329,0.00041005265,3.1075984e-05,0.84443175,0.092438754,0.84435511,0.092469777,293.41978,5.4076194
+fixed,ClassicalV1,3,0,0.16442605,1.0375411,44,11.547005,0.38121961,0.10772996,1,0,0,0,0,0,0,0,150,0,44,11.547005,0.16442605,0,1.2916941,0.44020586,0.0095120502,0.0021727679,0.045966544,0.038731172,0.28280242,0.032186123,0.21594282,0.073409271,0,0,167.81971,90.66674,46.346779,62.45196,0,0,0,0,0,0,0,0,0,0,0,0,137.29222,4.6145806,1251.5344,60.278012,0.70708845,0.006444748,117.24556,5.3719201,0,0,0,0,,,,,,,0.00041739323,4.0305306e-05,0.93130368,0.10768965,0.93121961,0.10772996,,
+fixed,ClassicalV2,3,0,0.16609161,1.0196959,42.888889,12.513696,0.40186478,0.12561044,1,0,0,0,0,0,0,0,150,0,42.888889,12.513696,0.16609161,0,1.2797973,0.45050875,0.012312625,0.0046482008,0.033561848,0.02798839,0.28462166,0.0337617,0.21550842,0.07303307,0,0,162.39005,95.511862,43.600957,64.910185,7.5555556,6.5433031,0,0,0,0,0,0,0.0094152973,0.0081680777,0.015835153,0.013713645,137.51,4.4869749,1446.7247,119.19854,0.70758099,0.0068714285,312.56044,54.497424,11.333333,9.8149546,7.5555556,6.5433031,0,0,0,0,0.62710107,0.0040748877,0.00041712108,4.0541362e-05,0.95194857,0.1255699,0.95186478,0.12561044,305.66822,54.577056
+fixed,HybridV1,3,0,0.18105632,1.0607973,68.888889,9.0512942,0.28600359,0.086709726,1,0,0,0,0,0,0,0,150,0,68.888889,9.0512942,0.18273984,0.0023808528,1.2882725,0.3906982,0.0089599438,0.0020474034,0.058392954,0.046057122,0.29020084,0.026555238,0.23340298,0.073958798,0,0,243.24622,80.68554,83.018973,60.025783,0,0,0,0,0,0,1.1122418,0.029298817,0.082173014,0.0054736111,0.15586044,0.016506943,527.71244,8.9469612,1743.6758,49.932479,0.62343098,0.0056095652,151.71489,5.8075474,0,0,0,0,,,,,,,0.00040902904,2.9505101e-05,0.83607919,0.086680143,0.83600359,0.086709726,,
+fixed,HybridV2,3,0,0.18575096,1.0515394,67.555556,9.6455709,0.29435511,0.092469777,1,0,0,0,0,0,0,0,150,0,67.555556,9.6455709,0.18627603,0.00074256063,1.2888,0.40077215,0.011674716,0.0034902633,0.050030653,0.034804445,0.29025386,0.027484912,0.235101,0.073197561,0,0,238.79824,83.01405,80.391967,61.074157,6.8888889,2.5239593,6.4444444,2.1430335,0,0,1.1108908,0.029783736,0.078505567,0.0059798715,0.1432635,0.013296981,537.59111,13.349961,1914.5293,26.422473,0.62339378,0.0059531465,301.93756,5.444181,0.66666667,0.57735027,0.44444444,0.38490018,0,0,0,0,0.57925648,0.0048915329,0.00041005265,3.1075984e-05,0.84443175,0.092438754,0.84435511,0.092469777,293.41978,5.4076194
+
+Common-prefix shift family,paired_steps,extra_steps,distance_shift,distance_abs_change,v_cmd_shift,v_cmd_abs_change,w_cmd_shift,w_cmd_abs_change,nominal_command_v_shift,nominal_command_v_abs_change,nominal_command_w_shift,nominal_command_w_abs_change,proposed_norm_shift,proposed_norm_abs_change,boundary_shift,boundary_abs_change,obstacle_shift,obstacle_abs_change
+Classical,150,0,0.020645167,0.020645167,0.001819244,0.016134922,0.00015484588,0.028947942,0.0057318528,0.0094640588,0.014903112,0.031909453,0,0,-0.0070756553,0.018765128,0.00035643046,0.0098622995
+Hybrid,150,0,0.0083515175,0.0086947676,5.3014807e-05,0.0071765467,-4.622028e-05,0.028917002,0.0050537499,0.0062792118,0.007379201,0.022873453,-0.0013509749,0.011523183,-0.0012354177,0.0066888456,-0.0030050457,0.0058731166
+
+Hybrid V2 differences category,left,right,metric,n,mean,sd,lower,upper
+overall,HybridV2,ClassicalV2,following_pct,3,24.666667,2.9059326,21.333333,26.666667
+overall,HybridV2,ClassicalV2,mae,3,-0.10750967,0.034575517,-0.13544246,-0.068839311
+overall,HybridV2,ClassicalV2,completed,3,0,0,0,0
+overall,HybridV2,ClassicalV2,physical_collision,3,0,0,0,0
+overall,HybridV2,ClassicalV2,boundary_violation,3,0,0,0,0
+overall,HybridV2,ClassicalV2,target_lost,3,0,0,0,0
+overall,HybridV2,ClassicalV2,steps,3,0,0,0,0
+overall,HybridV2,ClassicalV2,horizon_following_pct,3,24.666667,2.9059326,21.333333,26.666667
+overall,HybridV2,ClassicalV2,min_obstacle,2,0.02018442,0.00074256063,0.01965935,0.02070949
+overall,HybridV2,ClassicalV2,min_boundary,3,0.0090027148,0.050128423,-0.048478318,0.043642969
+overall,HybridV2,ClassicalV2,mean_dv,3,-0.00063790858,0.0024470466,-0.0034558163,0.00095155686
+overall,HybridV2,ClassicalV2,mean_dw,3,0.016468805,0.011537502,0.0092458082,0.029774899
+overall,HybridV2,ClassicalV2,mean_v,3,0.0056321933,0.0062836433,0.0017548677,0.012882064
+overall,HybridV2,ClassicalV2,mean_abs_w,3,0.019592575,0.0021931993,0.017479146,0.021857671
+overall,HybridV2,ClassicalV2,low_translation_pct,3,0,0,0,0
+overall,HybridV2,ClassicalV2,common_reward,3,76.40819,14.557194,62.62904,91.635221
+overall,HybridV2,ClassicalV2,discounted_return,3,36.79101,6.3379465,32.701538,44.09186
+overall,HybridV2,ClassicalV2,interventions_pct,3,-0.66666667,4.055175,-3.3333333,4
+overall,HybridV2,ClassicalV2,classical_fallbacks_pct,3,6.4444444,2.1430335,4,8
+overall,HybridV2,ClassicalV2,emergency_stops_pct,3,0,0,0,0
+overall,HybridV2,ClassicalV2,proposed_norm,3,1.1108908,0.029783736,1.0768883,1.1323577
+overall,HybridV2,ClassicalV2,applied_v_abs,3,0.06909027,0.014147852,0.060059391,0.085395287
+overall,HybridV2,ClassicalV2,applied_w_abs,3,0.12742834,0.0016606649,0.12555326,0.12871351
+overall,HybridV2,ClassicalV2,inference_us,3,400.08111,17.574449,379.874,411.802
+overall,HybridV2,ClassicalV2,step_us,3,467.80467,106.54709,350.06333,557.57867
+overall,HybridV2,ClassicalV2,min_target_gap,3,-0.084187211,0.0033754549,-0.088084763,-0.082215862
+overall,HybridV2,ClassicalV2,gate_us,3,-10.622889,52.069188,-48.861333,48.678
+overall,HybridV2,ClassicalV2,evasions,3,-10.666667,9.2376043,-16,0
+overall,HybridV2,ClassicalV2,evasive_pct,3,-7.1111111,6.1584029,-10.666667,0
+overall,HybridV2,ClassicalV2,moving_rejections,3,0,0,0,0
+overall,HybridV2,ClassicalV2,unresolved_count,3,0,0,0,0
+overall,HybridV2,ClassicalV2,min_predicted,3,-0.047844595,0.0042694855,-0.052676269,-0.044580407
+overall,HybridV2,ClassicalV2,prediction_mae,3,-7.0684278e-06,9.4659111e-06,-1.7997719e-05,-1.4756318e-06
+overall,HybridV2,ClassicalV2,predicted_next_mean,3,-0.10751682,0.034566483,-0.13544444,-0.068857309
+overall,HybridV2,ClassicalV2,actual_gap_mean,3,-0.10750967,0.034575517,-0.13544246,-0.068839311
+overall,HybridV2,ClassicalV2,filter_us,3,-12.248444,51.936687,-50.204,46.940667
+overall,HybridV2,HybridV1,following_pct,3,-1.3333333,0.66666667,-2,-0.66666667
+overall,HybridV2,HybridV1,mae,3,0.0083515175,0.0068644849,0.0020017344,0.0156351
+overall,HybridV2,HybridV1,completed,3,0,0,0,0
+overall,HybridV2,HybridV1,physical_collision,3,0,0,0,0
+overall,HybridV2,HybridV1,boundary_violation,3,0,0,0,0
+overall,HybridV2,HybridV1,target_lost,3,0,0,0,0
+overall,HybridV2,HybridV1,steps,3,0,0,0,0
+overall,HybridV2,HybridV1,horizon_following_pct,3,-1.3333333,0.66666667,-2,-0.66666667
+overall,HybridV2,HybridV1,min_obstacle,2,0.0035361968,0.0016382922,0.0023777493,0.0046946443
+overall,HybridV2,HybridV1,min_boundary,3,0.00052750349,0.010799872,-0.0092578442,0.012115136
+overall,HybridV2,HybridV1,mean_dv,3,0.0027147721,0.0015034329,0.0010063999,0.0038361827
+overall,HybridV2,HybridV1,mean_dw,3,-0.0083623009,0.012173171,-0.017175668,0.0055274993
+overall,HybridV2,HybridV1,mean_v,3,5.3014807e-05,0.00093450838,-0.0010218481,0.00067295811
+overall,HybridV2,HybridV1,mean_abs_w,3,0.0016980212,0.0028844914,-0.0014783989,0.00415402
+overall,HybridV2,HybridV1,low_translation_pct,3,0,0,0,0
+overall,HybridV2,HybridV1,common_reward,3,-4.4479808,2.4917625,-6.6174758,-1.7265143
+overall,HybridV2,HybridV1,discounted_return,3,-2.6270058,1.1221932,-3.6162313,-1.4075536
+overall,HybridV2,HybridV1,interventions_pct,3,6.8888889,2.5239593,4,8.6666667
+overall,HybridV2,HybridV1,classical_fallbacks_pct,3,6.4444444,2.1430335,4,8
+overall,HybridV2,HybridV1,emergency_stops_pct,3,0,0,0,0
+overall,HybridV2,HybridV1,proposed_norm,3,-0.0013509749,0.0026199609,-0.0032227845,0.0016431918
+overall,HybridV2,HybridV1,applied_v_abs,3,-0.0036674472,0.00057213393,-0.0042411175,-0.0030968622
+overall,HybridV2,HybridV1,applied_w_abs,3,-0.012596939,0.0039700613,-0.017074873,-0.0095079925
+overall,HybridV2,HybridV1,inference_us,3,9.8786667,12.96178,0.39133333,24.647333
+overall,HybridV2,HybridV1,step_us,3,170.85356,31.102505,138.19,200.11533
+overall,HybridV2,HybridV1,min_target_gap,3,-3.7199237e-05,0.0003493928,-0.00034973127,0.00034001502
+overall,HybridV2,HybridV1,gate_us,3,150.22267,6.0006496,143.31133,154.106
+overall,HybridV2,HybridV1,evasions,3,0.66666667,0.57735027,0,1
+overall,HybridV2,HybridV1,evasive_pct,3,0.44444444,0.38490018,0,0.66666667
+overall,HybridV2,HybridV1,prediction_mae,3,1.0236111e-06,2.0070674e-06,-1.1135891e-06,2.868485e-06
+overall,HybridV2,HybridV1,predicted_next_mean,3,0.0083525551,0.0068639295,0.0020046028,0.015636416
+overall,HybridV2,HybridV1,actual_gap_mean,3,0.0083515175,0.0068644849,0.0020017344,0.0156351
+fixed,HybridV2,ClassicalV2,following_pct,3,24.666667,2.9059326,21.333333,26.666667
+fixed,HybridV2,ClassicalV2,mae,3,-0.10750967,0.034575517,-0.13544246,-0.068839311
+fixed,HybridV2,ClassicalV2,completed,3,0,0,0,0
+fixed,HybridV2,ClassicalV2,physical_collision,3,0,0,0,0
+fixed,HybridV2,ClassicalV2,boundary_violation,3,0,0,0,0
+fixed,HybridV2,ClassicalV2,target_lost,3,0,0,0,0
+fixed,HybridV2,ClassicalV2,steps,3,0,0,0,0
+fixed,HybridV2,ClassicalV2,horizon_following_pct,3,24.666667,2.9059326,21.333333,26.666667
+fixed,HybridV2,ClassicalV2,min_obstacle,2,0.02018442,0.00074256063,0.01965935,0.02070949
+fixed,HybridV2,ClassicalV2,min_boundary,3,0.0090027148,0.050128423,-0.048478318,0.043642969
+fixed,HybridV2,ClassicalV2,mean_dv,3,-0.00063790858,0.0024470466,-0.0034558163,0.00095155686
+fixed,HybridV2,ClassicalV2,mean_dw,3,0.016468805,0.011537502,0.0092458082,0.029774899
+fixed,HybridV2,ClassicalV2,mean_v,3,0.0056321933,0.0062836433,0.0017548677,0.012882064
+fixed,HybridV2,ClassicalV2,mean_abs_w,3,0.019592575,0.0021931993,0.017479146,0.021857671
+fixed,HybridV2,ClassicalV2,low_translation_pct,3,0,0,0,0
+fixed,HybridV2,ClassicalV2,common_reward,3,76.40819,14.557194,62.62904,91.635221
+fixed,HybridV2,ClassicalV2,discounted_return,3,36.79101,6.3379465,32.701538,44.09186
+fixed,HybridV2,ClassicalV2,interventions_pct,3,-0.66666667,4.055175,-3.3333333,4
+fixed,HybridV2,ClassicalV2,classical_fallbacks_pct,3,6.4444444,2.1430335,4,8
+fixed,HybridV2,ClassicalV2,emergency_stops_pct,3,0,0,0,0
+fixed,HybridV2,ClassicalV2,proposed_norm,3,1.1108908,0.029783736,1.0768883,1.1323577
+fixed,HybridV2,ClassicalV2,applied_v_abs,3,0.06909027,0.014147852,0.060059391,0.085395287
+fixed,HybridV2,ClassicalV2,applied_w_abs,3,0.12742834,0.0016606649,0.12555326,0.12871351
+fixed,HybridV2,ClassicalV2,inference_us,3,400.08111,17.574449,379.874,411.802
+fixed,HybridV2,ClassicalV2,step_us,3,467.80467,106.54709,350.06333,557.57867
+fixed,HybridV2,ClassicalV2,min_target_gap,3,-0.084187211,0.0033754549,-0.088084763,-0.082215862
+fixed,HybridV2,ClassicalV2,gate_us,3,-10.622889,52.069188,-48.861333,48.678
+fixed,HybridV2,ClassicalV2,evasions,3,-10.666667,9.2376043,-16,0
+fixed,HybridV2,ClassicalV2,evasive_pct,3,-7.1111111,6.1584029,-10.666667,0
+fixed,HybridV2,ClassicalV2,moving_rejections,3,0,0,0,0
+fixed,HybridV2,ClassicalV2,unresolved_count,3,0,0,0,0
+fixed,HybridV2,ClassicalV2,min_predicted,3,-0.047844595,0.0042694855,-0.052676269,-0.044580407
+fixed,HybridV2,ClassicalV2,prediction_mae,3,-7.0684278e-06,9.4659111e-06,-1.7997719e-05,-1.4756318e-06
+fixed,HybridV2,ClassicalV2,predicted_next_mean,3,-0.10751682,0.034566483,-0.13544444,-0.068857309
+fixed,HybridV2,ClassicalV2,actual_gap_mean,3,-0.10750967,0.034575517,-0.13544246,-0.068839311
+fixed,HybridV2,ClassicalV2,filter_us,3,-12.248444,51.936687,-50.204,46.940667
+fixed,HybridV2,HybridV1,following_pct,3,-1.3333333,0.66666667,-2,-0.66666667
+fixed,HybridV2,HybridV1,mae,3,0.0083515175,0.0068644849,0.0020017344,0.0156351
+fixed,HybridV2,HybridV1,completed,3,0,0,0,0
+fixed,HybridV2,HybridV1,physical_collision,3,0,0,0,0
+fixed,HybridV2,HybridV1,boundary_violation,3,0,0,0,0
+fixed,HybridV2,HybridV1,target_lost,3,0,0,0,0
+fixed,HybridV2,HybridV1,steps,3,0,0,0,0
+fixed,HybridV2,HybridV1,horizon_following_pct,3,-1.3333333,0.66666667,-2,-0.66666667
+fixed,HybridV2,HybridV1,min_obstacle,2,0.0035361968,0.0016382922,0.0023777493,0.0046946443
+fixed,HybridV2,HybridV1,min_boundary,3,0.00052750349,0.010799872,-0.0092578442,0.012115136
+fixed,HybridV2,HybridV1,mean_dv,3,0.0027147721,0.0015034329,0.0010063999,0.0038361827
+fixed,HybridV2,HybridV1,mean_dw,3,-0.0083623009,0.012173171,-0.017175668,0.0055274993
+fixed,HybridV2,HybridV1,mean_v,3,5.3014807e-05,0.00093450838,-0.0010218481,0.00067295811
+fixed,HybridV2,HybridV1,mean_abs_w,3,0.0016980212,0.0028844914,-0.0014783989,0.00415402
+fixed,HybridV2,HybridV1,low_translation_pct,3,0,0,0,0
+fixed,HybridV2,HybridV1,common_reward,3,-4.4479808,2.4917625,-6.6174758,-1.7265143
+fixed,HybridV2,HybridV1,discounted_return,3,-2.6270058,1.1221932,-3.6162313,-1.4075536
+fixed,HybridV2,HybridV1,interventions_pct,3,6.8888889,2.5239593,4,8.6666667
+fixed,HybridV2,HybridV1,classical_fallbacks_pct,3,6.4444444,2.1430335,4,8
+fixed,HybridV2,HybridV1,emergency_stops_pct,3,0,0,0,0
+fixed,HybridV2,HybridV1,proposed_norm,3,-0.0013509749,0.0026199609,-0.0032227845,0.0016431918
+fixed,HybridV2,HybridV1,applied_v_abs,3,-0.0036674472,0.00057213393,-0.0042411175,-0.0030968622
+fixed,HybridV2,HybridV1,applied_w_abs,3,-0.012596939,0.0039700613,-0.017074873,-0.0095079925
+fixed,HybridV2,HybridV1,inference_us,3,9.8786667,12.96178,0.39133333,24.647333
+fixed,HybridV2,HybridV1,step_us,3,170.85356,31.102505,138.19,200.11533
+fixed,HybridV2,HybridV1,min_target_gap,3,-3.7199237e-05,0.0003493928,-0.00034973127,0.00034001502
+fixed,HybridV2,HybridV1,gate_us,3,150.22267,6.0006496,143.31133,154.106
+fixed,HybridV2,HybridV1,evasions,3,0.66666667,0.57735027,0,1
+fixed,HybridV2,HybridV1,evasive_pct,3,0.44444444,0.38490018,0,0.66666667
+fixed,HybridV2,HybridV1,prediction_mae,3,1.0236111e-06,2.0070674e-06,-1.1135891e-06,2.868485e-06
+fixed,HybridV2,HybridV1,predicted_next_mean,3,0.0083525551,0.0068639295,0.0020046028,0.015636416
+fixed,HybridV2,HybridV1,actual_gap_mean,3,0.0083515175,0.0068644849,0.0020017344,0.0156351
+
+Episodes policy,scenario,category,seed,steps,collision,target_collision,follower_obstacle_collision,target_obstacle_collision,robot_to_robot_collision,boundary_violation,follower_boundary_violation,target_boundary_violation,target_lost,unsafe,reason,completed,following_pct,mae,min_obstacle,min_boundary,mean_dw,mean_dv,mean_abs_w,mean_v,mean_abs_w_cmd,mean_v_cmd,low_translation_pct,common_reward,discounted_return,step_us,interventions,interventions_pct,classical_fallbacks,classical_fallbacks_pct,emergency_stops,emergency_stops_pct,proposed_norm,applied_v_abs,applied_w_abs,inference_us,physical_collision,horizon_following_pct,min_target_gap,gate_us,evasions,evasive_pct,moving_rejections,unresolved_count,min_predicted,prediction_mae,predicted_next_mean,actual_gap_mean,filter_us
+ClassicalV1,world_5,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.25682377,,1.8,0.0012436389,0.0070031539,0.1311771,0.24563709,0.1311771,0.24563709,0,271.98787,118.20323,1182.8027,0,0,0,0,0,0,0,0,0,134.61733,False,57.333333,0.6996467,115.43,0,0,,,,0.00046393379,0.80695437,0.80682377,
+HybridV1,world_5,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,79.333333,0.18598273,,1.7394065,0.0061018473,0.0069483109,0.14819957,0.259541,0.14819957,0.259541,0,336.34342,152.31233,1686.6127,0,0,0,0,0,0,1.0793616,0.088492149,0.13752625,523.04467,False,79.333333,0.61773542,155.172,0,0,,,,0.00044306759,0.73609246,0.73598273,
+ClassicalV2,world_5,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,57.333333,0.25682377,,1.8,0.0012436389,0.0070031539,0.1311771,0.24563709,0.1311771,0.24563709,0,271.98787,118.20323,1329.1493,0,0,0,0,0,0,0,0,0,135.89,False,57.333333,0.6996467,249.80533,0,0,0,0,0.63086846,0.00046393379,0.80695437,0.80682377,242.816
+HybridV2,world_5,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,78.666667,0.18798446,,1.7515217,0.011629347,0.0079547108,0.15061801,0.25851915,0.15061801,0.25851915,0,334.61691,150.90477,1886.728,6,4,6,4,0,0,1.0768883,0.085395287,0.12801826,547.692,False,78.666667,0.61738569,298.48333,0,0,0,0,0.58459136,0.00044593607,0.73809707,0.73798446,289.75667
+ClassicalV1,world_6,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,37.333333,0.4434129,0.16442605,1.0375411,0.068328001,0.010766495,0.25832579,0.30138562,0.25832579,0.30138562,0,124.80227,15.68492,1295.408,0,0,0,0,0,0,0,0,0,142.62067,False,37.333333,0.71080963,123.29,0,0,,,,0.0003941258,0.99347369,0.9934129,
+HybridV1,world_6,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,63.333333,0.3399442,0.18105632,1.0646137,0.076142756,0.011041335,0.28102342,0.30593217,0.28102342,0.30593217,0,199.83454,49.757254,1765.0587,0,0,0,0,0,0,1.1217832,0.079122162,0.16051394,538.028,False,63.333333,0.62360712,154.96267,0,0,,,,0.00039075119,0.89000162,0.8899442,
+ClassicalV2,world_6,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,35.333333,0.47382655,0.16609161,1.0196959,0.04972128,0.014286984,0.25768735,0.30418046,0.25768735,0.30418046,0,118.25676,12.56139,1443.542,17,11.333333,0,0,0,0,0,0.01364167,0.02375273,134.058,False,35.333333,0.71159,339.89867,17,11.333333,0,0,0.62765864,0.00039354276,1.0238868,1.0238266,333.11267
+HybridV2,world_6,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,61.333333,0.3555793,0.18575096,1.0633389,0.058967088,0.014877517,0.27954502,0.30644011,0.27954502,0.30644011,0,193.21707,46.141023,1939.314,13,8.6666667,12,8,0,0,1.1234264,0.075457801,0.14930599,542.62533,False,61.333333,0.62350524,308.21333,1,0.66666667,0,0,0.57498237,0.00039206713,0.90563804,0.9055793,299.63067
+ClassicalV1,world_7,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,37.333333,0.44342217,0.16442605,1.0375411,0.068327993,0.010766501,0.25832559,0.30138455,0.25832559,0.30138455,0,106.66899,5.1521826,1276.3927,0,0,0,0,0,0,0,0,0,134.63867,False,37.333333,0.71080903,113.01667,0,0,,,,0.0003941201,0.99348296,0.99342217,
+HybridV1,world_7,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,64,0.33208385,0.18442335,1.0607973,0.092934257,0.0088901859,0.27098595,0.30512936,0.27098595,0.30512936,0,193.56071,46.98734,1779.356,0,0,0,0,0,0,1.1355805,0.078904731,0.16954112,522.06467,False,64,0.6289504,145.01,0,0,,,,0.00039326834,0.88214349,0.88208385,
+ClassicalV2,world_7,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,36,0.47494402,0.16609161,1.0196959,0.049720624,0.015647736,0.25766083,0.30404745,0.25766083,0.30404745,0,96.925532,0.038247794,1567.4827,17,11.333333,0,0,0,0,0,0.014604222,0.02375273,142.582,False,36,0.71150628,347.97733,17,11.333333,0,0,0.62277611,0.00039388669,1.0250046,1.024944,341.076
+HybridV2,world_7,fixed,42,150,False,False,False,False,False,False,False,False,False,False,time_limit,True,62.666667,0.33950157,0.1868011,1.0515394,0.079495524,0.01219192,0.27513997,0.30580231,0.27513997,0.30580231,0,188.56075,44.130107,1917.546,12,8,11,7.3333333,0,0,1.1323577,0.074663613,0.15246624,522.456,False,62.666667,0.62929042,299.116,1,0.66666667,0,0,0.5781957,0.00039215475,0.88956014,0.88950157,290.872
+
