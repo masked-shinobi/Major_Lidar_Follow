@@ -1,0 +1,109 @@
+{
+  "controller": "Hybrid V5",
+  "selected_seed": 51000101,
+  "model": {
+    "path": "models/lesson18/production_79a4f98456/51000101/step_080000/model.zip",
+    "seed": 51000101,
+    "sha256": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "steps": 80000
+  },
+  "world": {
+    "scenario": "Empty world",
+    "seed": 180001,
+    "phase": "B",
+    "follower": [
+      2.0,
+      5.0,
+      0.0
+    ],
+    "target": [
+      4.0,
+      5.0,
+      0.0
+    ],
+    "objects": [],
+    "windows": []
+  },
+  "dt": 0.1,
+  "strategy": "search",
+  "shield": {
+    "linear": 0.1,
+    "angular": 0.3,
+    "shield": true,
+    "ticks": 3,
+    "margin": 0.025,
+    "radius": 0.2,
+    "controller": {
+      "desired_distance": 1.0,
+      "distance_gain": 1.0,
+      "heading_gain": 2.8,
+      "angular_damping": 0.12,
+      "corridor_half_width": 0.34,
+      "stop_distance": 0.3,
+      "slow_distance": 0.85,
+      "lookahead": 0.76,
+      "reaction_time": 0.2,
+      "heading_samples": 36,
+      "preferred_turn": -1
+    }
+  },
+  "forecast": {
+    "ticks": 15,
+    "margin": 0.05,
+    "acceleration": 0.09,
+    "unknown_speed": 0.4,
+    "speeds": [
+      0.3,
+      0.6
+    ],
+    "turns": [
+      -1.5,
+      -0.8,
+      0.0,
+      0.8,
+      1.5
+    ],
+    "delays": [
+      3,
+      6,
+      9
+    ],
+    "association": 0.3,
+    "memory": 5,
+    "max_speed": 0.24,
+    "cluster_gap": 0.4,
+    "padding": 0.1,
+    "drift": 0.035,
+    "turn_limit": 0.65,
+    "reserve": 15,
+    "tentative_ticks": 6,
+    "static_threshold": 0.04
+  },
+  "recovery": {
+    "confirmation": 3,
+    "predict_ticks": 15,
+    "growth": 0.12,
+    "speed": 0.18,
+    "turn": 0.65,
+    "sweep_ticks": 14,
+    "stable_ticks": 5
+  },
+  "reward": {
+    "tracking_weight": 2.0,
+    "tracking_decay": 2.0,
+    "following_bonus": 1.0,
+    "following_tolerance": 0.2,
+    "heading_weight": 0.2,
+    "linear_change_weight": 0.2,
+    "angular_change_weight": 0.3,
+    "obstacle_weight": 3.0,
+    "obstacle_margin": 0.5,
+    "boundary_weight": 2.0,
+    "boundary_margin": 0.5,
+    "physical_penalty": 250.0,
+    "target_loss_penalty": 250.0
+  },
+  "format": "lesson18a-1",
+  "started_utc": "2026-12-21T09:07:08.366+00:00",
+  "replay_of": null
+}

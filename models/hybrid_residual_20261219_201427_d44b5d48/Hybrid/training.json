@@ -1,0 +1,250 @@
+{
+  "shield": {
+    "linear": 0.1,
+    "angular": 0.3,
+    "shield": true,
+    "ticks": 3,
+    "margin": 0.025,
+    "radius": 0.2,
+    "controller": {
+      "desired_distance": 1.0,
+      "distance_gain": 1.0,
+      "heading_gain": 2.8,
+      "angular_damping": 0.12,
+      "corridor_half_width": 0.34,
+      "stop_distance": 0.3,
+      "slow_distance": 0.85,
+      "lookahead": 0.76,
+      "reaction_time": 0.2,
+      "heading_samples": 36,
+      "preferred_turn": -1
+    }
+  },
+  "training_events": 0,
+  "training_modes": {
+    "emergency_stops": 0,
+    "classical_fallbacks": 0
+  },
+  "arm": "Hybrid",
+  "sac": {
+    "constructor": {
+      "policy": "MlpPolicy",
+      "env": "Monitor(HybridResidualEnv(MixedWorldFollowingEnvV4))",
+      "learning_rate": 0.0003,
+      "buffer_size": 100000,
+      "learning_starts": 1000,
+      "batch_size": 128,
+      "tau": 0.005,
+      "gamma": 0.99,
+      "train_freq": [
+        4,
+        "step"
+      ],
+      "gradient_steps": 1,
+      "action_noise": null,
+      "replay_buffer_class": null,
+      "replay_buffer_kwargs": null,
+      "optimize_memory_usage": false,
+      "n_steps": 1,
+      "ent_coef": "auto",
+      "target_update_interval": 1,
+      "target_entropy": "auto",
+      "use_sde": false,
+      "sde_sample_freq": -1,
+      "use_sde_at_warmup": false,
+      "stats_window_size": 100,
+      "tensorboard_log": null,
+      "policy_kwargs": {
+        "net_arch": [
+          64,
+          64
+        ]
+      },
+      "verbose": 0,
+      "seed": 42,
+      "device": "cpu",
+      "_init_setup_model": true
+    },
+    "policy": "SACPolicy(\n  (actor): Actor(\n    (features_extractor): FlattenExtractor(\n      (flatten): Flatten(start_dim=1, end_dim=-1)\n    )\n    (latent_pi): Sequential(\n      (0): Linear(in_features=50, out_features=64, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): ReLU()\n    )\n    (mu): Linear(in_features=64, out_features=2, bias=True)\n    (log_std): Linear(in_features=64, out_features=2, bias=True)\n  )\n  (critic): ContinuousCritic(\n    (features_extractor): FlattenExtractor(\n      (flatten): Flatten(start_dim=1, end_dim=-1)\n    )\n    (qf0): Sequential(\n      (0): Linear(in_features=52, out_features=64, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=64, out_features=1, bias=True)\n    )\n    (qf1): Sequential(\n      (0): Linear(in_features=52, out_features=64, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=64, out_features=1, bias=True)\n    )\n  )\n  (critic_target): ContinuousCritic(\n    (features_extractor): FlattenExtractor(\n      (flatten): Flatten(start_dim=1, end_dim=-1)\n    )\n    (qf0): Sequential(\n      (0): Linear(in_features=52, out_features=64, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=64, out_features=1, bias=True)\n    )\n    (qf1): Sequential(\n      (0): Linear(in_features=52, out_features=64, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=64, out_features=64, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=64, out_features=1, bias=True)\n    )\n  )\n)",
+    "optimizer": "Adam (\nParameter Group 0\n    amsgrad: False\n    betas: (0.9, 0.999)\n    capturable: False\n    decoupled_weight_decay: False\n    differentiable: False\n    eps: 1e-08\n    foreach: None\n    fused: None\n    lr: 0.0003\n    maximize: False\n    weight_decay: 0\n)",
+    "critic_optimizer": "Adam (\nParameter Group 0\n    amsgrad: False\n    betas: (0.9, 0.999)\n    capturable: False\n    decoupled_weight_decay: False\n    differentiable: False\n    eps: 1e-08\n    foreach: None\n    fused: None\n    lr: 0.0003\n    maximize: False\n    weight_decay: 0\n)",
+    "entropy_optimizer": "Adam (\nParameter Group 0\n    amsgrad: False\n    betas: (0.9, 0.999)\n    capturable: False\n    decoupled_weight_decay: False\n    differentiable: False\n    eps: 1e-08\n    foreach: None\n    fused: None\n    lr: 0.0003\n    maximize: False\n    weight_decay: 0\n)",
+    "target_entropy": -2.0,
+    "replay_class": "ReplayBuffer",
+    "device": "cpu",
+    "n_envs": 1,
+    "action": "Box(-1.0, 1.0, (2,), float32)",
+    "observation": "Box([ 0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.\n  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.\n -1. -1. -1. -1.  0. -1.  0.  0.  0.  0. -1. -1. -1. -1.], 1.0, (50,), float32)"
+  },
+  "entropy_coefficient": 0.03006269969046116,
+  "gradient_updates": 24750,
+  "transitions": 100000,
+  "buffer_size": 100000,
+  "buffer_position": 0,
+  "buffer_full": true,
+  "capacity": 100000,
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "stable-baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "ir-sim": "2.12.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.4",
+    "ipykernel": "7.4.0",
+    "python": "3.12.6"
+  },
+  "threads": 2,
+  "probabilities": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "seeds": {
+    "sac": 42,
+    "mixed_reset": 42,
+    "evaluation": 42
+  },
+  "horizon": 150,
+  "common": {
+    "tracking_weight": 2.0,
+    "tracking_decay": 2.0,
+    "following_bonus": 1.0,
+    "following_tolerance": 0.2,
+    "heading_weight": 0.2,
+    "linear_change_weight": 0.2,
+    "angular_change_weight": 0.3,
+    "obstacle_weight": 3.0,
+    "obstacle_margin": 0.5,
+    "boundary_weight": 2.0,
+    "boundary_margin": 0.5,
+    "physical_penalty": 250.0,
+    "target_loss_penalty": 250.0
+  },
+  "source_cells": [
+    "b12ddec271d58fe6f1b00b361e2c24b0fe1a0956adb0d7bcf909d047988bc116",
+    "03d55ae81ece2905fb2f8fef6c879166860d8dc4463923dafbe445ff6f48b42b",
+    "f7a542a5725a7abfd123efa52617d6a5e1bbb50b0674ca480134fbd3033a69f3",
+    "af1190efc83a1c9e268bf16e8ac99836b5abfe2e4ed79cbccf3bec6b16e0212f",
+    "02a0ea5452bce904acb1026d370bb7ea3571f881bf045b67cf0a155263f96e7f",
+    "96671d6e622c55da342e916db60fa13641ab7891aa1887849c22399867d4535f",
+    "281a479ad44735dfbd44ee6b413ce9cc36e217508249358166c3f87fd5563aa2",
+    "ba8ccb1c462af185ca22978304ed48c298bbeedba055fc7c24f7147051f30b4e",
+    "b5ad55f41ea0d1d5d24e868530202683fc6b5e9b45b1b3e4e4c669aa9c8e09e5",
+    "41ca2a061fdeef45f356df0f8bd53ca0963a1b847c8e5bb84f727c3695448587",
+    "6959c0ee49b2df797c4775590eeee6c05122dc29844abc0c7703af56641d22be",
+    "53bb95ab96dc38dfc7283fed10b5fbe0fedaef038a2895b270ca5125e4eee452",
+    "512705c61e8ddaf2f16044a5b6e3f905f9e8a428c157f6e5347c19153954f004",
+    "804233e52e81cddafd36e8f5147b9f9b17601409de8d23392dc7f776c3b24fdc",
+    "eb92bc1dc4e9605f274c72706405167cbb209dd53e8aa8b270892de0a87872a9",
+    "a1161b004fe1c344ae1cb6a7ac140e4c5b67bc0a2fac12d2263a598cd733176b",
+    "053bbece6fa650afa88142e1a5d7a9eef8aff324cc77bb1cd9f7d426c9bc4e8a",
+    "a857da4c781bf54c4369a250718923eda51835b65d2a5fa197123cacf26dfa4e",
+    "344d1ae8876b4c35e3abc508e0e351717d7557221de8afaf2dde606efa97dc71"
+  ],
+  "seconds": 1010.1865991999948,
+  "reward": {
+    "tracking_weight": 2.0,
+    "tracking_decay": 2.0,
+    "following_bonus": 1.0,
+    "following_tolerance": 0.2,
+    "heading_weight": 0.2,
+    "linear_change_weight": 0.2,
+    "angular_change_weight": 0.3,
+    "obstacle_weight": 3.0,
+    "obstacle_margin": 0.5,
+    "boundary_weight": 2.0,
+    "boundary_margin": 0.5,
+    "physical_penalty": 100.0,
+    "target_loss_penalty": 250.0
+  },
+  "accounting": {
+    "successful_resets": {
+      "5": 220,
+      "6": 228,
+      "7": 219
+    },
+    "finished_episodes": {
+      "5": 219,
+      "6": 228,
+      "7": 219
+    },
+    "terminated_episodes": {
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "truncated_episodes": {
+      "5": 219,
+      "6": 228,
+      "7": 219
+    },
+    "interrupted_episodes": {
+      "5": 1,
+      "6": 0,
+      "7": 0
+    },
+    "transitions": {
+      "5": 32950,
+      "6": 34200,
+      "7": 32850
+    },
+    "current_world_id": null,
+    "total_transitions": 100000
+  },
+  "snapshots": {
+    "10000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_010000.zip",
+      "updates": 2250,
+      "sha256": "ba541bcf04b317b1f3d32a2b70dd3f7ad0b7d901f7fafc2ce2debe6a1a20fe2d"
+    },
+    "20000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_020000.zip",
+      "updates": 4750,
+      "sha256": "7225877c84546ab844b42a0cb2c35edc0a38482fc17b111a21a811e35083f508"
+    },
+    "30000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_030000.zip",
+      "updates": 7250,
+      "sha256": "7926d5706ada80db7e010d803fcb0d0b1c5ed6dc41f0366d4f468a82e039f1b2"
+    },
+    "40000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_040000.zip",
+      "updates": 9750,
+      "sha256": "1d057654dea7c561b4c21c266ac8010f24e104991c786c23f8b8f63774dfe8a8"
+    },
+    "50000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_050000.zip",
+      "updates": 12250,
+      "sha256": "a9af3b4b2568aea1f59f99b00a88faebe7a4cd6105dfe922fbfd271b2d171618"
+    },
+    "60000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_060000.zip",
+      "updates": 14750,
+      "sha256": "bda26c59d9c26bbf33a631c86c2454e03cc5568e4ec8b8b3bfc8df0c51e05f04"
+    },
+    "70000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_070000.zip",
+      "updates": 17250,
+      "sha256": "1a1c260716911285b28c08e1f440d9f36bd10820100fc15c23107962e230ef16"
+    },
+    "80000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_080000.zip",
+      "updates": 19750,
+      "sha256": "92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc"
+    },
+    "90000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_090000.zip",
+      "updates": 22250,
+      "sha256": "0352c83398ac0ba59d7d016edd29dcbedde40f94b858537a2ea540f4fcf062b9"
+    },
+    "100000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_100000.zip",
+      "updates": 24750,
+      "sha256": "4e3775ca90bcaf9b231851f9d1f0c6cbb02cc25f648b5724b45ae6bff655aead"
+    }
+  },
+  "replay": "D:\\MAJOR PROJECT\\checkpoints\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\final_replay.pkl",
+  "replay_sha256": "edd117c338aa3eaed59d4269ab69884939dc876d9ebd8bc7795e5ea06cc0aa14"
+}

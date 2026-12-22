@@ -1,0 +1,47 @@
+[
+  {
+    "file": "occlusion-0_hybrid_v5_Gazebo/episode.json",
+    "scenario": "occlusion-0",
+    "mode": "hybrid_v5",
+    "sim": "Gazebo",
+    "reason": "error",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "exception": "Traceback (most recent call last):\n  File \"/mnt/d/MAJOR PROJECT/lesson19e/main.py\", line 58, in episode\n    f,t,x,a = env.advance(policy,v,w,cmd)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/d/MAJOR PROJECT/lesson19e/backends.py\", line 203, in advance\n    self.wait(lambda:self.echo==sent,'missing or different command echo',1)\n  File \"/mnt/d/MAJOR PROJECT/lesson19e/backends.py\", line 105, in wait\n    raise TimeoutError(f'{reason}, clock={self.clock}, scans={len(self.scans)}, odom={[(n,len(m)) for n,m in self.odom.items()]}')\nTimeoutError: missing or different command echo, clock=0.1, scans=0, odom=[('follower', 0), ('target', 0)]\n",
+    "steps": 0,
+    "elapsed": 8.851854263000064,
+    "skipped": 150,
+    "events": []
+  }
+]

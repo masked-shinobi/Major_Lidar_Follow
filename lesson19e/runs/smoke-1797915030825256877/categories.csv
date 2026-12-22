@@ -1,0 +1,3 @@
+category,sim,mode,steps,skipped,elapsed,safe,following_pct,failed,mae_m,collision,follower_contact,target_contact,clearance_m,boundary,losses,unconfirmed,unstable,reacquire_s,stable_s,interventions,unresolved,delta_v,delta_w,inference_ms,controller_ms,rtf,cpu_pct,peak_rss_MiB,forward_error_m,lateral_m,yaw_error_rad
+occlusion,Gazebo,hybrid_v5,0.0,150.0,8.851854263000064,0.0,0.0,1.0,,,,,,,,,,,,,,,,,,,,,,,
+occlusion,IR,hybrid_v5,150.0,0.0,4.62250622900001,1.0,38.666666666666664,0.0,0.359747567114013,0.0,0.0,0.0,0.4545217857501437,0.0,1.0,0.0,0.0,2.2,4.4,27.0,0.0,0.018324130868551714,0.09070780680783642,1.2175631874997705,3.8628535000035904,8.994704479271828,86.34916300100961,401.80859375,1.7090495685323503e-16,1.7496064095486968e-16,9.530950247776949e-17
