@@ -1,0 +1,14 @@
+{
+  "step": 513,
+  "time_s": 51.300000000000004,
+  "following_pct": 48.732943469785575,
+  "mae": 0.2002770556177695,
+  "min_clearance": 0.24070640444602293,
+  "interventions": 65,
+  "unresolved_count": 0,
+  "collisions": 0,
+  "boundaries": 0,
+  "missed": 0,
+  "ended_utc": "2026-12-21T09:07:59.686+00:00",
+  "reason": "reset"
+}

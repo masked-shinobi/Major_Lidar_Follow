@@ -1,0 +1,1009 @@
+test,reference,metric,scope,interpretation,n,delta,sd_difference,low,high
+Historical V4,Classical V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,physical_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,target_contact,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,static_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,dynamic_collision,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,boundary_violation,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,target_lost,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,safe_completion,exploratory,descriptive,0,,,,
+Seed 1 V4,Classical V4,safe_completion,exploratory,descriptive,0,,,,
+Seed 2 V4,Classical V4,safe_completion,exploratory,descriptive,0,,,,
+Seed 3 V4,Classical V4,safe_completion,exploratory,descriptive,0,,,,
+New mean V4,Classical V4,safe_completion,exploratory,descriptive,0,,,,
+Historical V5,Classical V5,safe_completion,exploratory,descriptive,0,,,,
+Seed 1 V5,Classical V5,safe_completion,exploratory,descriptive,0,,,,
+Seed 2 V5,Classical V5,safe_completion,exploratory,descriptive,0,,,,
+Seed 3 V5,Classical V5,safe_completion,exploratory,descriptive,0,,,,
+New mean V5,Classical V5,safe_completion,exploratory,descriptive,0,,,,
+Classical V5,Classical V4,safe_completion,exploratory,descriptive,0,,,,
+Historical V5,Historical V4,safe_completion,exploratory,descriptive,0,,,,
+Seed 1 V5,Seed 1 V4,safe_completion,exploratory,descriptive,0,,,,
+Seed 2 V5,Seed 2 V4,safe_completion,exploratory,descriptive,0,,,,
+Seed 3 V5,Seed 3 V4,safe_completion,exploratory,descriptive,0,,,,
+New mean V5,New mean V4,safe_completion,exploratory,descriptive,0,,,,
+Historical V4,New mean V4,safe_completion,exploratory,descriptive,0,,,,
+Historical V5,New mean V5,safe_completion,exploratory,descriptive,0,,,,
+Historical V4,Classical V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,exposed,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,losses,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,recovered,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,never_reacquired,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,stable_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,horizon_censored,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,interventions,exploratory,descriptive,6,1.3333333333333333,3.265986323710904,1.3333333333333333,1.3333333333333333
+Seed 1 V4,Classical V4,interventions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,interventions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,interventions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,interventions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,interventions,exploratory,descriptive,6,1.3333333333333333,3.265986323710904,1.3333333333333333,1.3333333333333333
+Seed 1 V5,Classical V5,interventions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,interventions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,interventions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,interventions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,interventions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Historical V5,Historical V4,interventions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Seed 1 V5,Seed 1 V4,interventions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Seed 2 V5,Seed 2 V4,interventions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Seed 3 V5,Seed 3 V4,interventions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+New mean V5,New mean V4,interventions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Historical V4,New mean V4,interventions,exploratory,descriptive,6,1.3333333333333333,3.265986323710904,1.3333333333333333,1.3333333333333333
+Historical V5,New mean V5,interventions,exploratory,descriptive,6,1.3333333333333333,3.265986323710904,1.3333333333333333,1.3333333333333333
+Historical V4,Classical V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,unresolved,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,emergency_stops,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,avoidance,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Historical V5,Historical V4,avoidance,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Seed 1 V5,Seed 1 V4,avoidance,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Seed 2 V5,Seed 2 V4,avoidance,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Seed 3 V5,Seed 3 V4,avoidance,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+New mean V5,New mean V4,avoidance,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Historical V4,New mean V4,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,avoidance,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,stopped_ticks,exploratory,descriptive,6,-1.1666666666666667,2.786873995477131,-1.1666666666666667,-1.1666666666666667
+Seed 1 V4,Classical V4,stopped_ticks,exploratory,descriptive,6,-1.6666666666666667,2.065591117977289,-1.6666666666666667,-1.6666666666666667
+Seed 2 V4,Classical V4,stopped_ticks,exploratory,descriptive,6,-1.6666666666666667,2.065591117977289,-1.6666666666666667,-1.6666666666666667
+Seed 3 V4,Classical V4,stopped_ticks,exploratory,descriptive,6,-1.5,2.258317958127243,-1.5,-1.5
+New mean V4,Classical V4,stopped_ticks,exploratory,descriptive,6,-1.6111111111111114,2.1230655683250594,-1.6111111111111114,-1.6111111111111114
+Historical V5,Classical V5,stopped_ticks,exploratory,descriptive,6,-1.5,2.258317958127243,-1.5,-1.5
+Seed 1 V5,Classical V5,stopped_ticks,exploratory,descriptive,6,-1.6666666666666667,2.065591117977289,-1.6666666666666667,-1.6666666666666667
+Seed 2 V5,Classical V5,stopped_ticks,exploratory,descriptive,6,-1.6666666666666667,2.065591117977289,-1.6666666666666667,-1.6666666666666667
+Seed 3 V5,Classical V5,stopped_ticks,exploratory,descriptive,6,-1.6666666666666667,2.065591117977289,-1.6666666666666667,-1.6666666666666667
+New mean V5,Classical V5,stopped_ticks,exploratory,descriptive,6,-1.6666666666666667,2.065591117977289,-1.6666666666666667,-1.6666666666666667
+Classical V5,Classical V4,stopped_ticks,exploratory,descriptive,6,0.3333333333333333,0.816496580927726,0.3333333333333333,0.3333333333333333
+Historical V5,Historical V4,stopped_ticks,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,stopped_ticks,exploratory,descriptive,6,0.3333333333333333,0.816496580927726,0.3333333333333333,0.3333333333333333
+Seed 2 V5,Seed 2 V4,stopped_ticks,exploratory,descriptive,6,0.3333333333333333,0.816496580927726,0.3333333333333333,0.3333333333333333
+Seed 3 V5,Seed 3 V4,stopped_ticks,exploratory,descriptive,6,0.16666666666666666,0.408248290463863,0.16666666666666666,0.16666666666666666
+New mean V5,New mean V4,stopped_ticks,exploratory,descriptive,6,0.27777777777777785,0.6804138174397718,0.27777777777777785,0.27777777777777785
+Historical V4,New mean V4,stopped_ticks,exploratory,descriptive,6,0.4444444444444445,1.0886621079036347,0.4444444444444445,0.4444444444444445
+Historical V5,New mean V5,stopped_ticks,exploratory,descriptive,6,0.16666666666666666,0.408248290463863,0.16666666666666666,0.16666666666666666
+Historical V4,Classical V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,restart_alerts,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,restart_overrides,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,reserve_actions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Historical V5,Historical V4,reserve_actions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Seed 1 V5,Seed 1 V4,reserve_actions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Seed 2 V5,Seed 2 V4,reserve_actions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Seed 3 V5,Seed 3 V4,reserve_actions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+New mean V5,New mean V4,reserve_actions,exploratory,descriptive,6,0.8333333333333334,2.0412414523193148,0.8333333333333334,0.8333333333333334
+Historical V4,New mean V4,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,reserve_actions,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Seed 1 V4,Classical V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Seed 2 V4,Classical V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Seed 3 V4,Classical V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+New mean V4,Classical V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Historical V5,Classical V5,first_reacquired,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Classical V5,first_reacquired,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Classical V5,first_reacquired,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Classical V5,first_reacquired,exploratory,descriptive,1,0.0,,,
+New mean V5,Classical V5,first_reacquired,exploratory,descriptive,1,0.0,,,
+Classical V5,Classical V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Historical V5,Historical V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Seed 1 V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Seed 2 V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Seed 3 V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+New mean V5,New mean V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Historical V4,New mean V4,first_reacquired,exploratory,descriptive,1,0.0,,,
+Historical V5,New mean V5,first_reacquired,exploratory,descriptive,1,0.0,,,
+Historical V4,Classical V4,first_stable,exploratory,descriptive,1,0.0,,,
+Seed 1 V4,Classical V4,first_stable,exploratory,descriptive,1,0.0,,,
+Seed 2 V4,Classical V4,first_stable,exploratory,descriptive,1,0.0,,,
+Seed 3 V4,Classical V4,first_stable,exploratory,descriptive,1,0.0,,,
+New mean V4,Classical V4,first_stable,exploratory,descriptive,1,0.0,,,
+Historical V5,Classical V5,first_stable,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Classical V5,first_stable,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Classical V5,first_stable,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Classical V5,first_stable,exploratory,descriptive,1,0.0,,,
+New mean V5,Classical V5,first_stable,exploratory,descriptive,1,0.0,,,
+Classical V5,Classical V4,first_stable,exploratory,descriptive,1,0.0,,,
+Historical V5,Historical V4,first_stable,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Seed 1 V4,first_stable,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Seed 2 V4,first_stable,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Seed 3 V4,first_stable,exploratory,descriptive,1,0.0,,,
+New mean V5,New mean V4,first_stable,exploratory,descriptive,1,0.0,,,
+Historical V4,New mean V4,first_stable,exploratory,descriptive,1,0.0,,,
+Historical V5,New mean V5,first_stable,exploratory,descriptive,1,0.0,,,
+Historical V4,Classical V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V4,Classical V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V4,Classical V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V4,Classical V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+New mean V4,Classical V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Historical V5,Classical V5,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Classical V5,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Classical V5,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Classical V5,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+New mean V5,Classical V5,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Classical V5,Classical V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Historical V5,Historical V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Seed 1 V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Seed 2 V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Seed 3 V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+New mean V5,New mean V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Historical V4,New mean V4,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Historical V5,New mean V5,first_confirmation_s,exploratory,descriptive,1,0.0,,,
+Historical V4,Classical V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V4,Classical V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V4,Classical V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V4,Classical V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+New mean V4,Classical V4,confirmation_to_stable_s,exploratory,descriptive,1,5.551115123125783e-17,,,
+Historical V5,Classical V5,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Classical V5,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Classical V5,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Classical V5,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+New mean V5,Classical V5,confirmation_to_stable_s,exploratory,descriptive,1,5.551115123125783e-17,,,
+Classical V5,Classical V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Historical V5,Historical V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Seed 1 V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Seed 2 V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Seed 3 V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+New mean V5,New mean V4,confirmation_to_stable_s,exploratory,descriptive,1,0.0,,,
+Historical V4,New mean V4,confirmation_to_stable_s,exploratory,descriptive,1,-5.551115123125783e-17,,,
+Historical V5,New mean V5,confirmation_to_stable_s,exploratory,descriptive,1,-5.551115123125783e-17,,,
+Historical V4,Classical V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V4,Classical V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V4,Classical V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V4,Classical V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+New mean V4,Classical V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Historical V5,Classical V5,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Classical V5,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Classical V5,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Classical V5,first_visibility_s,exploratory,descriptive,1,0.0,,,
+New mean V5,Classical V5,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Classical V5,Classical V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Historical V5,Historical V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Seed 1 V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Seed 2 V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Seed 3 V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+New mean V5,New mean V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Historical V4,New mean V4,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Historical V5,New mean V5,first_visibility_s,exploratory,descriptive,1,0.0,,,
+Historical V4,Classical V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V4,Classical V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V4,Classical V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V4,Classical V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+New mean V4,Classical V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V5,Classical V5,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Classical V5,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Classical V5,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Classical V5,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+New mean V5,Classical V5,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Classical V5,Classical V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V5,Historical V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Seed 1 V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Seed 2 V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Seed 3 V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+New mean V5,New mean V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V4,New mean V4,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V5,New mean V5,confirmation_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V4,Classical V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V4,Classical V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V4,Classical V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V4,Classical V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+New mean V4,Classical V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V5,Classical V5,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Classical V5,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Classical V5,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Classical V5,stable_cost_s,exploratory,descriptive,1,0.0,,,
+New mean V5,Classical V5,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Classical V5,Classical V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V5,Historical V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Seed 1 V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Seed 2 V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Seed 3 V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+New mean V5,New mean V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V4,New mean V4,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V5,New mean V5,stable_cost_s,exploratory,descriptive,1,0.0,,,
+Historical V4,Classical V4,event_rate,exploratory,descriptive,1,0.0,,,
+Seed 1 V4,Classical V4,event_rate,exploratory,descriptive,1,0.0,,,
+Seed 2 V4,Classical V4,event_rate,exploratory,descriptive,1,0.0,,,
+Seed 3 V4,Classical V4,event_rate,exploratory,descriptive,1,0.0,,,
+New mean V4,Classical V4,event_rate,exploratory,descriptive,1,0.0,,,
+Historical V5,Classical V5,event_rate,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Classical V5,event_rate,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Classical V5,event_rate,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Classical V5,event_rate,exploratory,descriptive,1,0.0,,,
+New mean V5,Classical V5,event_rate,exploratory,descriptive,1,0.0,,,
+Classical V5,Classical V4,event_rate,exploratory,descriptive,1,0.0,,,
+Historical V5,Historical V4,event_rate,exploratory,descriptive,1,0.0,,,
+Seed 1 V5,Seed 1 V4,event_rate,exploratory,descriptive,1,0.0,,,
+Seed 2 V5,Seed 2 V4,event_rate,exploratory,descriptive,1,0.0,,,
+Seed 3 V5,Seed 3 V4,event_rate,exploratory,descriptive,1,0.0,,,
+New mean V5,New mean V4,event_rate,exploratory,descriptive,1,0.0,,,
+Historical V4,New mean V4,event_rate,exploratory,descriptive,1,0.0,,,
+Historical V5,New mean V5,event_rate,exploratory,descriptive,1,0.0,,,
+Historical V4,Classical V4,horizon_following_pct,exploratory,supported improvement,6,0.3333333333333333,0.816496580927726,0.3333333333333333,0.3333333333333333
+Seed 1 V4,Classical V4,horizon_following_pct,exploratory,supported improvement,6,0.1111111111111119,0.27216552697591057,0.1111111111111119,0.1111111111111119
+Seed 2 V4,Classical V4,horizon_following_pct,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,horizon_following_pct,exploratory,supported improvement,6,0.1111111111111119,0.27216552697591057,0.1111111111111119,0.1111111111111119
+New mean V4,Classical V4,horizon_following_pct,exploratory,supported improvement,6,0.074074074074075,0.18144368465060803,0.074074074074075,0.074074074074075
+Historical V5,Classical V5,horizon_following_pct,exploratory,supported improvement,6,0.3333333333333333,0.816496580927726,0.3333333333333333,0.3333333333333333
+Seed 1 V5,Classical V5,horizon_following_pct,exploratory,supported improvement,6,0.1111111111111119,0.27216552697591057,0.1111111111111119,0.1111111111111119
+Seed 2 V5,Classical V5,horizon_following_pct,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,horizon_following_pct,exploratory,supported improvement,6,0.1111111111111119,0.27216552697591057,0.1111111111111119,0.1111111111111119
+New mean V5,Classical V5,horizon_following_pct,primary,supported improvement,6,0.074074074074075,0.18144368465060803,0.074074074074075,0.074074074074075
+Classical V5,Classical V4,horizon_following_pct,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,horizon_following_pct,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,horizon_following_pct,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,horizon_following_pct,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,horizon_following_pct,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,horizon_following_pct,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,horizon_following_pct,exploratory,supported improvement,6,0.25925925925925836,0.6350528962771179,0.25925925925925836,0.25925925925925836
+Historical V5,New mean V5,horizon_following_pct,exploratory,supported improvement,6,0.25925925925925836,0.6350528962771179,0.25925925925925836,0.25925925925925836
+Historical V4,Classical V4,executed_pct,exploratory,descriptive,6,0.5882352941176485,1.440876319284226,0.5882352941176485,0.5882352941176485
+Seed 1 V4,Classical V4,executed_pct,exploratory,descriptive,6,0.19607843137255068,0.4802921064280783,0.19607843137255068,0.19607843137255068
+Seed 2 V4,Classical V4,executed_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,executed_pct,exploratory,descriptive,6,0.19607843137255068,0.4802921064280783,0.19607843137255068,0.19607843137255068
+New mean V4,Classical V4,executed_pct,exploratory,descriptive,6,0.1307189542483679,0.3201947376187208,0.1307189542483679,0.1307189542483679
+Historical V5,Classical V5,executed_pct,exploratory,descriptive,6,0.5882352941176485,1.440876319284226,0.5882352941176485,0.5882352941176485
+Seed 1 V5,Classical V5,executed_pct,exploratory,descriptive,6,0.19607843137255068,0.4802921064280783,0.19607843137255068,0.19607843137255068
+Seed 2 V5,Classical V5,executed_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,executed_pct,exploratory,descriptive,6,0.19607843137255068,0.4802921064280783,0.19607843137255068,0.19607843137255068
+New mean V5,Classical V5,executed_pct,exploratory,descriptive,6,0.1307189542483679,0.3201947376187208,0.1307189542483679,0.1307189542483679
+Classical V5,Classical V4,executed_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,executed_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,executed_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,executed_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,executed_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,executed_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,executed_pct,exploratory,descriptive,6,0.4575163398692806,1.1206815816655051,0.4575163398692806,0.4575163398692806
+Historical V5,New mean V5,executed_pct,exploratory,descriptive,6,0.4575163398692806,1.1206815816655051,0.4575163398692806,0.4575163398692806
+Historical V4,Classical V4,mae,exploratory,supported improvement,6,-0.0028178168307502007,0.019081665996911027,-0.0028178168307502007,-0.0028178168307502007
+Seed 1 V4,Classical V4,mae,exploratory,supported improvement,6,-0.0023712052788907867,0.005056303590090056,-0.0023712052788907867,-0.0023712052788907867
+Seed 2 V4,Classical V4,mae,exploratory,supported improvement,6,-9.137481088303256e-05,0.0011094529204444187,-9.137481088303256e-05,-9.137481088303256e-05
+Seed 3 V4,Classical V4,mae,exploratory,supported improvement,6,-0.00253884890454432,0.006406845314237867,-0.00253884890454432,-0.00253884890454432
+New mean V4,Classical V4,mae,exploratory,supported improvement,6,-0.0016671429981060248,0.0041082845333993276,-0.0016671429981060248,-0.0016671429981060248
+Historical V5,Classical V5,mae,exploratory,supported improvement,6,-0.0018690026406609588,0.017338698050632897,-0.0018690026406609588,-0.0018690026406609588
+Seed 1 V5,Classical V5,mae,exploratory,supported improvement,6,-0.002614891690139657,0.005605736919734496,-0.002614891690139657,-0.002614891690139657
+Seed 2 V5,Classical V5,mae,exploratory,supported improvement,6,-9.861581713242289e-05,0.0011184106359963595,-9.861581713242289e-05,-9.861581713242289e-05
+Seed 3 V5,Classical V5,mae,exploratory,supported improvement,6,-0.0028296277140993273,0.007069766424247955,-0.0028296277140993273,-0.0028296277140993273
+New mean V5,Classical V5,mae,exploratory,supported improvement,6,-0.0018477117404571142,0.004509998158397775,-0.0018477117404571142,-0.0018477117404571142
+Classical V5,Classical V4,mae,exploratory,demonstrated degradation,6,0.0004781865281085855,0.00117131299573908,0.0004781865281085855,0.0004781865281085855
+Historical V5,Historical V4,mae,exploratory,demonstrated degradation,6,0.0014270007181978277,0.003495423622169807,0.0014270007181978277,0.0014270007181978277
+Seed 1 V5,Seed 1 V4,mae,exploratory,demonstrated degradation,6,0.00023450011685971495,0.0005744056309293284,0.00023450011685971495,0.00023450011685971495
+Seed 2 V5,Seed 2 V4,mae,exploratory,demonstrated degradation,6,0.00047094552185919514,0.0011535762252037694,0.00047094552185919514,0.00047094552185919514
+Seed 3 V5,Seed 3 V4,mae,exploratory,demonstrated degradation,6,0.0001874077185535783,0.0004590532843153867,0.0001874077185535783,0.0001874077185535783
+New mean V5,New mean V4,mae,exploratory,demonstrated degradation,6,0.00029761778575749614,0.0007290117134828283,0.00029761778575749614,0.00029761778575749614
+Historical V4,New mean V4,mae,exploratory,supported improvement,6,-0.001150673832644176,0.015148718509933556,-0.001150673832644176,-0.001150673832644176
+Historical V5,New mean V5,mae,exploratory,supported improvement,6,-2.1290900203844536e-05,0.013250556714132108,-2.1290900203844536e-05,-2.1290900203844536e-05
+Historical V4,Classical V4,distance_sd_m,exploratory,descriptive,6,0.006582354702918906,0.011752090241492283,0.006582354702918906,0.006582354702918906
+Seed 1 V4,Classical V4,distance_sd_m,exploratory,descriptive,6,0.0007724218785138992,0.0008201085740924117,0.0007724218785138992,0.0007724218785138992
+Seed 2 V4,Classical V4,distance_sd_m,exploratory,descriptive,6,0.00032059430803687373,0.0006114416840853541,0.00032059430803687373,0.00032059430803687373
+Seed 3 V4,Classical V4,distance_sd_m,exploratory,descriptive,6,0.001214834629490886,0.0010830119450602948,0.001214834629490886,0.001214834629490886
+New mean V4,Classical V4,distance_sd_m,exploratory,descriptive,6,0.0007692836053472242,0.0007474942468322982,0.0007692836053472242,0.0007692836053472242
+Historical V5,Classical V5,distance_sd_m,exploratory,descriptive,6,0.006199117310865813,0.010897838697232246,0.006199117310865813,0.006199117310865813
+Seed 1 V5,Classical V5,distance_sd_m,exploratory,descriptive,6,0.0008868811061556862,0.0008775731338468561,0.0008868811061556862,0.0008868811061556862
+Seed 2 V5,Classical V5,distance_sd_m,exploratory,descriptive,6,0.00032552262152082213,0.0006180074721151454,0.00032552262152082213,0.00032552262152082213
+Seed 3 V5,Classical V5,distance_sd_m,exploratory,descriptive,6,0.001358391418247463,0.0013342688005039765,0.001358391418247463,0.001358391418247463
+New mean V5,Classical V5,distance_sd_m,exploratory,descriptive,6,0.000856931715307992,0.0008689708424379144,0.000856931715307992,0.000856931715307992
+Classical V5,Classical V4,distance_sd_m,exploratory,descriptive,6,-0.00024297069661284124,0.0005951542291500381,-0.00024297069661284124,-0.00024297069661284124
+Historical V5,Historical V4,distance_sd_m,exploratory,descriptive,6,-0.0006262080886659341,0.0015338902900350648,-0.0006262080886659341,-0.0006262080886659341
+Seed 1 V5,Seed 1 V4,distance_sd_m,exploratory,descriptive,6,-0.00012851146897105425,0.0003147875250745961,-0.00012851146897105425,-0.00012851146897105425
+Seed 2 V5,Seed 2 V4,distance_sd_m,exploratory,descriptive,6,-0.00023804238312889284,0.0005830823758218865,-0.00023804238312889284,-0.00023804238312889284
+Seed 3 V5,Seed 3 V4,distance_sd_m,exploratory,descriptive,6,-9.941390785626429e-05,0.00024351334758391136,-9.941390785626429e-05,-9.941390785626429e-05
+New mean V5,New mean V4,distance_sd_m,exploratory,descriptive,6,-0.00015532258665207355,0.0003804610828268055,-0.00015532258665207355,-0.00015532258665207355
+Historical V4,New mean V4,distance_sd_m,exploratory,descriptive,6,0.005813071097571682,0.011251452431388488,0.005813071097571682,0.005813071097571682
+Historical V5,New mean V5,distance_sd_m,exploratory,descriptive,6,0.005342185595557821,0.010191969965117197,0.005342185595557821,0.005342185595557821
+Historical V4,Classical V4,stable_following_pct,exploratory,descriptive,6,0.3333333333333333,0.816496580927726,0.3333333333333333,0.3333333333333333
+Seed 1 V4,Classical V4,stable_following_pct,exploratory,descriptive,6,0.11111111111111131,0.2721655269759092,0.11111111111111131,0.11111111111111131
+Seed 2 V4,Classical V4,stable_following_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,stable_following_pct,exploratory,descriptive,6,0.11111111111111131,0.2721655269759092,0.11111111111111131,0.11111111111111131
+New mean V4,Classical V4,stable_following_pct,exploratory,descriptive,6,0.0740740740740744,0.1814436846506066,0.0740740740740744,0.0740740740740744
+Historical V5,Classical V5,stable_following_pct,exploratory,descriptive,6,0.3333333333333333,0.816496580927726,0.3333333333333333,0.3333333333333333
+Seed 1 V5,Classical V5,stable_following_pct,exploratory,descriptive,6,0.11111111111111131,0.2721655269759092,0.11111111111111131,0.11111111111111131
+Seed 2 V5,Classical V5,stable_following_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,stable_following_pct,exploratory,descriptive,6,0.11111111111111131,0.2721655269759092,0.11111111111111131,0.11111111111111131
+New mean V5,Classical V5,stable_following_pct,exploratory,descriptive,6,0.0740740740740744,0.1814436846506066,0.0740740740740744,0.0740740740740744
+Classical V5,Classical V4,stable_following_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,stable_following_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,stable_following_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,stable_following_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,stable_following_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,stable_following_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,stable_following_pct,exploratory,descriptive,6,0.2592592592592589,0.6350528962771195,0.2592592592592589,0.2592592592592589
+Historical V5,New mean V5,stable_following_pct,exploratory,descriptive,6,0.2592592592592589,0.6350528962771195,0.2592592592592589,0.2592592592592589
+Historical V4,Classical V4,longest_run_s,exploratory,descriptive,6,0.04999999999999997,0.12247448713915884,0.04999999999999997,0.04999999999999997
+Seed 1 V4,Classical V4,longest_run_s,exploratory,descriptive,6,0.016666666666666607,0.04082482904638616,0.016666666666666607,0.016666666666666607
+Seed 2 V4,Classical V4,longest_run_s,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,longest_run_s,exploratory,descriptive,6,0.016666666666666607,0.04082482904638616,0.016666666666666607,0.016666666666666607
+New mean V4,Classical V4,longest_run_s,exploratory,descriptive,6,0.011111111111111072,0.02721655269759077,0.011111111111111072,0.011111111111111072
+Historical V5,Classical V5,longest_run_s,exploratory,descriptive,6,0.04999999999999997,0.12247448713915884,0.04999999999999997,0.04999999999999997
+Seed 1 V5,Classical V5,longest_run_s,exploratory,descriptive,6,0.016666666666666607,0.04082482904638616,0.016666666666666607,0.016666666666666607
+Seed 2 V5,Classical V5,longest_run_s,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,longest_run_s,exploratory,descriptive,6,0.016666666666666607,0.04082482904638616,0.016666666666666607,0.016666666666666607
+New mean V5,Classical V5,longest_run_s,exploratory,descriptive,6,0.011111111111111072,0.02721655269759077,0.011111111111111072,0.011111111111111072
+Classical V5,Classical V4,longest_run_s,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,longest_run_s,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,longest_run_s,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,longest_run_s,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,longest_run_s,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,longest_run_s,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,longest_run_s,exploratory,descriptive,6,0.038888888888888896,0.09525793444156806,0.038888888888888896,0.038888888888888896
+Historical V5,New mean V5,longest_run_s,exploratory,descriptive,6,0.038888888888888896,0.09525793444156806,0.038888888888888896,0.038888888888888896
+Historical V4,Classical V4,min_clearance,exploratory,demonstrated degradation,6,-0.013756893529492045,0.03369736959305104,-0.013756893529492045,-0.013756893529492045
+Seed 1 V4,Classical V4,min_clearance,exploratory,demonstrated degradation,6,-0.00195744803557385,0.004794748885169227,-0.00195744803557385,-0.00195744803557385
+Seed 2 V4,Classical V4,min_clearance,exploratory,demonstrated degradation,6,-0.0005327042230737211,0.001304853530356362,-0.0005327042230737211,-0.0005327042230737211
+Seed 3 V4,Classical V4,min_clearance,exploratory,demonstrated degradation,6,-0.0029075601958925557,0.007122038876363463,-0.0029075601958925557,-0.0029075601958925557
+New mean V4,Classical V4,min_clearance,exploratory,demonstrated degradation,6,-0.001799237484846709,0.004407213763963018,-0.001799237484846709,-0.001799237484846709
+Historical V5,Classical V5,min_clearance,exploratory,demonstrated degradation,6,-0.013756893529492045,0.03369736959305104,-0.013756893529492045,-0.013756893529492045
+Seed 1 V5,Classical V5,min_clearance,exploratory,demonstrated degradation,6,-0.00195744803557385,0.004794748885169227,-0.00195744803557385,-0.00195744803557385
+Seed 2 V5,Classical V5,min_clearance,exploratory,demonstrated degradation,6,-0.0005327042230737211,0.001304853530356362,-0.0005327042230737211,-0.0005327042230737211
+Seed 3 V5,Classical V5,min_clearance,exploratory,demonstrated degradation,6,-0.0029075601958925557,0.007122038876363463,-0.0029075601958925557,-0.0029075601958925557
+New mean V5,Classical V5,min_clearance,exploratory,demonstrated degradation,6,-0.001799237484846709,0.004407213763963018,-0.001799237484846709,-0.001799237484846709
+Classical V5,Classical V4,min_clearance,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,min_clearance,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,min_clearance,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,min_clearance,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,min_clearance,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,min_clearance,exploratory,inconclusive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,min_clearance,exploratory,demonstrated degradation,6,-0.011957656044645335,0.02929015582908802,-0.011957656044645335,-0.011957656044645335
+Historical V5,New mean V5,min_clearance,exploratory,demonstrated degradation,6,-0.011957656044645335,0.02929015582908802,-0.011957656044645335,-0.011957656044645335
+Historical V4,Classical V4,predicted_min_gap,exploratory,descriptive,6,-0.026550837583814157,0.07238997040018158,-0.026550837583814157,-0.026550837583814157
+Seed 1 V4,Classical V4,predicted_min_gap,exploratory,descriptive,6,-0.01005533849063911,0.006777213330995926,-0.01005533849063911,-0.01005533849063911
+Seed 2 V4,Classical V4,predicted_min_gap,exploratory,descriptive,6,-0.0025986510637890556,0.0020267973569128603,-0.0025986510637890556,-0.0025986510637890556
+Seed 3 V4,Classical V4,predicted_min_gap,exploratory,descriptive,6,-0.012369999726460468,0.008318471396935841,-0.012369999726460468,-0.012369999726460468
+New mean V4,Classical V4,predicted_min_gap,exploratory,descriptive,6,-0.008341329760296223,0.0052545846298434245,-0.008341329760296223,-0.008341329760296223
+Historical V5,Classical V5,predicted_min_gap,exploratory,descriptive,6,-0.026550837583814157,0.07238997040018158,-0.026550837583814157,-0.026550837583814157
+Seed 1 V5,Classical V5,predicted_min_gap,exploratory,descriptive,6,-0.01005533849063911,0.006777213330995926,-0.01005533849063911,-0.01005533849063911
+Seed 2 V5,Classical V5,predicted_min_gap,exploratory,descriptive,6,-0.0025986510637890556,0.0020267973569128603,-0.0025986510637890556,-0.0025986510637890556
+Seed 3 V5,Classical V5,predicted_min_gap,exploratory,descriptive,6,-0.012369999726460468,0.008318471396935841,-0.012369999726460468,-0.012369999726460468
+New mean V5,Classical V5,predicted_min_gap,exploratory,descriptive,6,-0.008341329760296223,0.0052545846298434245,-0.008341329760296223,-0.008341329760296223
+Classical V5,Classical V4,predicted_min_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,predicted_min_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,predicted_min_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,predicted_min_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,predicted_min_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,predicted_min_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,predicted_min_gap,exploratory,descriptive,6,-0.018209507823517934,0.0732512224970114,-0.018209507823517934,-0.018209507823517934
+Historical V5,New mean V5,predicted_min_gap,exploratory,descriptive,6,-0.018209507823517934,0.0732512224970114,-0.018209507823517934,-0.018209507823517934
+Historical V4,Classical V4,min_target_gap,exploratory,descriptive,6,-0.015903621120268618,0.033696817006602195,-0.015903621120268618,-0.015903621120268618
+Seed 1 V4,Classical V4,min_target_gap,exploratory,descriptive,6,-0.0034427193192499983,0.004795726330799943,-0.0034427193192499983,-0.0034427193192499983
+Seed 2 V4,Classical V4,min_target_gap,exploratory,descriptive,6,-0.0007354240526536252,0.0017140914755294854,-0.0007354240526536252,-0.0007354240526536252
+Seed 3 V4,Classical V4,min_target_gap,exploratory,descriptive,6,-0.004390042987702847,0.006807792137523831,-0.004390042987702847,-0.004390042987702847
+New mean V4,Classical V4,min_target_gap,exploratory,descriptive,6,-0.002856062119868811,0.0043314518776426635,-0.002856062119868811,-0.002856062119868811
+Historical V5,Classical V5,min_target_gap,exploratory,descriptive,6,-0.015903621120268618,0.033696817006602195,-0.015903621120268618,-0.015903621120268618
+Seed 1 V5,Classical V5,min_target_gap,exploratory,descriptive,6,-0.0034427193192499983,0.004795726330799943,-0.0034427193192499983,-0.0034427193192499983
+Seed 2 V5,Classical V5,min_target_gap,exploratory,descriptive,6,-0.0007354240526536252,0.0017140914755294854,-0.0007354240526536252,-0.0007354240526536252
+Seed 3 V5,Classical V5,min_target_gap,exploratory,descriptive,6,-0.004390042987702847,0.006807792137523831,-0.004390042987702847,-0.004390042987702847
+New mean V5,Classical V5,min_target_gap,exploratory,descriptive,6,-0.002856062119868811,0.0043314518776426635,-0.002856062119868811,-0.002856062119868811
+Classical V5,Classical V4,min_target_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,min_target_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,min_target_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,min_target_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,min_target_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,min_target_gap,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,min_target_gap,exploratory,descriptive,6,-0.013047559000399805,0.029553339065567442,-0.013047559000399805,-0.013047559000399805
+Historical V5,New mean V5,min_target_gap,exploratory,descriptive,6,-0.013047559000399805,0.029553339065567442,-0.013047559000399805,-0.013047559000399805
+Historical V4,Classical V4,mean_abs_residual_v,exploratory,descriptive,6,0.07436061112881254,0.015821128794426483,0.07436061112881254,0.07436061112881254
+Seed 1 V4,Classical V4,mean_abs_residual_v,exploratory,descriptive,6,0.01140400361470586,0.0034348264164154783,0.01140400361470586,0.01140400361470586
+Seed 2 V4,Classical V4,mean_abs_residual_v,exploratory,descriptive,6,0.004435193069580504,0.0013226138140584492,0.004435193069580504,0.004435193069580504
+Seed 3 V4,Classical V4,mean_abs_residual_v,exploratory,descriptive,6,0.01487076189186351,0.0019114068669405613,0.01487076189186351,0.01487076189186351
+New mean V4,Classical V4,mean_abs_residual_v,exploratory,descriptive,6,0.010236652858716624,0.0011490990169309967,0.010236652858716624,0.010236652858716624
+Historical V5,Classical V5,mean_abs_residual_v,exploratory,descriptive,6,0.0735496386372046,0.01598997224477319,0.0735496386372046,0.0735496386372046
+Seed 1 V5,Classical V5,mean_abs_residual_v,exploratory,descriptive,6,0.011392716781291015,0.0034288602206738734,0.011392716781291015,0.011392716781291015
+Seed 2 V5,Classical V5,mean_abs_residual_v,exploratory,descriptive,6,0.004446669277397222,0.0013036098889913936,0.004446669277397222,0.004446669277397222
+Seed 3 V5,Classical V5,mean_abs_residual_v,exploratory,descriptive,6,0.014810635976712493,0.0018845739983221563,0.014810635976712493,0.014810635976712493
+New mean V5,Classical V5,mean_abs_residual_v,exploratory,descriptive,6,0.010216674011800243,0.0011462751026142463,0.010216674011800243,0.010216674011800243
+Classical V5,Classical V4,mean_abs_residual_v,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,mean_abs_residual_v,exploratory,descriptive,6,-0.0008109724916079466,0.0019864687998729824,-0.0008109724916079466,-0.0008109724916079466
+Seed 1 V5,Seed 1 V4,mean_abs_residual_v,exploratory,descriptive,6,-1.128683341484448e-05,2.7646982678163982e-05,-1.128683341484448e-05,-1.128683341484448e-05
+Seed 2 V5,Seed 2 V4,mean_abs_residual_v,exploratory,descriptive,6,1.1476207816717675e-05,2.8110853333098075e-05,1.1476207816717675e-05,1.1476207816717675e-05
+Seed 3 V5,Seed 3 V4,mean_abs_residual_v,exploratory,descriptive,6,-6.012591515101659e-05,0.0001472778124378668,-6.012591515101659e-05,-6.012591515101659e-05
+New mean V5,New mean V4,mean_abs_residual_v,exploratory,descriptive,6,-1.9978846916381132e-05,4.893798059431091e-05,-1.9978846916381132e-05,-1.9978846916381132e-05
+Historical V4,New mean V4,mean_abs_residual_v,exploratory,descriptive,6,0.06412395827009593,0.016346791822005047,0.06412395827009593,0.06412395827009593
+Historical V5,New mean V5,mean_abs_residual_v,exploratory,descriptive,6,0.06333296462540437,0.016514024600091177,0.06333296462540437,0.06333296462540437
+Historical V4,Classical V4,mean_abs_residual_w,exploratory,descriptive,6,0.24171275900969025,0.05316516315054326,0.24171275900969025,0.24171275900969025
+Seed 1 V4,Classical V4,mean_abs_residual_w,exploratory,descriptive,6,0.004982253760032358,0.0017066623399120808,0.004982253760032358,0.004982253760032358
+Seed 2 V4,Classical V4,mean_abs_residual_w,exploratory,descriptive,6,0.03174222497744303,0.0034950644702247615,0.03174222497744303,0.03174222497744303
+Seed 3 V4,Classical V4,mean_abs_residual_w,exploratory,descriptive,6,0.014227598047513954,0.0071861100712205484,0.014227598047513954,0.014227598047513954
+New mean V4,Classical V4,mean_abs_residual_w,exploratory,descriptive,6,0.016984025594996448,0.0031407025377357795,0.016984025594996448,0.016984025594996448
+Historical V5,Classical V5,mean_abs_residual_w,exploratory,descriptive,6,0.2437077252212547,0.04853360481381499,0.2437077252212547,0.2437077252212547
+Seed 1 V5,Classical V5,mean_abs_residual_w,exploratory,descriptive,6,0.005246585992933307,0.0016006210711587406,0.005246585992933307,0.005246585992933307
+Seed 2 V5,Classical V5,mean_abs_residual_w,exploratory,descriptive,6,0.03187695279279176,0.003307710216481379,0.03187695279279176,0.03187695279279176
+Seed 3 V5,Classical V5,mean_abs_residual_w,exploratory,descriptive,6,0.014093820739984879,0.007042698739640387,0.014093820739984879,0.014093820739984879
+New mean V5,Classical V5,mean_abs_residual_w,exploratory,descriptive,6,0.01707245317523665,0.0031615933243720473,0.01707245317523665,0.01707245317523665
+Classical V5,Classical V4,mean_abs_residual_w,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,mean_abs_residual_w,exploratory,descriptive,6,0.001994966211564401,0.0048866492724260165,0.001994966211564401,0.001994966211564401
+Seed 1 V5,Seed 1 V4,mean_abs_residual_w,exploratory,descriptive,6,0.0002643322329009499,0.0006474790931778509,0.0002643322329009499,0.0002643322329009499
+Seed 2 V5,Seed 2 V4,mean_abs_residual_w,exploratory,descriptive,6,0.00013472781534872776,0.0003300144017642947,0.00013472781534872776,0.00013472781534872776
+Seed 3 V5,Seed 3 V4,mean_abs_residual_w,exploratory,descriptive,6,-0.00013377730752907555,0.00032768614260962137,-0.00013377730752907555,-0.00013377730752907555
+New mean V5,New mean V4,mean_abs_residual_w,exploratory,descriptive,6,8.842758024020052e-05,0.0002166024507775076,8.842758024020052e-05,8.842758024020052e-05
+Historical V4,New mean V4,mean_abs_residual_w,exploratory,descriptive,6,0.22472873341469382,0.05340173743540054,0.22472873341469382,0.22472873341469382
+Historical V5,New mean V5,mean_abs_residual_w,exploratory,descriptive,6,0.22663527204601805,0.048977152142453725,0.22663527204601805,0.22663527204601805
+Historical V4,Classical V4,clip_delta_v,exploratory,descriptive,6,0.06325055885548686,0.01944610242733708,0.06325055885548686,0.06325055885548686
+Seed 1 V4,Classical V4,clip_delta_v,exploratory,descriptive,6,0.010799287510853189,0.002785547527789519,0.010799287510853189,0.010799287510853189
+Seed 2 V4,Classical V4,clip_delta_v,exploratory,descriptive,6,0.004432860624556447,0.0013265156361864604,0.004432860624556447,0.004432860624556447
+Seed 3 V4,Classical V4,clip_delta_v,exploratory,descriptive,6,0.014515397326619016,0.002015372955351242,0.014515397326619016,0.014515397326619016
+New mean V4,Classical V4,clip_delta_v,exploratory,descriptive,6,0.009915848487342884,0.0010242303562163781,0.009915848487342884,0.009915848487342884
+Historical V5,Classical V5,clip_delta_v,exploratory,descriptive,6,0.06243958642669754,0.01951693173237562,0.06243958642669754,0.06243958642669754
+Seed 1 V5,Classical V5,clip_delta_v,exploratory,descriptive,6,0.010788000681821038,0.0027822235919330376,0.010788000681821038,0.010788000681821038
+Seed 2 V5,Classical V5,clip_delta_v,exploratory,descriptive,6,0.00444433683273839,0.0013074455903241877,0.00444433683273839,0.00444433683273839
+Seed 3 V5,Classical V5,clip_delta_v,exploratory,descriptive,6,0.014455271410007102,0.002021022098884651,0.014455271410007102,0.014455271410007102
+New mean V5,Classical V5,clip_delta_v,exploratory,descriptive,6,0.009895869641522176,0.0010343122892214794,0.009895869641522176,0.009895869641522176
+Classical V5,Classical V4,clip_delta_v,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,clip_delta_v,exploratory,descriptive,6,-0.0008109724287893236,0.0019864686459994097,-0.0008109724287893236,-0.0008109724287893236
+Seed 1 V5,Seed 1 V4,clip_delta_v,exploratory,descriptive,6,-1.128682903215033e-05,2.7646971942799616e-05,-1.128682903215033e-05,-1.128682903215033e-05
+Seed 2 V5,Seed 2 V4,clip_delta_v,exploratory,descriptive,6,1.1476208181942235e-05,2.811085422771189e-05,1.1476208181942235e-05,1.1476208181942235e-05
+Seed 3 V5,Seed 3 V4,clip_delta_v,exploratory,descriptive,6,-6.012591661191483e-05,0.00014727781601632208,-6.012591661191483e-05,-6.012591661191483e-05
+New mean V5,New mean V4,clip_delta_v,exploratory,descriptive,6,-1.997884582070752e-05,4.893797791046964e-05,-1.997884582070752e-05,-1.997884582070752e-05
+Historical V4,New mean V4,clip_delta_v,exploratory,descriptive,6,0.053334710368143974,0.020221041149607568,0.053334710368143974,0.053334710368143974
+Historical V5,New mean V5,clip_delta_v,exploratory,descriptive,6,0.05254371678517536,0.02026722860886324,0.05254371678517536,0.05254371678517536
+Historical V4,Classical V4,clip_delta_w,exploratory,descriptive,6,0.06067439805058872,0.09959324174389712,0.06067439805058872,0.06067439805058872
+Seed 1 V4,Classical V4,clip_delta_w,exploratory,descriptive,6,0.0025232825559728302,0.0021345450950558567,0.0025232825559728302,0.0025232825559728302
+Seed 2 V4,Classical V4,clip_delta_w,exploratory,descriptive,6,0.015446410459630628,0.017266299770070576,0.015446410459630628,0.015446410459630628
+Seed 3 V4,Classical V4,clip_delta_w,exploratory,descriptive,6,0.009980004955740529,0.006786595492732197,0.009980004955740529,0.009980004955740529
+New mean V4,Classical V4,clip_delta_w,exploratory,descriptive,6,0.009316565990447995,0.005328416476841701,0.009316565990447995,0.009316565990447995
+Historical V5,Classical V5,clip_delta_w,exploratory,descriptive,6,0.05886844182715697,0.09817332605908184,0.05886844182715697,0.05886844182715697
+Seed 1 V5,Classical V5,clip_delta_w,exploratory,descriptive,6,0.0027876147803138304,0.00236261647069491,0.0027876147803138304,0.0027876147803138304
+Seed 2 V5,Classical V5,clip_delta_w,exploratory,descriptive,6,0.01558113827424891,0.017381593060898783,0.01558113827424891,0.01558113827424891
+Seed 3 V5,Classical V5,clip_delta_w,exploratory,descriptive,6,0.00984622765989864,0.006543488750788981,0.00984622765989864,0.00984622765989864
+New mean V5,Classical V5,clip_delta_w,exploratory,descriptive,6,0.009404993571487125,0.005485834364483775,0.009404993571487125,0.009404993571487125
+Classical V5,Classical V4,clip_delta_w,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,clip_delta_w,exploratory,descriptive,6,-0.0018059562234317567,0.004423671245211533,-0.0018059562234317567,-0.0018059562234317567
+Seed 1 V5,Seed 1 V4,clip_delta_w,exploratory,descriptive,6,0.0002643322243410002,0.0006474790722103419,0.0002643322243410002,0.0002643322243410002
+Seed 2 V5,Seed 2 V4,clip_delta_w,exploratory,descriptive,6,0.0001347278146182785,0.0003300143999750667,0.0001347278146182785,0.0001347278146182785
+Seed 3 V5,Seed 3 V4,clip_delta_w,exploratory,descriptive,6,-0.0001337772958418896,0.0003276861139819793,-0.0001337772958418896,-0.0001337772958418896
+New mean V5,New mean V4,clip_delta_w,exploratory,descriptive,6,8.842758103912972e-05,0.0002166024527344765,8.842758103912972e-05,8.842758103912972e-05
+Historical V4,New mean V4,clip_delta_w,exploratory,descriptive,6,0.05135783206014072,0.09644779354057906,0.05135783206014072,0.05135783206014072
+Historical V5,New mean V5,clip_delta_w,exploratory,descriptive,6,0.04946344825566984,0.09510039337128373,0.04946344825566984,0.04946344825566984
+Historical V4,Classical V4,smooth_v,exploratory,descriptive,6,0.016913747493835053,0.01212484378259984,0.016913747493835053,0.016913747493835053
+Seed 1 V4,Classical V4,smooth_v,exploratory,descriptive,6,0.002125461723874596,0.0013941828234865236,0.002125461723874596,0.002125461723874596
+Seed 2 V4,Classical V4,smooth_v,exploratory,descriptive,6,0.0008027080490308624,0.0008138841381215864,0.0008027080490308624,0.0008027080490308624
+Seed 3 V4,Classical V4,smooth_v,exploratory,descriptive,6,0.0022955366004915783,0.0014104803781151,0.0022955366004915783,0.0022955366004915783
+New mean V4,Classical V4,smooth_v,exploratory,descriptive,6,0.0017412354577990158,0.0010982804154245909,0.0017412354577990158,0.0017412354577990158
+Historical V5,Classical V5,smooth_v,exploratory,descriptive,6,0.017098186178242453,0.01195790870500371,0.017098186178242453,0.017098186178242453
+Seed 1 V5,Classical V5,smooth_v,exploratory,descriptive,6,0.0021096313963918103,0.0014227743077296182,0.0021096313963918103,0.0021096313963918103
+Seed 2 V5,Classical V5,smooth_v,exploratory,descriptive,6,0.0008029424530618298,0.0008136205078730029,0.0008029424530618298,0.0008029424530618298
+Seed 3 V5,Classical V5,smooth_v,exploratory,descriptive,6,0.002279882001526213,0.0014407007073996806,0.002279882001526213,0.002279882001526213
+New mean V5,Classical V5,smooth_v,exploratory,descriptive,6,0.0017308186169932877,0.0011177447660892755,0.0017308186169932877,0.0017308186169932877
+Classical V5,Classical V4,smooth_v,exploratory,descriptive,6,1.6752323683571352e-05,4.103464503069173e-05,1.6752323683571352e-05,1.6752323683571352e-05
+Historical V5,Historical V4,smooth_v,exploratory,descriptive,6,0.00020119100809097394,0.000492815310659048,0.00020119100809097394,0.00020119100809097394
+Seed 1 V5,Seed 1 V4,smooth_v,exploratory,descriptive,6,9.21996200785429e-07,2.258420236708968e-06,9.21996200785429e-07,9.21996200785429e-07
+Seed 2 V5,Seed 2 V4,smooth_v,exploratory,descriptive,6,1.69867277145386e-05,4.160881530021303e-05,1.69867277145386e-05,1.69867277145386e-05
+Seed 3 V5,Seed 3 V4,smooth_v,exploratory,descriptive,6,1.0977247182064147e-06,2.688865437646167e-06,1.0977247182064147e-06,1.0977247182064147e-06
+New mean V5,New mean V4,smooth_v,exploratory,descriptive,6,6.3354828778432876e-06,1.551870032485558e-05,6.3354828778432876e-06,6.3354828778432876e-06
+Historical V4,New mean V4,smooth_v,exploratory,descriptive,6,0.015172512036036036,0.01141838862847725,0.015172512036036036,0.015172512036036036
+Historical V5,New mean V5,smooth_v,exploratory,descriptive,6,0.015367367561249167,0.011266726740890562,0.015367367561249167,0.015367367561249167
+Historical V4,Classical V4,smooth_w,exploratory,descriptive,6,0.008499548742399965,0.03128156933362845,0.008499548742399965,0.008499548742399965
+Seed 1 V4,Classical V4,smooth_w,exploratory,descriptive,6,0.0013186143402944075,0.00154425529680332,0.0013186143402944075,0.0013186143402944075
+Seed 2 V4,Classical V4,smooth_w,exploratory,descriptive,6,-0.0015823888785984005,0.0024868047115435468,-0.0015823888785984005,-0.0015823888785984005
+Seed 3 V4,Classical V4,smooth_w,exploratory,descriptive,6,-0.00046774771901041703,0.0013954231650783165,-0.00046774771901041703,-0.00046774771901041703
+New mean V4,Classical V4,smooth_w,exploratory,descriptive,6,-0.00024384075243813705,0.0011301350001401713,-0.00024384075243813705,-0.00024384075243813705
+Historical V5,Classical V5,smooth_w,exploratory,descriptive,6,0.00455825672457542,0.022058071322027233,0.00455825672457542,0.00455825672457542
+Seed 1 V5,Classical V5,smooth_w,exploratory,descriptive,6,0.0018577120080675834,0.0015744964564666447,0.0018577120080675834,0.0018577120080675834
+Seed 2 V5,Classical V5,smooth_w,exploratory,descriptive,6,-0.001715210386935416,0.0024563011027353664,-0.001715210386935416,-0.001715210386935416
+Seed 3 V5,Classical V5,smooth_w,exploratory,descriptive,6,-2.0320546986229055e-05,0.002051217262696754,-2.0320546986229055e-05,-2.0320546986229055e-05
+New mean V5,Classical V5,smooth_w,exploratory,descriptive,6,4.072702471531279e-05,0.0013713754829359633,4.072702471531279e-05,4.072702471531279e-05
+Classical V5,Classical V4,smooth_w,exploratory,descriptive,6,0.01111732070976894,0.02723176304581002,0.01111732070976894,0.01111732070976894
+Historical V5,Historical V4,smooth_w,exploratory,descriptive,6,0.007176028691944394,0.01757760867483558,0.007176028691944394,0.007176028691944394
+Seed 1 V5,Seed 1 V4,smooth_w,exploratory,descriptive,6,0.011656418377542116,0.028552277253378743,0.011656418377542116,0.011656418377542116
+Seed 2 V5,Seed 2 V4,smooth_w,exploratory,descriptive,6,0.010984499201431927,0.026906418123517514,0.010984499201431927,0.010984499201431927
+Seed 3 V5,Seed 3 V4,smooth_w,exploratory,descriptive,6,0.01156474788179313,0.028327731314325755,0.01156474788179313,0.01156474788179313
+New mean V5,New mean V4,smooth_w,exploratory,descriptive,6,0.01140188848692239,0.027928808897074005,0.01140188848692239,0.01140188848692239
+Historical V4,New mean V4,smooth_w,exploratory,descriptive,6,0.008743389494838104,0.031063196570406276,0.008743389494838104,0.008743389494838104
+Historical V5,New mean V5,smooth_w,exploratory,descriptive,6,0.004517529699860107,0.021127801792922198,0.004517529699860107,0.004517529699860107
+Historical V4,Classical V4,intervention_pct,exploratory,descriptive,6,1.5686274509803921,3.8423368514245935,1.5686274509803921,1.5686274509803921
+Seed 1 V4,Classical V4,intervention_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,intervention_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,intervention_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,intervention_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,intervention_pct,exploratory,descriptive,6,1.5686274509803921,3.8423368514245935,1.5686274509803921,1.5686274509803921
+Seed 1 V5,Classical V5,intervention_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,intervention_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,intervention_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,intervention_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,intervention_pct,exploratory,descriptive,6,0.9803921568627452,2.401460532140371,0.9803921568627452,0.9803921568627452
+Historical V5,Historical V4,intervention_pct,exploratory,descriptive,6,0.9803921568627452,2.401460532140371,0.9803921568627452,0.9803921568627452
+Seed 1 V5,Seed 1 V4,intervention_pct,exploratory,descriptive,6,0.9803921568627452,2.401460532140371,0.9803921568627452,0.9803921568627452
+Seed 2 V5,Seed 2 V4,intervention_pct,exploratory,descriptive,6,0.9803921568627452,2.401460532140371,0.9803921568627452,0.9803921568627452
+Seed 3 V5,Seed 3 V4,intervention_pct,exploratory,descriptive,6,0.9803921568627452,2.401460532140371,0.9803921568627452,0.9803921568627452
+New mean V5,New mean V4,intervention_pct,exploratory,descriptive,6,0.9803921568627452,2.401460532140371,0.9803921568627452,0.9803921568627452
+Historical V4,New mean V4,intervention_pct,exploratory,descriptive,6,1.5686274509803921,3.8423368514245935,1.5686274509803921,1.5686274509803921
+Historical V5,New mean V5,intervention_pct,exploratory,descriptive,6,1.5686274509803921,3.8423368514245935,1.5686274509803921,1.5686274509803921
+Historical V4,Classical V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,unresolved_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V4,Classical V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V4,Classical V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V4,Classical V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V4,Classical V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Classical V5,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Classical V5,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Classical V5,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Classical V5,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,Classical V5,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Classical V5,Classical V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 1 V5,Seed 1 V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 2 V5,Seed 2 V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Seed 3 V5,Seed 3 V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+New mean V5,New mean V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,New mean V4,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,New mean V5,emergency_pct,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V4,Classical V4,inference_us,exploratory,descriptive,6,1568.976078388183,410.7902327249642,1568.976078388183,1568.976078388183
+Seed 1 V4,Classical V4,inference_us,exploratory,descriptive,6,1316.8272545918428,101.53749388761923,1316.8272545918428,1316.8272545918428
+Seed 2 V4,Classical V4,inference_us,exploratory,descriptive,6,1407.6674506855745,214.89515242706537,1407.6674506855745,1407.6674506855745
+Seed 3 V4,Classical V4,inference_us,exploratory,descriptive,6,1609.0480390238215,779.0102602888182,1609.0480390238215,1609.0480390238215
+New mean V4,Classical V4,inference_us,exploratory,descriptive,6,1444.514248100413,314.92757184117744,1444.514248100413,1444.514248100413
+Historical V5,Classical V5,inference_us,exploratory,descriptive,6,1352.368627689715,215.59856266866691,1352.368627689715,1352.368627689715
+Seed 1 V5,Classical V5,inference_us,exploratory,descriptive,6,1437.0568631991273,227.85642830661163,1437.0568631991273,1437.0568631991273
+Seed 2 V5,Classical V5,inference_us,exploratory,descriptive,6,1386.0311760200764,150.85618140539324,1386.0311760200764,1386.0311760200764
+Seed 3 V5,Classical V5,inference_us,exploratory,descriptive,6,1285.075685775476,201.04558198628033,1285.075685775476,1285.075685775476
+New mean V5,Classical V5,inference_us,exploratory,descriptive,6,1369.3879083315599,110.03542870345888,1369.3879083315599,1369.3879083315599
+Classical V5,Classical V4,inference_us,exploratory,descriptive,6,0.0,0.0,0.0,0.0
+Historical V5,Historical V4,inference_us,exploratory,descriptive,6,-216.60745069846814,403.6992070363058,-216.60745069846814,-216.60745069846814
+Seed 1 V5,Seed 1 V4,inference_us,exploratory,descriptive,6,120.22960860728442,138.88993936448097,120.22960860728442,120.22960860728442
+Seed 2 V5,Seed 2 V4,inference_us,exploratory,descriptive,6,-21.636274665498224,207.94543698744837,-21.636274665498224,-21.636274665498224
+Seed 3 V5,Seed 3 V4,inference_us,exploratory,descriptive,6,-323.97235324834566,705.0914815761503,-323.97235324834566,-323.97235324834566
+New mean V5,New mean V4,inference_us,exploratory,descriptive,6,-75.12633976885313,249.26095761480562,-75.12633976885313,-75.12633976885313
+Historical V4,New mean V4,inference_us,exploratory,descriptive,6,124.46183028777004,467.14619717409556,124.46183028777004,124.46183028777004
+Historical V5,New mean V5,inference_us,exploratory,descriptive,6,-17.019280641844983,179.8203527178102,-17.019280641844983,-17.019280641844983
+Historical V4,Classical V4,inference_active_us,exploratory,descriptive,0,,,,
+Seed 1 V4,Classical V4,inference_active_us,exploratory,descriptive,0,,,,
+Seed 2 V4,Classical V4,inference_active_us,exploratory,descriptive,0,,,,
+Seed 3 V4,Classical V4,inference_active_us,exploratory,descriptive,0,,,,
+New mean V4,Classical V4,inference_active_us,exploratory,descriptive,0,,,,
+Historical V5,Classical V5,inference_active_us,exploratory,descriptive,0,,,,
+Seed 1 V5,Classical V5,inference_active_us,exploratory,descriptive,0,,,,
+Seed 2 V5,Classical V5,inference_active_us,exploratory,descriptive,0,,,,
+Seed 3 V5,Classical V5,inference_active_us,exploratory,descriptive,0,,,,
+New mean V5,Classical V5,inference_active_us,exploratory,descriptive,0,,,,
+Classical V5,Classical V4,inference_active_us,exploratory,descriptive,0,,,,
+Historical V5,Historical V4,inference_active_us,exploratory,descriptive,6,-216.35923048572886,403.8716936915487,-216.35923048572886,-216.35923048572886
+Seed 1 V5,Seed 1 V4,inference_active_us,exploratory,descriptive,6,120.58884692053725,138.59378887646696,120.58884692053725,120.58884692053725
+Seed 2 V5,Seed 2 V4,inference_active_us,exploratory,descriptive,6,-22.138504430345204,207.9836813857548,-22.138504430345204,-22.138504430345204
+Seed 3 V5,Seed 3 V4,inference_active_us,exploratory,descriptive,6,-322.3954703975728,706.2534831492479,-322.3954703975728,-322.3954703975728
+New mean V5,New mean V4,inference_active_us,exploratory,descriptive,6,-74.64837596912692,249.50998063082469,-74.64837596912692,-74.64837596912692
+Historical V4,New mean V4,inference_active_us,exploratory,descriptive,6,123.84136774242381,467.41308126508693,123.84136774242381,123.84136774242381
+Historical V5,New mean V5,inference_active_us,exploratory,descriptive,6,-17.869486774178124,180.05819926578314,-17.869486774178124,-17.869486774178124
+Historical V4,Classical V4,filter_us,exploratory,descriptive,6,164.5733333333335,469.66268502688905,164.5733333333335,164.5733333333335
+Seed 1 V4,Classical V4,filter_us,exploratory,descriptive,6,31.575686274509774,382.80004143908747,31.575686274509774,31.575686274509774
+Seed 2 V4,Classical V4,filter_us,exploratory,descriptive,6,250.77490196078432,341.33100034759957,250.77490196078432,250.77490196078432
+Seed 3 V4,Classical V4,filter_us,exploratory,descriptive,6,13.326666666666634,308.2878542315067,13.326666666666634,13.326666666666634
+New mean V4,Classical V4,filter_us,exploratory,descriptive,6,98.55908496732032,298.81023799349595,98.55908496732032,98.55908496732032
+Historical V5,Classical V5,filter_us,exploratory,descriptive,6,10.103529411764612,170.07709639879903,10.103529411764612,10.103529411764612
+Seed 1 V5,Classical V5,filter_us,exploratory,descriptive,6,122.77431372549029,129.32529217579705,122.77431372549029,122.77431372549029
+Seed 2 V5,Classical V5,filter_us,exploratory,descriptive,6,110.75294117647054,220.47663315462097,110.75294117647054,110.75294117647054
+Seed 3 V5,Classical V5,filter_us,exploratory,descriptive,6,-158.55647058823524,294.64642084555095,-158.55647058823524,-158.55647058823524
+New mean V5,Classical V5,filter_us,exploratory,descriptive,6,24.99026143790847,173.7046413914523,24.99026143790847,24.99026143790847
+Classical V5,Classical V4,filter_us,exploratory,descriptive,6,187.14529411764707,257.9379163764737,187.14529411764707,187.14529411764707
+Historical V5,Historical V4,filter_us,exploratory,descriptive,6,32.675490196078194,311.3001802605731,32.675490196078194,32.675490196078194
+Seed 1 V5,Seed 1 V4,filter_us,exploratory,descriptive,6,278.3439215686276,151.81156935851666,278.3439215686276,278.3439215686276
+Seed 2 V5,Seed 2 V4,filter_us,exploratory,descriptive,6,47.1233333333333,363.92053977024534,47.1233333333333,47.1233333333333
+Seed 3 V5,Seed 3 V4,filter_us,exploratory,descriptive,6,15.2621568627452,378.58393554639196,15.2621568627452,15.2621568627452
+New mean V5,New mean V4,filter_us,exploratory,descriptive,6,113.57647058823522,222.57689952536012,113.57647058823522,113.57647058823522
+Historical V4,New mean V4,filter_us,exploratory,descriptive,6,66.01424836601318,247.00833859556772,66.01424836601318,66.01424836601318
+Historical V5,New mean V5,filter_us,exploratory,descriptive,6,-14.886732026143855,244.4944250270478,-14.886732026143855,-14.886732026143855
+Historical V4,Classical V4,sensor_us,exploratory,descriptive,6,8.172549019607835,22.669705183408382,8.172549019607835,8.172549019607835
+Seed 1 V4,Classical V4,sensor_us,exploratory,descriptive,6,8.626470588235287,38.38415232924393,8.626470588235287,8.626470588235287
+Seed 2 V4,Classical V4,sensor_us,exploratory,descriptive,6,2.133529411764696,8.162687383988178,2.133529411764696,2.133529411764696
+Seed 3 V4,Classical V4,sensor_us,exploratory,descriptive,6,-4.821960784313728,25.89103927679916,-4.821960784313728,-4.821960784313728
+New mean V4,Classical V4,sensor_us,exploratory,descriptive,6,1.9793464052287437,19.904839952722785,1.9793464052287437,1.9793464052287437
+Historical V5,Classical V5,sensor_us,exploratory,descriptive,6,-17.230784313725476,23.695342832003558,-17.230784313725476,-17.230784313725476
+Seed 1 V5,Classical V5,sensor_us,exploratory,descriptive,6,-24.77294117647057,23.312336701655404,-24.77294117647057,-24.77294117647057
+Seed 2 V5,Classical V5,sensor_us,exploratory,descriptive,6,-7.0241176470588185,49.668795914663114,-7.0241176470588185,-7.0241176470588185
+Seed 3 V5,Classical V5,sensor_us,exploratory,descriptive,6,-31.32666666666665,30.707663321501144,-31.32666666666665,-31.32666666666665
+New mean V5,Classical V5,sensor_us,exploratory,descriptive,6,-21.041241830065346,31.904175805496273,-21.041241830065346,-21.041241830065346
+Classical V5,Classical V4,sensor_us,exploratory,descriptive,6,29.267843137254886,26.412306795607282,29.267843137254886,29.267843137254886
+Historical V5,Historical V4,sensor_us,exploratory,descriptive,6,3.8645098039215733,35.71785158754637,3.8645098039215733,3.8645098039215733
+Seed 1 V5,Seed 1 V4,sensor_us,exploratory,descriptive,6,-4.131568627450974,37.45742748223751,-4.131568627450974,-4.131568627450974
+Seed 2 V5,Seed 2 V4,sensor_us,exploratory,descriptive,6,20.110196078431372,35.58533541645024,20.110196078431372,20.110196078431372
+Seed 3 V5,Seed 3 V4,sensor_us,exploratory,descriptive,6,2.7631372549019653,21.9368885722356,2.7631372549019653,2.7631372549019653
+New mean V5,New mean V4,sensor_us,exploratory,descriptive,6,6.247254901960797,19.940890192866707,6.247254901960797,6.247254901960797
+Historical V4,New mean V4,sensor_us,exploratory,descriptive,6,6.193202614379092,26.14157889322353,6.193202614379092,6.193202614379092
+Historical V5,New mean V5,sensor_us,exploratory,descriptive,6,3.8104575163398686,34.50624979975156,3.8104575163398686,3.8104575163398686
+Historical V4,Classical V4,control_us,exploratory,descriptive,6,1828.1286274509803,851.6343703475014,1828.1286274509803,1828.1286274509803
+Seed 1 V4,Classical V4,control_us,exploratory,descriptive,6,1400.5443137254904,547.2838965600965,1400.5443137254904,1400.5443137254904
+Seed 2 V4,Classical V4,control_us,exploratory,descriptive,6,1800.3723529411766,392.1461483895354,1800.3723529411766,1800.3723529411766
+Seed 3 V4,Classical V4,control_us,exploratory,descriptive,6,1695.7096078431375,579.0634063897888,1695.7096078431375,1695.7096078431375
+New mean V4,Classical V4,control_us,exploratory,descriptive,6,1632.2087581699345,256.7218543940136,1632.2087581699345,1632.2087581699345
+Historical V5,Classical V5,control_us,exploratory,descriptive,6,1309.2776470588235,259.67796335922407,1309.2776470588235,1309.2776470588235
+Seed 1 V5,Classical V5,control_us,exploratory,descriptive,6,1545.2829411764703,332.149118552846,1545.2829411764703,1545.2829411764703
+Seed 2 V5,Classical V5,control_us,exploratory,descriptive,6,1451.1209803921568,375.2928166095216,1451.1209803921568,1451.1209803921568
+Seed 3 V5,Classical V5,control_us,exploratory,descriptive,6,1086.4249019607844,537.1052926837352,1086.4249019607844,1086.4249019607844
+New mean V5,Classical V5,control_us,exploratory,descriptive,6,1360.9429411764704,244.91316028581264,1360.9429411764704,1360.9429411764704
+Classical V5,Classical V4,control_us,exploratory,descriptive,6,283.0515686274512,258.15992993525384,283.0515686274512,283.0515686274512
+Historical V5,Historical V4,control_us,exploratory,descriptive,6,-235.7994117647057,805.6681653748934,-235.7994117647057,-235.7994117647057
+Seed 1 V5,Seed 1 V4,control_us,exploratory,descriptive,6,427.7901960784311,301.9393295236177,427.7901960784311,427.7901960784311
+Seed 2 V5,Seed 2 V4,control_us,exploratory,descriptive,6,-66.1998039215686,581.2494596098143,-66.1998039215686,-66.1998039215686
+Seed 3 V5,Seed 3 V4,control_us,exploratory,descriptive,6,-326.23313725490175,871.725425087372,-326.23313725490175,-326.23313725490175
+New mean V5,New mean V4,control_us,exploratory,descriptive,6,11.78575163398697,365.2880006922339,11.78575163398697,11.78575163398697
+Historical V4,New mean V4,control_us,exploratory,descriptive,6,195.91986928104583,780.2467116288818,195.91986928104583,195.91986928104583
+Historical V5,New mean V5,control_us,exploratory,descriptive,6,-51.66529411764683,409.09193888343475,-51.66529411764683,-51.66529411764683
+Historical V4,Classical V4,step_us,exploratory,descriptive,6,2295.2768627232326,1836.4741348013079,2295.2768627232326,2295.2768627232326
+Seed 1 V4,Classical V4,step_us,exploratory,descriptive,6,1345.2811761988628,1238.0290425489206,1345.2811761988628,1345.2811761988628
+Seed 2 V4,Classical V4,step_us,exploratory,descriptive,6,1896.238823410742,969.5927430512778,1896.238823410742,1896.238823410742
+Seed 3 V4,Classical V4,step_us,exploratory,descriptive,6,1447.1799999192433,691.1624578967547,1447.1799999192433,1447.1799999192433
+New mean V4,Classical V4,step_us,exploratory,descriptive,6,1562.8999998429492,726.7279661618693,1562.8999998429492,1562.8999998429492
+Historical V5,Classical V5,step_us,exploratory,descriptive,6,697.53588188677,795.1312371608286,697.53588188677,697.53588188677
+Seed 1 V5,Classical V5,step_us,exploratory,descriptive,6,1063.4054901839038,824.0799205909506,1063.4054901839038,1063.4054901839038
+Seed 2 V5,Classical V5,step_us,exploratory,descriptive,6,1033.7707843598978,688.7613869927684,1033.7707843598978,1033.7707843598978
+Seed 3 V5,Classical V5,step_us,exploratory,descriptive,6,447.5070586183803,822.0557482647482,447.5070586183803,447.5070586183803
+New mean V5,Classical V5,step_us,exploratory,descriptive,6,848.2277777207273,628.8977085733192,848.2277777207273,848.2277777207273
+Classical V5,Classical V4,step_us,exploratory,descriptive,6,703.1917648062375,1028.2303947416465,703.1917648062375,703.1917648062375
+Historical V5,Historical V4,step_us,exploratory,descriptive,6,-894.549216030225,1760.9831959995722,-894.549216030225,-894.549216030225
+Seed 1 V5,Seed 1 V4,step_us,exploratory,descriptive,6,421.3160787912784,805.3631875835395,421.3160787912784,421.3160787912784
+Seed 2 V5,Seed 2 V4,step_us,exploratory,descriptive,6,-159.27627424460692,1052.4030053176868,-159.27627424460692,-159.27627424460692
+Seed 3 V5,Seed 3 V4,step_us,exploratory,descriptive,6,-296.4811764946253,984.4138283268868,-296.4811764946253,-296.4811764946253
+New mean V5,New mean V4,step_us,exploratory,descriptive,6,-11.480457315984646,602.7154302603078,-11.480457315984646,-11.480457315984646
+Historical V4,New mean V4,step_us,exploratory,descriptive,6,732.376862880283,1380.925621587882,732.376862880283,732.376862880283
+Historical V5,New mean V5,step_us,exploratory,descriptive,6,-150.69189583395732,981.0469555635666,-150.69189583395732,-150.69189583395732
+Historical V4,Classical V4,wall_us,exploratory,descriptive,6,237.94431380891032,6060.902317387726,237.94431380891032,237.94431380891032
+Seed 1 V4,Classical V4,wall_us,exploratory,descriptive,6,-637.6439214363927,6547.801590084286,-637.6439214363927,-637.6439214363927
+Seed 2 V4,Classical V4,wall_us,exploratory,descriptive,6,303.00313710005656,4845.536706165465,303.00313710005656,303.00313710005656
+Seed 3 V4,Classical V4,wall_us,exploratory,descriptive,6,-572.9841174173749,4646.2873632025,-572.9841174173749,-572.9841174173749
+New mean V4,Classical V4,wall_us,exploratory,descriptive,6,-302.5416339179034,5237.887206275206,-302.5416339179034,-302.5416339179034
+Historical V5,Classical V5,wall_us,exploratory,descriptive,6,-2239.834706244223,2571.3148273960255,-2239.834706244223,-2239.834706244223
+Seed 1 V5,Classical V5,wall_us,exploratory,descriptive,6,-1119.1309804060297,1939.8437858522366,-1119.1309804060297,-1119.1309804060297
+Seed 2 V5,Classical V5,wall_us,exploratory,descriptive,6,-218.1356862659894,1481.9031419482083,-218.1356862659894,-218.1356862659894
+Seed 3 V5,Classical V5,wall_us,exploratory,descriptive,6,-1332.16627467596,2008.3205468620963,-1332.16627467596,-1332.16627467596
+New mean V5,Classical V5,wall_us,exploratory,descriptive,6,-889.8109804493265,1213.3779891724416,-889.8109804493265,-889.8109804493265
+Classical V5,Classical V4,wall_us,exploratory,descriptive,6,1041.1319609642412,6566.428496839086,1041.1319609642412,1041.1319609642412
+Historical V5,Historical V4,wall_us,exploratory,descriptive,6,-1436.6470590888923,3251.1621655475037,-1436.6470590888923,-1436.6470590888923
+Seed 1 V5,Seed 1 V4,wall_us,exploratory,descriptive,6,559.6449019946043,1523.574143576553,559.6449019946043,559.6449019946043
+Seed 2 V5,Seed 2 V4,wall_us,exploratory,descriptive,6,519.9931375981954,2750.4375302646295,519.9931375981954,519.9931375981954
+Seed 3 V5,Seed 3 V4,wall_us,exploratory,descriptive,6,281.94980370565617,2045.162415463045,281.94980370565617,281.94980370565617
+New mean V5,New mean V4,wall_us,exploratory,descriptive,6,453.8626144328182,1223.307159863858,453.8626144328182,453.8626144328182
+Historical V4,New mean V4,wall_us,exploratory,descriptive,6,540.4859477268137,2147.1083437828815,540.4859477268137,540.4859477268137
+Historical V5,New mean V5,wall_us,exploratory,descriptive,6,-1350.0237257948968,2067.2022260646577,-1350.0237257948968,-1350.0237257948968
+Historical V4,Classical V4,reward_sum,exploratory,descriptive,6,1.0654284023026737,2.6368335898324955,1.0654284023026737,1.0654284023026737
+Seed 1 V4,Classical V4,reward_sum,exploratory,descriptive,6,0.5981599098634435,1.478911039882315,0.5981599098634435,0.5981599098634435
+Seed 2 V4,Classical V4,reward_sum,exploratory,descriptive,6,0.03460768155652899,0.08468481806504663,0.03460768155652899,0.03460768155652899
+Seed 3 V4,Classical V4,reward_sum,exploratory,descriptive,6,0.7415776486459542,1.8281731864566666,0.7415776486459542,0.7415776486459542
+New mean V4,Classical V4,reward_sum,exploratory,descriptive,6,0.45811508002197715,1.130551602348571,0.45811508002197715,0.45811508002197715
+Historical V5,Classical V5,reward_sum,exploratory,descriptive,6,0.6654751435865969,1.657409595536824,0.6654751435865969,0.6654751435865969
+Seed 1 V5,Classical V5,reward_sum,exploratory,descriptive,6,0.700159022373842,1.7287559423647547,0.700159022373842,0.700159022373842
+Seed 2 V5,Classical V5,reward_sum,exploratory,descriptive,6,0.03672996474851851,0.08987602629851549,0.03672996474851851,0.03672996474851851
+Seed 3 V5,Classical V5,reward_sum,exploratory,descriptive,6,0.8529960836316341,2.101090499551119,0.8529960836316341,0.8529960836316341
+New mean V5,Classical V5,reward_sum,exploratory,descriptive,6,0.52996169025133,1.3065379789352256,0.52996169025133,0.52996169025133
+Classical V5,Classical V4,reward_sum,exploratory,descriptive,6,-0.5941572010433968,1.455381969556563,-0.5941572010433968,-0.5941572010433968
+Historical V5,Historical V4,reward_sum,exploratory,descriptive,6,-0.9941104597594735,2.4350633743743,-0.9941104597594735,-0.9941104597594735
+Seed 1 V5,Seed 1 V4,reward_sum,exploratory,descriptive,6,-0.4921580885329983,1.2055361896893546,-0.4921580885329983,-0.4921580885329983
+Seed 2 V5,Seed 2 V4,reward_sum,exploratory,descriptive,6,-0.5920349178514073,1.4501834586465034,-0.5920349178514073,-0.5920349178514073
+Seed 3 V5,Seed 3 V4,reward_sum,exploratory,descriptive,6,-0.4827387660577169,1.1824636559021857,-0.4827387660577169,-0.4827387660577169
+New mean V5,New mean V4,reward_sum,exploratory,descriptive,6,-0.522310590814044,1.2793944347460224,-0.522310590814044,-0.522310590814044
+Historical V4,New mean V4,reward_sum,exploratory,descriptive,6,0.6073133222806965,1.5064841409369734,0.6073133222806965,0.6073133222806965
+Historical V5,New mean V5,reward_sum,exploratory,descriptive,6,0.13551345333526693,0.3528812070093521,0.13551345333526693,0.13551345333526693
