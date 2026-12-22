@@ -1,0 +1,17 @@
+family,metric,n,delta,low,high
+Hybrid,first_reacquired,1,0.0,0.0,0.0
+Hybrid,first_stable,1,0.0,0.0,0.0
+Hybrid,reacquisition_rate,1,0.0,0.0,0.0
+Hybrid,horizon_following_pct,1,0.0,0.0,0.0
+Hybrid,mae,1,-0.005963640873114073,-0.005963640873114073,-0.005963640873114073
+Hybrid,safe_completion,1,0.0,0.0,0.0
+Hybrid,hidden_s,1,0.0,0.0,0.0
+Hybrid,unresolved,1,0.0,0.0,0.0
+Classical,first_reacquired,1,0.0,0.0,0.0
+Classical,first_stable,1,0.0,0.0,0.0
+Classical,reacquisition_rate,1,0.0,0.0,0.0
+Classical,horizon_following_pct,1,1.3333333333333321,1.3333333333333321,1.3333333333333321
+Classical,mae,1,-0.009721381670094398,-0.009721381670094398,-0.009721381670094398
+Classical,safe_completion,1,0.0,0.0,0.0
+Classical,hidden_s,1,0.0,0.0,0.0
+Classical,unresolved,1,0.0,0.0,0.0

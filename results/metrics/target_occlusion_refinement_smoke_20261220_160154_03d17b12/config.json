@@ -1,0 +1,55 @@
+{
+  "smoke": true,
+  "limit": 85,
+  "horizon": 150,
+  "dt": 0.1,
+  "policies": [
+    "Hybrid_stop",
+    "Hybrid_search",
+    "Hybrid_refined"
+  ],
+  "bounds": {
+    "confidence_limit_m": 0.42,
+    "speed": 0.18,
+    "yaw_rate": 0.65,
+    "lead_s": 0.65,
+    "corridor_m": 0.35,
+    "brake_m": 0.48,
+    "lookahead_m": 1.1
+  },
+  "observer": {
+    "confirmation": 3,
+    "predict_ticks": 15,
+    "growth": 0.12,
+    "speed": 0.18,
+    "turn": 0.65,
+    "sweep_ticks": 14,
+    "stable_ticks": 5
+  },
+  "registration": "Predefined before rollout. Refined minus original search is confirmatory.\nStop is a paired reference. Require clean physical outcomes in all three arms,\nno lower refined safe completion than either baseline, and no more unresolved\ndecisions than original search. Never promote. A tests full-horizon tracking\nand time from scheduled return to stable following. B tests first-loss\nconfirmation success and time to confirmation. Require at least one favorable\n97.5% two-sided bootstrap interval per phase (Bonferroni for two endpoints).\nRequire the adverse 95% bound against search to stay within every margin.\nMargins allow three following frames (2 percentage points), one loss per\n20 exposures (0.05), five confirmation ticks (0.5 s) and 0.75 s to stability.\nA applies the stability time margin after scheduled return, B from first loss.\nA missing scheduled milestone, or an exposed first loss with no milestone,\ncosts 15 s even on early termination. This is a failure penalty, not an\nobserved time. No B loss means undefined recovery outcomes. Require matching\nfirst exposure and at least two exposed pairs for inference. Repeated events\nare descriptive. Bootstrap scenarios within category with 5000 draws.\nFirst visibility and conditional clocks are descriptive. Identical outcomes\ncan yield zero-width intervals. These do not establish population equivalence.",
+  "primary": {
+    "A": [
+      "horizon_following_pct",
+      "post_blackout_cost_s"
+    ],
+    "B": [
+      "first_reacquired",
+      "confirmation_cost_s"
+    ]
+  },
+  "margins": {
+    "horizon_following_pct": 2.0,
+    "first_reacquired": 0.05,
+    "first_stable": 0.05,
+    "confirmation_cost_s": 0.5,
+    "stable_cost_s": 0.75
+  },
+  "replicates": 5000,
+  "failure_cost_s": 15.0,
+  "checkpoint": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_080000.zip",
+  "torch_threads": 1,
+  "bootstrap_seeds": {
+    "A": 160101,
+    "B": 160102
+  }
+}

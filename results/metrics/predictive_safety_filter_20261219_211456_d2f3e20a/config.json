@@ -1,0 +1,100 @@
+{
+  "run": "predictive_safety_filter_20261219_211456_d2f3e20a",
+  "forecast": {
+    "ticks": 15,
+    "margin": 0.05,
+    "acceleration": 0.09,
+    "unknown_speed": 0.4,
+    "speeds": [
+      0.3,
+      0.6
+    ],
+    "turns": [
+      -1.5,
+      -0.8,
+      0.0,
+      0.8,
+      1.5
+    ],
+    "delays": [
+      3,
+      6,
+      9
+    ]
+  },
+  "shield": {
+    "linear": 0.1,
+    "angular": 0.3,
+    "shield": true,
+    "ticks": 3,
+    "margin": 0.025,
+    "radius": 0.2,
+    "controller": {
+      "desired_distance": 1.0,
+      "distance_gain": 1.0,
+      "heading_gain": 2.8,
+      "angular_damping": 0.12,
+      "corridor_half_width": 0.34,
+      "stop_distance": 0.3,
+      "slow_distance": 0.85,
+      "lookahead": 0.76,
+      "reaction_time": 0.2,
+      "heading_samples": 36,
+      "preferred_turn": -1
+    }
+  },
+  "common": {
+    "tracking_weight": 2.0,
+    "tracking_decay": 2.0,
+    "following_bonus": 1.0,
+    "following_tolerance": 0.2,
+    "heading_weight": 0.2,
+    "linear_change_weight": 0.2,
+    "angular_change_weight": 0.3,
+    "obstacle_weight": 3.0,
+    "obstacle_margin": 0.5,
+    "boundary_weight": 2.0,
+    "boundary_margin": 0.5,
+    "physical_penalty": 250.0,
+    "target_loss_penalty": 250.0
+  },
+  "model": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_080000.zip",
+  "sha256": "92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc",
+  "held_out": true,
+  "design": {
+    "seed": 1409000,
+    "count": 30,
+    "radius_min": 0.25,
+    "radius_max": 0.45,
+    "distance_min": 1.5,
+    "distance_max": 3.0,
+    "multiple": 3,
+    "attempts": 5000
+  },
+  "device": "cpu",
+  "threads": 2,
+  "horizon": 150,
+  "bootstrap_seed": 149988,
+  "draws": 5000,
+  "diagnostics": "D:\\MAJOR PROJECT\\results\\metrics\\generalization_safety_analysis_20261219_205811_fe70a856",
+  "source_cells": [
+    "997b7543f31113714ae1f7d5368d42a5e201127f542def0b66b3126df1a0d465",
+    "f9b1f0c90333a98764119353000056c83fbb73d31ce084b738810f144bb83b83",
+    "4198ab57517967a947a8e159ed9526276c9a94c777b5b6ac291a0ff2f561a596",
+    "47b0b7110a7f5b2663562b1e046c00e8906a8665faf16f46f2397f9823e85ca1",
+    "53733774cc246032773329206b2f603cac47c223ade5c6bac87bbe570ff88138",
+    "807a9ef7fac790d5dd8205e9f95ffcf1862e6307a2bcc3b40b80f438339aef76",
+    "aa80eabe7adb423595706dd77dccc77f66e74dc4a07b8296e2997318c7dfd535",
+    "1fa7669d57c8ce235f35a95766df23543a511b964036daae8f07f59c3744121c",
+    "4cf0a9b3250f676f51288989318d75c1121cfa60764a39b899e149996e7b4fa7",
+    "2fba24175c02e9914a5e6c449b3901108882b6e0234a288b247ed15d873e4048"
+  ],
+  "versions": {
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0+cpu",
+    "gymnasium": "1.4.0",
+    "ir-sim": "2.12.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}

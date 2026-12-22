@@ -1,0 +1,87 @@
+{
+  "smoke": false,
+  "limit": 150,
+  "design": {
+    "base": 41700000,
+    "generator": {
+      "per_a": 60,
+      "per_b": 5,
+      "seed_a": 41700000,
+      "seed_b": 41701000,
+      "mover_min": 0.1,
+      "mover_max": 0.2,
+      "slow": 0.12,
+      "fast": 0.38,
+      "turn": 0.45,
+      "attempts": 4000
+    },
+    "static": "constant indices 0..59 by i modulo 3 (0, 1, 3 disks)",
+    "dynamic": "5 each single, crossing, multiple and mixed, full detection",
+    "varied": "first 5 each gradual, stop_resume, sudden and direction (0,1,3,0,1 disks)",
+    "occlusion": "stop_resume indices 5..14. Start resume tick minus 4, length 5/15/25 cyclic. Geometric indices 0..4 and 30..34 with base +2000",
+    "horizon": 150,
+    "dt": 0.1,
+    "nominal_target": [
+      0.25,
+      0.2
+    ],
+    "geometry": "World 05 and sim.valid, see architecture document",
+    "smoke_selection": null
+  },
+  "arms": [
+    "Classical V5",
+    "Hybrid V3",
+    "Hybrid V4",
+    "Hybrid V5 Stop",
+    "Hybrid V5 Full"
+  ],
+  "pairs": {
+    "A": [
+      "Hybrid V5 Full",
+      "Classical V5"
+    ],
+    "B": [
+      "Hybrid V5 Full",
+      "Hybrid V5 Stop"
+    ],
+    "C": [
+      "Hybrid V4",
+      "Hybrid V3"
+    ],
+    "D": [
+      "Hybrid V5 Full",
+      "Hybrid V4"
+    ]
+  },
+  "primary": {
+    "A": [
+      "horizon_following_pct"
+    ],
+    "B": [
+      "horizon_following_pct",
+      "first_stable"
+    ],
+    "C": [
+      "physical_collision",
+      "min_clearance"
+    ],
+    "D": [
+      "physical_collision",
+      "min_clearance"
+    ]
+  },
+  "margins": {
+    "horizon_following_pct": 2.0,
+    "mae": 0.05,
+    "min_clearance": 0.02,
+    "first_reacquired": 0.05,
+    "first_stable": 0.05,
+    "confirmation_cost_s": 0.5,
+    "stable_cost_s": 0.75
+  },
+  "protocol": "Predeclared contrasts use test minus reference. A estimates the incremental\nresidual effect on horizon following across all worlds. B uses the occlusion\ncategory for horizon following and first-loss stable recovery. C and D test\nphysical collision probability and mean minimum clearance across all worlds.\nUse 5000 paired bootstrap resamples within category and two-sided 95% percentile\nintervals. Seven primary tests share Bonferroni family error 0.05. Use adjusted\npercentile intervals for continuous endpoints and exact two-sided paired\ndiscordance tests for binary endpoints. Other intervals are descriptive.\nRequire at least two paired observations. Pairwise SD and Cohen dz use ddof=1.\nA zero SD gives undefined dz. Constant bootstrap intervals cannot prove equivalence.\nPractical thresholds are 2 following points, 0.05 stable success, 0.02 m clearance\nand one collision per 120 worlds. Require the favorable adjusted bound to exceed\nthe threshold for practical improvement. For binary outcomes also require the\nexact test. Negative supported effects are degradation. Otherwise inconclusive.\nA positive component conclusion requires a supported primary improvement, no\nsupported primary degradation, zero contacts or boundary violations in the test\narm, no lower observed completion and all applicable 95% non-degradation bounds\nwithin the seven inherited margins in the primary scope. Different first loss\nexposure or fewer than two recovery pairs makes recovery non-degradation\ninconclusive. Conditional times require joint successes. Missing first milestones\nafter loss cost 15 s. Unexposed recovery metrics are undefined. Safety and\nhorizon tracking retain every world. No controller acceptance or promotion.",
+  "draws": 5000,
+  "seed": 170022,
+  "threads": 1,
+  "device": "cpu"
+}

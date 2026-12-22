@@ -1,0 +1,9 @@
+{
+  "smoke": true,
+  "promoted": false,
+  "trained": false,
+  "replay_resolved": true,
+  "historical_regressions": [],
+  "status": "independent evaluation pending",
+  "accepted": null
+}

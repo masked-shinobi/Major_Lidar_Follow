@@ -1,0 +1,197 @@
+Lesson 18 | D:\MAJOR PROJECT\results\metrics\target_occlusion_multiseed_smoke_65b11269f14f
+
+{'status': 'Smoke only. No scientific decision.'}
+
+{'seconds': 14.34364479999931, 'cpu_seconds': 13.390625, 'rss_mb': 445.321216}
+
+D:\MAJOR PROJECT\models\lesson18\smoke_ad748a699c
+
+    seed                                                    initial_actor  seconds  cpu_seconds  interventions  step  updates     rss_mb
+52000101 d791f9c9afa710090abbc699e0619b046790d704396b989184fb2fedc708350c 2.593861     2.734375              0  1024        6 487.948288
+52000102 a7eaeaf415c002544f09e4f37b02717dd95a6c671342a129b7ae6dafe17baf82 2.796750     2.968750              0  1024        6 448.294912
+52000103 a36396d5e8592f64ccb82ceecc6deb5f3671ab49727d2eb4429ef2ae6ac66b0e 2.832504     3.031250              0  1024        6 448.294912
+
+All episodes retained. NaN means unavailable. Values are episode means unless marked sum.
+
+               horizon_following_pct       mae  safe_completion  min_clearance  physical_collision  boundary_violation  interventions  unresolved  first_reacquired  first_stable  inference_us   filter_us      wall_us  safe_completion_sum  physical_collision_sum  exposed_sum  censored_sum
+policy                                                                                                                                                                                                                                                                                          
+Classical V4                5.444444  1.346750              NaN       1.347603                 0.0                 0.0       0.000000         0.0               1.0           1.0      0.000000  563.942353  7245.728431                  NaN                     0.0          1.0           0.0
+Classical V5                5.444444  1.347228              NaN       1.347603                 0.0                 0.0       0.833333         0.0               1.0           1.0      0.000000  507.318824  6204.092941                  NaN                     0.0          1.0           0.0
+Historical V4               5.777778  1.343932              NaN       1.333846                 0.0                 0.0       1.333333         0.0               1.0           1.0    586.180785  563.979020  7144.480196                  NaN                     0.0          1.0           0.0
+Historical V5               5.777778  1.345359              NaN       1.333846                 0.0                 0.0       2.166667         0.0               1.0           1.0    570.319805  606.184314  7048.129804                  NaN                     0.0          1.0           0.0
+Seed 1 V4                   5.555556  1.344378              NaN       1.345645                 0.0                 0.0       0.000000         0.0               1.0           1.0    597.910196  625.898039  7202.744118                  NaN                     0.0          1.0           0.0
+Seed 1 V5                   5.555556  1.344613              NaN       1.345645                 0.0                 0.0       0.833333         0.0               1.0           1.0    489.834902  558.506471  6726.891569                  NaN                     0.0          1.0           0.0
+Seed 2 V4                   5.444444  1.346658              NaN       1.347070                 0.0                 0.0       0.000000         0.0               1.0           1.0    550.434314  589.167843  7080.483529                  NaN                     0.0          1.0           0.0
+Seed 2 V5                   5.444444  1.347129              NaN       1.347070                 0.0                 0.0       0.833333         0.0               1.0           1.0    571.239803  657.457255  7278.985490                  NaN                     0.0          1.0           0.0
+Seed 3 V4                   5.555556  1.344211              NaN       1.344695                 0.0                 0.0       0.000000         0.0               1.0           1.0    515.897059  624.514118  7258.773922                  NaN                     0.0          1.0           0.0
+Seed 3 V5                   5.555556  1.344398              NaN       1.344695                 0.0                 0.0       0.833333         0.0               1.0           1.0    543.615881  620.867255  6970.447059                  NaN                     0.0          1.0           0.0
+
+Three independent new initializations. Historical actor excluded from aggregates.
+
+version                metric  seeds        mean         sd     minimum     maximum  historical historical_inside   classical
+     V4    physical_collision      3    0.000000   0.000000    0.000000    0.000000    0.000000              True    0.000000
+     V4    boundary_violation      3    0.000000   0.000000    0.000000    0.000000    0.000000              True    0.000000
+     V4       safe_completion      0         NaN        NaN         NaN         NaN         NaN              None         NaN
+     V4         interventions      3    0.000000   0.000000    0.000000    0.000000    1.333333             False    0.000000
+     V4            unresolved      3    0.000000   0.000000    0.000000    0.000000    0.000000              True    0.000000
+     V4      first_reacquired      3    1.000000   0.000000    1.000000    1.000000    1.000000              True    1.000000
+     V4          first_stable      3    1.000000   0.000000    1.000000    1.000000    1.000000              True    1.000000
+     V4 horizon_following_pct      3    5.518519   0.064150    5.444444    5.555556    5.777778             False    5.444444
+     V4                   mae      3    1.345082   0.001367    1.344211    1.346658    1.343932             False    1.346750
+     V4         min_clearance      3    1.345803   0.001195    1.344695    1.347070    1.333846             False    1.347603
+     V4          inference_us      3  554.747190  41.176320  515.897059  597.910196  586.180785              True    0.000000
+     V4             filter_us      3  613.193333  20.818188  589.167843  625.898039  563.979020             False  563.942353
+     V4               wall_us      3 7180.667190  91.172414 7080.483529 7258.773922 7144.480196              True 7245.728431
+     V5    physical_collision      3    0.000000   0.000000    0.000000    0.000000    0.000000              True    0.000000
+     V5    boundary_violation      3    0.000000   0.000000    0.000000    0.000000    0.000000              True    0.000000
+     V5       safe_completion      0         NaN        NaN         NaN         NaN         NaN              None         NaN
+     V5         interventions      3    0.833333   0.000000    0.833333    0.833333    2.166667             False    0.833333
+     V5            unresolved      3    0.000000   0.000000    0.000000    0.000000    0.000000              True    0.000000
+     V5      first_reacquired      3    1.000000   0.000000    1.000000    1.000000    1.000000              True    1.000000
+     V5          first_stable      3    1.000000   0.000000    1.000000    1.000000    1.000000              True    1.000000
+     V5 horizon_following_pct      3    5.518519   0.064150    5.444444    5.555556    5.777778             False    5.444444
+     V5                   mae      3    1.345380   0.001519    1.344398    1.347129    1.345359              True    1.347228
+     V5         min_clearance      3    1.345803   0.001195    1.344695    1.347070    1.333846             False    1.347603
+     V5          inference_us      3  534.896862  41.396926  489.834902  571.239803  570.319805              True    0.000000
+     V5             filter_us      3  612.276993  50.031579  558.506471  657.457255  606.184314              True  507.318824
+     V5               wall_us      3 6992.108039 276.683615 6726.891569 7278.985490 7048.129804              True 6204.092941
+
+Paired differences conditional on trained seeds. Positive MAE and time differences are costs.
+
+         test     reference                metric       scope         interpretation  n       delta  sd_difference         low        high
+  New mean V5  Classical V5    physical_collision exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+  New mean V5   New mean V4    physical_collision exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+  New mean V5  Classical V5    boundary_violation exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+  New mean V5   New mean V4    boundary_violation exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+  New mean V5  Classical V5       safe_completion exploratory Smoke diagnostics only  0         NaN            NaN         NaN         NaN
+  New mean V5   New mean V4       safe_completion exploratory Smoke diagnostics only  0         NaN            NaN         NaN         NaN
+  New mean V5  Classical V5         interventions exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+  New mean V5   New mean V4         interventions exploratory Smoke diagnostics only  6    0.833333       2.041241    0.833333    0.833333
+  New mean V5  Classical V5            unresolved exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+  New mean V5   New mean V4            unresolved exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+  New mean V5  Classical V5      first_reacquired exploratory Smoke diagnostics only  1    0.000000            NaN         NaN         NaN
+  New mean V5   New mean V4      first_reacquired exploratory Smoke diagnostics only  1    0.000000            NaN         NaN         NaN
+  New mean V5  Classical V5          first_stable exploratory Smoke diagnostics only  1    0.000000            NaN         NaN         NaN
+  New mean V5   New mean V4          first_stable exploratory Smoke diagnostics only  1    0.000000            NaN         NaN         NaN
+Historical V4  Classical V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.333333       0.816497    0.333333    0.333333
+    Seed 1 V4  Classical V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.111111       0.272166    0.111111    0.111111
+    Seed 2 V4  Classical V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+    Seed 3 V4  Classical V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.111111       0.272166    0.111111    0.111111
+  New mean V4  Classical V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.074074       0.181444    0.074074    0.074074
+Historical V5  Classical V5 horizon_following_pct exploratory Smoke diagnostics only  6    0.333333       0.816497    0.333333    0.333333
+    Seed 1 V5  Classical V5 horizon_following_pct exploratory Smoke diagnostics only  6    0.111111       0.272166    0.111111    0.111111
+    Seed 2 V5  Classical V5 horizon_following_pct exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+    Seed 3 V5  Classical V5 horizon_following_pct exploratory Smoke diagnostics only  6    0.111111       0.272166    0.111111    0.111111
+  New mean V5  Classical V5 horizon_following_pct     primary Smoke diagnostics only  6    0.074074       0.181444    0.074074    0.074074
+ Classical V5  Classical V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+Historical V5 Historical V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+    Seed 1 V5     Seed 1 V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+    Seed 2 V5     Seed 2 V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+    Seed 3 V5     Seed 3 V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+  New mean V5   New mean V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+Historical V4   New mean V4 horizon_following_pct exploratory Smoke diagnostics only  6    0.259259       0.635053    0.259259    0.259259
+Historical V5   New mean V5 horizon_following_pct exploratory Smoke diagnostics only  6    0.259259       0.635053    0.259259    0.259259
+  New mean V5  Classical V5                   mae exploratory Smoke diagnostics only  6   -0.001848       0.004510   -0.001848   -0.001848
+  New mean V5   New mean V4                   mae exploratory Smoke diagnostics only  6    0.000298       0.000729    0.000298    0.000298
+  New mean V5  Classical V5         min_clearance exploratory Smoke diagnostics only  6   -0.001799       0.004407   -0.001799   -0.001799
+  New mean V5   New mean V4         min_clearance exploratory Smoke diagnostics only  6    0.000000       0.000000    0.000000    0.000000
+  New mean V5  Classical V5          inference_us exploratory Smoke diagnostics only  6  534.896862      56.034918  534.896862  534.896862
+  New mean V5   New mean V4          inference_us exploratory Smoke diagnostics only  6  -19.850327      74.984803  -19.850327  -19.850327
+  New mean V5  Classical V5             filter_us exploratory Smoke diagnostics only  6  104.958170      49.713096  104.958170  104.958170
+  New mean V5   New mean V4             filter_us exploratory Smoke diagnostics only  6   -0.916340      99.158885   -0.916340   -0.916340
+  New mean V5  Classical V5               wall_us exploratory Smoke diagnostics only  6  788.015098     272.292162  788.015098  788.015098
+  New mean V5   New mean V4               wall_us exploratory Smoke diagnostics only  6 -188.559150     236.415546 -188.559150 -188.559150
+
+Full category, exposure, paired timing and failure records are in the accompanying CSV files.
+
+Three seeds limit generalization. No safety guarantee, promotion or physical authorization.
+
+# Lesson 18 | Fixed protocol for residual SAC replication
+
+## Historical audit before implementation
+
+Notebook 12 (Lesson 14G7, mixed and train_arm), hybrid_residual_20261219_201427_d44b5d48/config.json,
+Hybrid/training.json and the serialized step_080000.zip agree on the following design.
+SHA-256 92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc
+identifies the selected historical model. The original 100000-step run used seed 42
+for SAC and mixed reset, saved after every 10000 transitions and took 1010 s.
+At 80000 transitions it had (80000 - 1000)/4 = 19750 updates.
+Lesson 17 run 2829c235 reported classical and historical hybrid V5 horizon
+following of 45.51% and 71.71%, MAE 0.3496 and 0.2916 m and 119 and 120
+safe completions in 120 worlds respectively. Component acceptance remained
+inconclusive. Historical selection makes that actor a descriptive reference.
+
+Monitor wraps HybridResidualEnv around MixedWorldFollowingEnvV4, no rendering,
+150 ticks at 0.1 s. Sample worlds 05, 06 and 07 uniformly each reset then draw
+the child seed from the same generator. Float32 inputs 0-35 are normalized
+scan ranges, 36-39 body-relative position and velocity, 40-41 measured motion,
+42-45 wall clearances, 46-47 last executed action and 48-49 classical proposal.
+See final_hybrid_architecture.md for scaling. Add tanh actor outputs times
+0.10 m/s and 0.30 rad/s to the classical command, clip to [0,0.6] and
+[-1.5,1.5]. Original ResidualConfig uses three ticks, 0.025 m margin,
+0.20 m radius, classical fallback then emergency stop. Training uses no V4
+or V5 predictive filter. V4RewardConfig is the environment reward class.
+Use archived Hybrid reward weights for tracking 2 (decay 2), following 1
+(tolerance 0.2), heading 0.2, linear/angular changes 0.2/0.3, obstacle/wall
+3/2 (both margins 0.5 m), physical penalty 100, loss 250. Evaluation alone
+uses common physical penalty 250.
+
+SB3 2.9.2 SAC MlpPolicy, two CPU threads, one environment, 64 by 64 ReLU
+actor and twin critics, Adam at constant 0.0003, gamma 0.99, tau 0.005,
+automatic entropy coefficient and target (-2), uniform ReplayBuffer 100000,
+one-step returns, batch 128, warmup 1000, one gradient step per four steps,
+target update interval one, no action noise or gSDE. Replicate only through
+80000, retaining all eight scheduled checkpoints. Never screen seeds.
+
+## Registered design
+
+New initializations 51000101, 51000102 and 51000103 run sequentially.
+Evaluation uses dynamic_environment_evaluation.Design with 30 per motion
+family from 61000000 and three per dynamic family from 61001000.
+Assign constant indices modulo three to empty, one and three disks.
+Take 3 single, 3 crossing, 2 multiple and 2 mixed dynamic, 3 gradual,
+3 stop_resume, 2 sudden and 2 direction changes. Occlusion uses stop_resume
+indices 3 through 8 with blackout starting four ticks before restart lasting
+5, 15 or 25 ticks cyclically and geometric indices 0,1,30,31 from 61002000.
+Validate geometry and historical seed separation before inference. Freeze
+all commands and obstacle paths. No performance screening. Use original
+search for each classical, historical and new actor crossed with V4 and V5.
+Classical bypasses inference. Smoke uses disjoint seeds and abbreviated runs.
+
+## Decision rules
+
+One primary contrast is mean new V5 minus classical V5 horizon following
+in percentage points. Count missing ticks as failures. For each world average
+the three paired differences first. Resample worlds within category with
+replacement 5000 times, retaining category counts and all model pairings.
+Report percentile 95% intervals conditional on the three training seeds.
+Lower bound above zero supports improvement, above 2 points supports
+practical improvement (three ticks per world, inherited Lesson 17 margin).
+Upper bound below zero demonstrates degradation. Otherwise inconclusive.
+Require all three individual mean gains positive for consistent direction.
+Report safety separately, requiring zero observed physical contacts and
+boundary violations and no lower completion for each seed versus matched
+classical. Flag any failure. No deployment approval or universal safety claim.
+
+Other intervals including V5 minus V4 are exploratory. Compare following with
+the same 2 point threshold, clearance with 0.02 m and MAE with 0.05 m.
+Report mean, sample SD, minimum and maximum across three new seed summaries.
+Historical position inside that observed range is descriptive only. Three
+seeds cannot characterize population tails. Recovery after first loss uses
+paired exposed worlds, times conditional on joint successes, unavailable
+without exposure. Report censoring and exposure alongside success. Compare
+added inference and step time against gain and the 100 ms simulation tick.
+Treat cost justification as conditional on user compute budget. CPU timing
+includes host contention. Memory is process RSS sampled at milestones.
+
+## Continuation
+
+Use only trusted local snapshots. A checkpoint commits by directory rename
+after writing the SB3 zip including optimizers, replay, counters, learning
+history, RNG and active episode reconstruction data with hashes. Resume from
+the last committed update. Uncommitted work is lost. Restore mixed reset state
+and replay the current episode's actions, checking the final observation.
+Opaque simulator internals, timing, native libraries and thread scheduling
+preclude guaranteed bitwise continuity. Keep the original software environment.
+Use the same production directory after interruption. Never replace a damaged
+snapshot with a different seed. Smoke is isolated and has no scientific role.

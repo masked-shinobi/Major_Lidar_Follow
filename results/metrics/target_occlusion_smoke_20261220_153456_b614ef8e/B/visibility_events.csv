@@ -1,0 +1,17 @@
+phase,scenario,category,seed,policy,step,visible
+B,B_static_000,static,1620000,Classical_stop,0,True
+B,B_static_000,static,1620000,Classical_search,0,True
+B,B_static_000,static,1620000,Hybrid_stop,0,True
+B,B_static_000,static,1620000,Hybrid_search,0,True
+B,B_moving_030,moving,1620030,Classical_stop,0,True
+B,B_moving_030,moving,1620030,Classical_stop,13,False
+B,B_moving_030,moving,1620030,Classical_stop,38,True
+B,B_moving_030,moving,1620030,Classical_search,0,True
+B,B_moving_030,moving,1620030,Classical_search,13,False
+B,B_moving_030,moving,1620030,Classical_search,38,True
+B,B_moving_030,moving,1620030,Hybrid_stop,0,True
+B,B_moving_030,moving,1620030,Hybrid_stop,13,False
+B,B_moving_030,moving,1620030,Hybrid_stop,38,True
+B,B_moving_030,moving,1620030,Hybrid_search,0,True
+B,B_moving_030,moving,1620030,Hybrid_search,13,False
+B,B_moving_030,moving,1620030,Hybrid_search,38,True

@@ -1,0 +1,11 @@
+phase,scenario,category,seed,policy,loss,first_visible,reacquired,stable,hidden_ticks,end,lost_s,visibility_s,reacquire_s,stable_s,censored,stable_censored,censor_reason
+A,16_A_stop_resume_001,medium,1630025,Hybrid_search,72,87,89,93.0,15,93,1.7000000000000002,1.5,1.7000000000000002,0.4,False,False,
+A,16_A_stop_resume_001,medium,1630025,V4_search,72,87,89,93.0,15,93,1.7000000000000002,1.5,1.7000000000000002,0.4,False,False,
+A,16_A_stop_resume_006,short,1630030,Hybrid_search,71,76,78,82.0,5,82,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,16_A_stop_resume_006,short,1630030,V4_search,71,76,78,82.0,5,82,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+B,16_B_moving_030,moving,1640030,Hybrid_search,13,38,40,74.0,25,74,2.7,2.5,2.7,3.4000000000000004,False,False,
+B,16_B_moving_030,moving,1640030,V4_search,13,38,40,74.0,25,74,2.7,2.5,2.7,3.4000000000000004,False,False,
+A,16A_A_stop_resume_002,long,1760026,Hybrid_search,61,96,98,134.0,35,134,3.7,3.5,3.7,3.6,False,False,
+A,16A_A_stop_resume_002,long,1760026,V4_search,61,96,98,134.0,35,134,3.7,3.5,3.7,3.6,False,False,
+B,16A_B_static_000,static,1770000,Hybrid_search,19,102,104,,83,150,8.5,8.3,8.5,,False,True,time_limit
+B,16A_B_static_000,static,1770000,V4_search,19,102,104,,83,150,8.5,8.3,8.5,,False,True,time_limit

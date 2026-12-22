@@ -1,0 +1,68 @@
+world:
+  width: 10
+  height: 10
+  step_time: 0.1
+  sample_time: 0.1
+robot:
+- kinematics:
+    name: diff
+  shape:
+    name: circle
+    radius: 0.2
+  state:
+  - 4.423813263522263
+  - 4.803851861942054
+  - 2.7880581740042665
+  goal:
+  - 8
+  - 8
+  - 0
+  vel_min:
+  - 0
+  - -1.5
+  vel_max:
+  - 0.6
+  - 1.5
+  sensors:
+  - name: lidar2d
+    range_min: 0.05
+    range_max: 6.0
+    angle_range: 6.283185307179586
+    number: 36
+    noise: false
+- kinematics:
+    name: diff
+  shape:
+    name: circle
+    radius: 0.25
+  state:
+  - 1.9481604835632482
+  - 5.369034735765017
+  - 1.507686795182389
+  goal:
+  - 8
+  - 8
+  - 0
+  vel_min:
+  - 0
+  - -1.5
+  vel_max:
+  - 0.6
+  - 1.5
+obstacle:
+- kinematics:
+    name: omni
+  state:
+  - 3.1134275001217286
+  - 5.846906698922818
+  - 0.0
+  shape:
+    name: circle
+    radius: 0.3356653877764407
+  vel_min:
+  - -0.3
+  - -0.3
+  vel_max:
+  - 0.3
+  - 0.3
+  static: false

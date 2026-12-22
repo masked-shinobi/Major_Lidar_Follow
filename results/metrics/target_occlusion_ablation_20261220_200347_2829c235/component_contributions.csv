@@ -1,0 +1,8 @@
+metric,conclusion,scope,comparison,test,reference,primary,exposure_mismatch,n,delta,sd_difference,dz,low,high,adjusted_low,adjusted_high,exact_p,adjusted_p
+horizon_following_pct,practically meaningful improvement,Overall,A,Hybrid V5 Full,Classical V5,True,3,120,26.2,20.755947028939936,1.2622888256300444,22.716388888888886,29.87777777777778,21.476964285714285,31.21111111111111,undefined,undefined
+horizon_following_pct,statistically supported improvement,Occlusion,B,Hybrid V5 Full,Hybrid V5 Stop,True,0,20,0.3333333333333332,0.507257273501788,0.6571287406727708,0.13333333333333322,0.5666666666666668,0.06666666666666679,0.633333333333334,undefined,undefined
+first_stable,inconclusive,Occlusion,B,Hybrid V5 Full,Hybrid V5 Stop,True,0,15,0.0,0.0,undefined,0.0,0.0,0.0,0.0,1.0,1.0
+physical_collision,inconclusive,Overall,C,Hybrid V4,Hybrid V3,True,0,120,-0.008333333333333333,0.09128709291752769,-0.09128709291752768,-0.025,0.0,-0.03333333333333333,0.0,1.0,1.0
+min_clearance,inconclusive,Overall,C,Hybrid V4,Hybrid V3,True,0,120,0.0019682335859767227,0.02306729664203675,0.08532571529816402,-0.00039673536995346316,0.0063014361278836304,-0.0005289804932712842,0.008401914837178174,undefined,undefined
+physical_collision,inconclusive,Overall,D,Hybrid V5 Full,Hybrid V4,True,0,120,0.0,0.0,undefined,0.0,0.0,0.0,0.0,1.0,1.0
+min_clearance,inconclusive,Overall,D,Hybrid V5 Full,Hybrid V4,True,0,120,0.0044276129227105755,0.027426035092987786,0.16143831609996792,0.00010699328204374174,0.009091833202880416,-8.728168767209813e-05,0.01186384708406856,undefined,undefined

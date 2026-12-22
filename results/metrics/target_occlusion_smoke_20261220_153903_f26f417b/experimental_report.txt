@@ -1,0 +1,201 @@
+Lesson 16 | D:\MAJOR PROJECT\results\metrics\target_occlusion_smoke_20261220_153903_f26f417b
+
+SMOKE ONLY
+
+Ideal center detector. Phase A imposes blackouts. Phase B offers one potential blocker per world with no guaranteed loss.
+
+Hidden LiDAR simulates obstacle disks only. V3 evaluates stop and escape plans. Unresolved means no sampled safe plan.
+
+Window counts apply to A. Encountered counts episodes with loss. Losses merge flicker until three detections confirm return.
+
+Times in seconds from loss to first visibility and confirmation. Stable time runs from confirmation to fifth consecutive in-zone frame.
+
+Success times condition on observed events. Lost time includes censored lower bounds. Never reacquired counts exposed episodes with no return confirmed.
+
+Episode means use available frames, MAE in m. Horizon following divides in-zone ticks by 150, including early failures. Rates are fractions unless marked pct.
+
+Search minus stop, paired 95% percentile intervals (5000 category-stratified samples). First return and stable success use exposed pairs, censoring as failure.
+
+Phase A visibility is scheduled, so faster detector return is not expected. Geometry depends on motion. Degenerate bootstrap intervals cannot establish equivalence.
+
+Acceptance requires both arms free of contacts and boundary violations, no lower safe completion, and positive lower bounds for first return and horizon following. No promotion.
+
+Phase A
+
+policy                 Classical_search  Classical_stop  Hybrid_search  Hybrid_stop
+episodes                       1.000000        1.000000       1.000000     1.000000
+planned_windows                1.000000        1.000000       1.000000     1.000000
+planned_ticks                  5.000000        5.000000       5.000000     5.000000
+encountered                    1.000000        1.000000       1.000000     1.000000
+losses                         1.000000        1.000000       1.000000     1.000000
+recovered                      1.000000        1.000000       1.000000     1.000000
+censored                       0.000000        0.000000       0.000000     0.000000
+never_reacquired               0.000000        0.000000       0.000000     0.000000
+stable_censored                0.000000        0.000000       0.000000     0.000000
+horizon_insufficient           0.000000        0.000000       0.000000     0.000000
+physical_collision             0.000000        0.000000       0.000000     0.000000
+target_contact                 0.000000        0.000000       0.000000     0.000000
+static_collision               0.000000        0.000000       0.000000     0.000000
+dynamic_collision              0.000000        0.000000       0.000000     0.000000
+boundary_violation             0.000000        0.000000       0.000000     0.000000
+target_lost                    0.000000        0.000000       0.000000     0.000000
+interventions                  0.000000        0.000000       5.000000     5.000000
+unresolved                     0.000000        0.000000       0.000000     0.000000
+safe_completion                0.000000        0.000000       0.000000     0.000000
+horizon_following_pct         28.000000       26.666667      30.666667    30.666667
+mae                            0.540970        0.550691       0.493003     0.498967
+visible_pct                   46.250000       43.750000      51.250000    51.250000
+hidden_pct                   100.000000      100.000000     100.000000   100.000000
+prediction_mae_m               0.003499        0.003499       0.003499     0.003499
+hidden_s                       0.500000        0.500000       0.500000     0.500000
+lost_s                         0.700000        0.700000       0.700000     0.700000
+visibility_s                   0.500000        0.500000       0.500000     0.500000
+reacquire_s                    0.700000        0.700000       0.700000     0.700000
+stable_s                       0.400000        0.500000       0.400000     0.400000
+first_reacquired               1.000000        1.000000       1.000000     1.000000
+first_stable                   1.000000        1.000000       1.000000     1.000000
+reacquisition_rate             1.000000        1.000000       1.000000     1.000000
+sensor_us                     21.375294       20.198824      19.965882    19.828235
+control_us                   548.842353      534.811765     944.329412   996.663529
+filter_us                    404.349412      395.658824     435.011765   458.784706
+step_us                     1610.541177     1581.037647    1981.064706  2065.190588
+event_rate                     1.000000        1.000000       1.000000     1.000000
+
+   family                metric  n     delta       low      high
+   Hybrid      first_reacquired  1  0.000000  0.000000  0.000000
+   Hybrid          first_stable  1  0.000000  0.000000  0.000000
+   Hybrid    reacquisition_rate  1  0.000000  0.000000  0.000000
+   Hybrid horizon_following_pct  1  0.000000  0.000000  0.000000
+   Hybrid                   mae  1 -0.005964 -0.005964 -0.005964
+   Hybrid       safe_completion  1  0.000000  0.000000  0.000000
+   Hybrid              hidden_s  1  0.000000  0.000000  0.000000
+   Hybrid            unresolved  1  0.000000  0.000000  0.000000
+Classical      first_reacquired  1  0.000000  0.000000  0.000000
+Classical          first_stable  1  0.000000  0.000000  0.000000
+Classical    reacquisition_rate  1  0.000000  0.000000  0.000000
+Classical horizon_following_pct  1  1.333333  1.333333  1.333333
+Classical                   mae  1 -0.009721 -0.009721 -0.009721
+Classical       safe_completion  1  0.000000  0.000000  0.000000
+Classical              hidden_s  1  0.000000  0.000000  0.000000
+Classical            unresolved  1  0.000000  0.000000  0.000000
+
+                           episodes  planned_windows  encountered  losses  recovered  censored  horizon_following_pct
+category policy                                                                                                      
+short    Classical_search         1                1            1       1          1         0              28.000000
+         Classical_stop           1                1            1       1          1         0              26.666667
+         Hybrid_search            1                1            1       1          1         0              30.666667
+         Hybrid_stop              1                1            1       1          1         0              30.666667
+
+Insufficient horizon
+
+None observed
+
+{
+  "Classical": {
+    "safety_pass": null,
+    "reacquisition": "not evaluated",
+    "tracking": "not evaluated",
+    "stable_following": "not evaluated",
+    "accepted": null
+  },
+  "Hybrid": {
+    "safety_pass": null,
+    "reacquisition": "not evaluated",
+    "tracking": "not evaluated",
+    "stable_following": "not evaluated",
+    "accepted": null
+  }
+}
+
+Phase B
+
+policy                 Classical_search  Classical_stop  Hybrid_search  Hybrid_stop
+episodes                       2.000000        2.000000       2.000000     2.000000
+planned_windows                0.000000        0.000000       0.000000     0.000000
+planned_ticks                  0.000000        0.000000       0.000000     0.000000
+encountered                    1.000000        1.000000       2.000000     2.000000
+losses                         1.000000        1.000000       2.000000     2.000000
+recovered                      1.000000        1.000000       1.000000     1.000000
+censored                       0.000000        0.000000       1.000000     1.000000
+never_reacquired               0.000000        0.000000       1.000000     1.000000
+stable_censored                1.000000        1.000000       1.000000     1.000000
+horizon_insufficient           0.000000        0.000000       0.000000     0.000000
+physical_collision             0.000000        0.000000       0.000000     0.000000
+target_contact                 0.000000        0.000000       0.000000     0.000000
+static_collision               0.000000        0.000000       0.000000     0.000000
+dynamic_collision              0.000000        0.000000       0.000000     0.000000
+boundary_violation             0.000000        0.000000       0.000000     0.000000
+target_lost                    0.000000        0.000000       0.000000     0.000000
+interventions                 57.000000       51.000000      38.000000    32.000000
+unresolved                     0.000000        0.000000       0.000000     0.000000
+safe_completion                0.000000        0.000000       0.000000     0.000000
+horizon_following_pct          0.000000        0.000000       1.000000     0.333333
+mae                            0.816114        0.842880       1.106702     1.122198
+visible_pct                    0.000000        0.000000       2.631579     0.877193
+hidden_pct                     0.000000        0.000000       0.000000     0.000000
+prediction_mae_m               0.080949        0.080949       0.213423     0.213423
+hidden_s                       1.400000        1.400000       4.350000     4.350000
+lost_s                         3.000000        3.000000       4.400000     4.400000
+visibility_s                   2.800000        2.800000       2.800000     2.800000
+reacquire_s                    3.000000        3.000000       3.000000     3.000000
+stable_s                            NaN             NaN            NaN          NaN
+first_reacquired               1.000000        1.000000       0.500000     0.500000
+first_stable                   0.000000        0.000000       0.000000     0.000000
+reacquisition_rate             1.000000        1.000000       0.500000     0.500000
+sensor_us                     56.449412       60.809412      72.935882    72.787647
+control_us                  1109.872941     1063.245882    1046.806471  1035.044118
+filter_us                    965.987059      911.560000     732.549412   715.611765
+step_us                     2449.315294     2518.479412    2310.503529  2327.493529
+event_rate                     1.000000        1.000000       0.500000     0.500000
+
+   family                metric  n     delta       low      high
+   Hybrid      first_reacquired  2  0.000000  0.000000  0.000000
+   Hybrid          first_stable  2  0.000000  0.000000  0.000000
+   Hybrid    reacquisition_rate  2  0.000000  0.000000  0.000000
+   Hybrid horizon_following_pct  2  0.666667  0.666667  0.666667
+   Hybrid                   mae  2 -0.015496 -0.015496 -0.015496
+   Hybrid       safe_completion  2  0.000000  0.000000  0.000000
+   Hybrid              hidden_s  2  0.000000  0.000000  0.000000
+   Hybrid            unresolved  2  0.000000  0.000000  0.000000
+Classical      first_reacquired  1  0.000000  0.000000  0.000000
+Classical          first_stable  1  0.000000  0.000000  0.000000
+Classical    reacquisition_rate  1  0.000000  0.000000  0.000000
+Classical horizon_following_pct  2  0.000000  0.000000  0.000000
+Classical                   mae  2 -0.026766 -0.026766 -0.026766
+Classical       safe_completion  2  0.000000  0.000000  0.000000
+Classical              hidden_s  2  0.000000  0.000000  0.000000
+Classical            unresolved  2  0.000000  0.000000  0.000000
+
+                           episodes  planned_windows  encountered  losses  recovered  censored  horizon_following_pct
+category policy                                                                                                      
+moving   Classical_search         1                0            1       1          1         0               0.000000
+         Classical_stop           1                0            1       1          1         0               0.000000
+         Hybrid_search            1                0            1       1          1         0               2.000000
+         Hybrid_stop              1                0            1       1          1         0               0.666667
+static   Classical_search         1                0            0       0          0         0               0.000000
+         Classical_stop           1                0            0       0          0         0               0.000000
+         Hybrid_search            1                0            1       1          0         1               0.000000
+         Hybrid_stop              1                0            1       1          0         1               0.000000
+
+Insufficient horizon
+
+None observed
+
+{
+  "Classical": {
+    "safety_pass": null,
+    "reacquisition": "not evaluated",
+    "tracking": "not evaluated",
+    "stable_following": "not evaluated",
+    "accepted": null
+  },
+  "Hybrid": {
+    "safety_pass": null,
+    "reacquisition": "not evaluated",
+    "tracking": "not evaluated",
+    "stable_following": "not evaluated",
+    "accepted": null
+  }
+}
+
+Elapsed 6.4 s

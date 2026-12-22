@@ -1,0 +1,32 @@
+{
+  "overall": {
+    "primary": true,
+    "checks": {
+      "no_collision": true,
+      "no_boundary": true,
+      "completion": true,
+      "tracking": true
+    },
+    "preservation": {
+      "following": true,
+      "mae": true
+    },
+    "tracking_preserved": true,
+    "failures": []
+  },
+  "fixed": {
+    "primary": true,
+    "checks": {
+      "no_collision": true,
+      "no_boundary": true,
+      "completion": true,
+      "tracking": true
+    },
+    "preservation": {
+      "following": true,
+      "mae": true
+    },
+    "tracking_preserved": true,
+    "failures": []
+  }
+}

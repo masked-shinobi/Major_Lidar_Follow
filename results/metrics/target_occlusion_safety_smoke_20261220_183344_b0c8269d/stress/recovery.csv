@@ -1,0 +1,7 @@
+phase,scenario,category,seed,policy,loss,first_visible,reacquired,stable,hidden_ticks,end,lost_s,visibility_s,reacquire_s,stable_s,censored,stable_censored,censor_reason
+A,blackout_000,blackout,21603040,Hybrid_stop,67,77,79,83.0,10,83,1.2000000000000002,1.0,1.2000000000000002,0.4,False,False,
+A,blackout_000,blackout,21603040,Hybrid_search,67,77,79,83.0,10,83,1.2000000000000002,1.0,1.2000000000000002,0.4,False,False,
+A,blackout_000,blackout,21603040,V4_search,67,77,79,83.0,10,83,1.2000000000000002,1.0,1.2000000000000002,0.4,False,False,
+B,obstacles_000,obstacles,21601010,Hybrid_stop,38,80,82,,42,85,4.4,4.2,4.4,,False,True,smoke_limit
+B,obstacles_000,obstacles,21601010,Hybrid_search,38,80,82,,42,85,4.4,4.2,4.4,,False,True,smoke_limit
+B,obstacles_000,obstacles,21601010,V4_search,38,80,82,,42,85,4.4,4.2,4.4,,False,True,smoke_limit

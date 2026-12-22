@@ -1,0 +1,37 @@
+{
+  "smoke": true,
+  "promoted": false,
+  "trained": false,
+  "A": {
+    "Classical": {
+      "safety_pass": null,
+      "reacquisition": "not evaluated",
+      "tracking": "not evaluated",
+      "stable_following": "not evaluated",
+      "accepted": null
+    },
+    "Hybrid": {
+      "safety_pass": null,
+      "reacquisition": "not evaluated",
+      "tracking": "not evaluated",
+      "stable_following": "not evaluated",
+      "accepted": null
+    }
+  },
+  "B": {
+    "Classical": {
+      "safety_pass": null,
+      "reacquisition": "not evaluated",
+      "tracking": "not evaluated",
+      "stable_following": "not evaluated",
+      "accepted": null
+    },
+    "Hybrid": {
+      "safety_pass": null,
+      "reacquisition": "not evaluated",
+      "tracking": "not evaluated",
+      "stable_following": "not evaluated",
+      "accepted": null
+    }
+  }
+}

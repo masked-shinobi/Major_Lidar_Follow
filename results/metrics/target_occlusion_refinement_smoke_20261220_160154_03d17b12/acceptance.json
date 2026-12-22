@@ -1,0 +1,13 @@
+{
+  "smoke": true,
+  "promoted": false,
+  "trained": false,
+  "A": {
+    "status": "smoke only",
+    "accepted": null
+  },
+  "B": {
+    "status": "smoke only",
+    "accepted": null
+  }
+}

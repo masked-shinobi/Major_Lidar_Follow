@@ -1,0 +1,242 @@
+{
+  "A": {
+    "overall": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": -1.212962962962962,
+      "vs_hybrid_v2_mae": -0.031365795837986175,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 15.777777777777777,
+      "mae_delta_m": -0.03636793631470193,
+      "failed_scenarios": []
+    },
+    "constant": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 0.0,
+      "vs_hybrid_v2_mae": 0.0,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 15.999999999999993,
+      "mae_delta_m": -0.05531990922584068,
+      "failed_scenarios": []
+    },
+    "direction": {
+      "primary": false,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": false
+      },
+      "preservation": true,
+      "passed": false,
+      "vs_hybrid_v2_pp": -3.6388888888888857,
+      "vs_hybrid_v2_mae": -0.09459647130252467,
+      "safety_passed": true,
+      "tracking_passed": false,
+      "following_delta_pp": -2.333333333333332,
+      "mae_delta_m": 0.012348225977264843,
+      "failed_scenarios": []
+    },
+    "gradual": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 0.0,
+      "vs_hybrid_v2_mae": 0.0,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 40.0,
+      "mae_delta_m": -0.07988233748461471,
+      "failed_scenarios": []
+    },
+    "stop_resume": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 0.0,
+      "vs_hybrid_v2_mae": 0.0009981675771322807,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 39.333333333333336,
+      "mae_delta_m": -0.04399858892418665,
+      "failed_scenarios": []
+    },
+    "sudden": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 0.0,
+      "vs_hybrid_v2_mae": 0.0,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 4.000000000000007,
+      "mae_delta_m": -0.0637032342080992,
+      "failed_scenarios": []
+    }
+  },
+  "B": {
+    "overall": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 28.39598119733943,
+      "vs_hybrid_v2_mae": -0.23218560717327857,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 19.53846153846154,
+      "mae_delta_m": -0.04514072413242342,
+      "failed_scenarios": []
+    },
+    "crossing": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 32.35798107105408,
+      "vs_hybrid_v2_mae": -0.3086620744820732,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 20.666666666666668,
+      "mae_delta_m": -0.04925021417317855,
+      "failed_scenarios": []
+    },
+    "mixed": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 47.96296296296296,
+      "vs_hybrid_v2_mae": -0.13123106291010883,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 26.000000000000004,
+      "mae_delta_m": -0.03011391981276708,
+      "failed_scenarios": []
+    },
+    "multiple": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": false,
+      "passed": false,
+      "vs_hybrid_v2_pp": -18.000000000000007,
+      "vs_hybrid_v2_mae": 0.02200790290625526,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 13.333333333333336,
+      "mae_delta_m": -0.027162953840470017,
+      "failed_scenarios": []
+    },
+    "single": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 0.0,
+      "vs_hybrid_v2_mae": 0.0,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 2.6666666666666714,
+      "mae_delta_m": -0.05618669269689325,
+      "failed_scenarios": []
+    }
+  },
+  "F": {
+    "overall": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 0.0,
+      "vs_hybrid_v2_mae": 0.0,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 30.666666666666668,
+      "mae_delta_m": -0.36783839290111625,
+      "failed_scenarios": []
+    },
+    "fixed": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 0.0,
+      "vs_hybrid_v2_mae": 0.0,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 30.666666666666668,
+      "mae_delta_m": -0.36783839290111625,
+      "failed_scenarios": []
+    }
+  }
+}

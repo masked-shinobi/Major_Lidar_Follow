@@ -1,0 +1,11 @@
+phase,scenario,category,seed,policy,loss,first_visible,reacquired,stable,hidden_ticks,end,lost_s,visibility_s,reacquire_s,stable_s,censored,stable_censored,censor_reason
+A,occlusion_00,Occlusion,62000063,Seed 1 V5,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_00,Occlusion,62000063,Seed 2 V4,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_00,Occlusion,62000063,Seed 2 V5,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_00,Occlusion,62000063,Seed 3 V4,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_00,Occlusion,62000063,Seed 3 V5,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_00,Occlusion,62000063,Classical V4,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_00,Occlusion,62000063,Classical V5,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_00,Occlusion,62000063,Historical V4,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_00,Occlusion,62000063,Historical V5,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_00,Occlusion,62000063,Seed 1 V4,61,66,68,72,5,72,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,

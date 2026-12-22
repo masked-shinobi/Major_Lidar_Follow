@@ -1,0 +1,54 @@
+{
+  "smoke": true,
+  "training": "D:\\MAJOR PROJECT\\models\\lesson18\\smoke_ad748a699c",
+  "generator": {
+    "per_a": 30,
+    "per_b": 3,
+    "seed_a": 62000000,
+    "seed_b": 62001000,
+    "mover_min": 0.1,
+    "mover_max": 0.2,
+    "slow": 0.12,
+    "fast": 0.38,
+    "turn": 0.45,
+    "attempts": 4000
+  },
+  "actors": [
+    "Classical",
+    "Historical",
+    "Seed 1",
+    "Seed 2",
+    "Seed 3"
+  ],
+  "filters": [
+    "V4",
+    "V5"
+  ],
+  "threads": 1,
+  "bootstrap": 5000,
+  "bootstrap_seed": 180024,
+  "manifest": "8c7bfd591ae5e3e17668409edccd98efecc0e7d17aea7f881ad54e62f915037f",
+  "protocol": "# Lesson 18 | Fixed protocol for residual SAC replication\n\n## Historical audit before implementation\n\nNotebook 12 (Lesson 14G7, mixed and train_arm), hybrid_residual_20261219_201427_d44b5d48/config.json,\nHybrid/training.json and the serialized step_080000.zip agree on the following design.\nSHA-256 92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc\nidentifies the selected historical model. The original 100000-step run used seed 42\nfor SAC and mixed reset, saved after every 10000 transitions and took 1010 s.\nAt 80000 transitions it had (80000 - 1000)/4 = 19750 updates.\nLesson 17 run 2829c235 reported classical and historical hybrid V5 horizon\nfollowing of 45.51% and 71.71%, MAE 0.3496 and 0.2916 m and 119 and 120\nsafe completions in 120 worlds respectively. Component acceptance remained\ninconclusive. Historical selection makes that actor a descriptive reference.\n\nMonitor wraps HybridResidualEnv around MixedWorldFollowingEnvV4, no rendering,\n150 ticks at 0.1 s. Sample worlds 05, 06 and 07 uniformly each reset then draw\nthe child seed from the same generator. Float32 inputs 0-35 are normalized\nscan ranges, 36-39 body-relative position and velocity, 40-41 measured motion,\n42-45 wall clearances, 46-47 last executed action and 48-49 classical proposal.\nSee final_hybrid_architecture.md for scaling. Add tanh actor outputs times\n0.10 m/s and 0.30 rad/s to the classical command, clip to [0,0.6] and\n[-1.5,1.5]. Original ResidualConfig uses three ticks, 0.025 m margin,\n0.20 m radius, classical fallback then emergency stop. Training uses no V4\nor V5 predictive filter. V4RewardConfig is the environment reward class.\nUse archived Hybrid reward weights for tracking 2 (decay 2), following 1\n(tolerance 0.2), heading 0.2, linear/angular changes 0.2/0.3, obstacle/wall\n3/2 (both margins 0.5 m), physical penalty 100, loss 250. Evaluation alone\nuses common physical penalty 250.\n\nSB3 2.9.2 SAC MlpPolicy, two CPU threads, one environment, 64 by 64 ReLU\nactor and twin critics, Adam at constant 0.0003, gamma 0.99, tau 0.005,\nautomatic entropy coefficient and target (-2), uniform ReplayBuffer 100000,\none-step returns, batch 128, warmup 1000, one gradient step per four steps,\ntarget update interval one, no action noise or gSDE. Replicate only through\n80000, retaining all eight scheduled checkpoints. Never screen seeds.\n\n## Registered design\n\nNew initializations 51000101, 51000102 and 51000103 run sequentially.\nEvaluation uses dynamic_environment_evaluation.Design with 30 per motion\nfamily from 61000000 and three per dynamic family from 61001000.\nAssign constant indices modulo three to empty, one and three disks.\nTake 3 single, 3 crossing, 2 multiple and 2 mixed dynamic, 3 gradual,\n3 stop_resume, 2 sudden and 2 direction changes. Occlusion uses stop_resume\nindices 3 through 8 with blackout starting four ticks before restart lasting\n5, 15 or 25 ticks cyclically and geometric indices 0,1,30,31 from 61002000.\nValidate geometry and historical seed separation before inference. Freeze\nall commands and obstacle paths. No performance screening. Use original\nsearch for each classical, historical and new actor crossed with V4 and V5.\nClassical bypasses inference. Smoke uses disjoint seeds and abbreviated runs.\n\n## Decision rules\n\nOne primary contrast is mean new V5 minus classical V5 horizon following\nin percentage points. Count missing ticks as failures. For each world average\nthe three paired differences first. Resample worlds within category with\nreplacement 5000 times, retaining category counts and all model pairings.\nReport percentile 95% intervals conditional on the three training seeds.\nLower bound above zero supports improvement, above 2 points supports\npractical improvement (three ticks per world, inherited Lesson 17 margin).\nUpper bound below zero demonstrates degradation. Otherwise inconclusive.\nRequire all three individual mean gains positive for consistent direction.\nReport safety separately, requiring zero observed physical contacts and\nboundary violations and no lower completion for each seed versus matched\nclassical. Flag any failure. No deployment approval or universal safety claim.\n\nOther intervals including V5 minus V4 are exploratory. Compare following with\nthe same 2 point threshold, clearance with 0.02 m and MAE with 0.05 m.\nReport mean, sample SD, minimum and maximum across three new seed summaries.\nHistorical position inside that observed range is descriptive only. Three\nseeds cannot characterize population tails. Recovery after first loss uses\npaired exposed worlds, times conditional on joint successes, unavailable\nwithout exposure. Report censoring and exposure alongside success. Compare\nadded inference and step time against gain and the 100 ms simulation tick.\nTreat cost justification as conditional on user compute budget. CPU timing\nincludes host contention. Memory is process RSS sampled at milestones.\n\n## Continuation\n\nUse only trusted local snapshots. A checkpoint commits by directory rename\nafter writing the SB3 zip including optimizers, replay, counters, learning\nhistory, RNG and active episode reconstruction data with hashes. Resume from\nthe last committed update. Uncommitted work is lost. Restore mixed reset state\nand replay the current episode's actions, checking the final observation.\nOpaque simulator internals, timing, native libraries and thread scheduling\npreclude guaranteed bitwise continuity. Keep the original software environment.\nUse the same production directory after interruption. Never replace a damaged\nsnapshot with a different seed. Smoke is isolated and has no scientific role.\n",
+  "reward": {
+    "tracking_weight": 2.0,
+    "tracking_decay": 2.0,
+    "following_bonus": 1.0,
+    "following_tolerance": 0.2,
+    "heading_weight": 0.2,
+    "linear_change_weight": 0.2,
+    "angular_change_weight": 0.3,
+    "obstacle_weight": 3.0,
+    "obstacle_margin": 0.5,
+    "boundary_weight": 2.0,
+    "boundary_margin": 0.5,
+    "physical_penalty": 250.0,
+    "target_loss_penalty": 250.0
+  },
+  "recovery": "search",
+  "horizon": 150,
+  "dt": 0.1,
+  "smoke_limits": [
+    5,
+    85
+  ]
+}

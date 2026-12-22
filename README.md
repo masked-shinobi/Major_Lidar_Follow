@@ -1,4 +1,4 @@
-﻿# Major Project — AI/ML environment
+# Major Project — AI/ML environment
 
 Run the PowerShell commands from the project root. The existing .venv uses Python 3.12.6. Python 3.11 is preferred for a fresh environment.
 
@@ -56,3 +56,9 @@ Use an example YAML from the checkout to smoke-test the simulator. For IR-SIM 2.
 
 See [SETUP_REPORT.md](SETUP_REPORT.md) for the verification results and future robotics plan.
 
+## Simulations and results
+
+- [Interactive IR-SIM](apps/interactive_robot_sim/README.md) includes a manual dashboard and replay support. [Recorded sessions](interactive_sessions/) contain commands, traces and summaries.
+- [Lesson 19D](lesson19d/README.md) runs seven scenarios in ROS 2 Jazzy and Gazebo Harmonic. The [report](lesson19d/REPORT.md) links to test evidence.
+- [Lesson 19E](lesson19e/README.md) compares IR-SIM and Gazebo. See the [smoke verification](lesson19e/VERIFICATION.md) and the [saved runs](lesson19e/runs/). The full run is a partial snapshot.
+- [Earlier results](results/) include evaluation metrics, plots, scenario definitions and trajectory data.

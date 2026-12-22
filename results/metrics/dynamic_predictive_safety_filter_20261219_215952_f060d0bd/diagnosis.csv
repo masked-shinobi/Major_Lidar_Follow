@@ -1,0 +1,11 @@
+scenario,partner,partner_ids,step,stationary_tail,partner_beams,mode,unresolved,cv_target_error_15_ticks_m,ClassicalV2,HybridV2,ClassicalV3,HybridV3
+A_direction_004,target,"(1,)",72,7,7,emergency_stops,True,0.1331910463419484,collision,collision,time_limit,time_limit
+B_crossing_000,moving obstacle,"(2,)",49,16,6,emergency_stops,True,0.059840502688798446,time_limit,collision,time_limit,time_limit
+B_crossing_002,moving obstacle,"(2,)",41,12,7,emergency_stops,True,0.059840502688798335,time_limit,collision,time_limit,time_limit
+B_crossing_003,moving obstacle,"(2,)",35,8,8,emergency_stops,True,0.05984050268879898,collision,collision,time_limit,time_limit
+B_crossing_004,moving obstacle,"(2,)",37,12,7,emergency_stops,True,0.0598405026888019,time_limit,collision,time_limit,time_limit
+B_crossing_005,moving obstacle,"(2,)",37,11,8,emergency_stops,True,0.05984050268878696,collision,collision,time_limit,time_limit
+B_crossing_006,moving obstacle,"(2,)",57,17,8,emergency_stops,True,0.0598405026888029,time_limit,collision,time_limit,time_limit
+B_crossing_008,moving obstacle,"(2,)",62,17,7,emergency_stops,True,0.05984050268880073,collision,collision,time_limit,time_limit
+B_crossing_010,moving obstacle,"(2,)",39,10,7,emergency_stops,True,0.0598405026887932,collision,collision,time_limit,time_limit
+B_mixed_013,moving obstacle,"(2,)",54,15,7,emergency_stops,True,0.059840502688796385,collision,collision,time_limit,time_limit

@@ -1,0 +1,62 @@
+{
+  "overall": {
+    "primary": true,
+    "checks": {
+      "no_collision": true,
+      "no_boundary": true,
+      "completion": true,
+      "tracking": true
+    },
+    "preservation": {
+      "following": true,
+      "mae": true
+    },
+    "tracking_preserved": true,
+    "failures": []
+  },
+  "empty": {
+    "primary": true,
+    "checks": {
+      "no_collision": true,
+      "no_boundary": true,
+      "completion": true,
+      "tracking": true
+    },
+    "preservation": {
+      "following": true,
+      "mae": true
+    },
+    "tracking_preserved": true,
+    "failures": []
+  },
+  "multiple": {
+    "primary": true,
+    "checks": {
+      "no_collision": true,
+      "no_boundary": true,
+      "completion": true,
+      "tracking": true
+    },
+    "preservation": {
+      "following": true,
+      "mae": true
+    },
+    "tracking_preserved": true,
+    "failures": []
+  },
+  "single": {
+    "primary": true,
+    "checks": {
+      "no_collision": true,
+      "no_boundary": true,
+      "completion": true,
+      "tracking": true
+    },
+    "preservation": {
+      "following": true,
+      "mae": true
+    },
+    "tracking_preserved": true,
+    "failures": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "config_sha256": "2ff13c0a4967da47d0066e6b632f334e9b955c1369954fcf8ae694c448091cb1",
+  "forecast": {
+    "ticks": 15,
+    "margin": 0.05,
+    "acceleration": 0.09,
+    "unknown_speed": 0.4,
+    "speeds": [
+      0.3,
+      0.6
+    ],
+    "turns": [
+      -1.5,
+      -0.8,
+      0.0,
+      0.8,
+      1.5
+    ],
+    "delays": [
+      3,
+      6,
+      9
+    ]
+  },
+  "module": "4acd8b20d791b35e68a1146764a7b93adfa9796afba5891d3d8e82b421bd929f",
+  "model": "92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc"
+}

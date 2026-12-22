@@ -1,0 +1,1 @@
+policy,family,budget,world,step,x,y,tx,ty,distance,obstacle,boundary,reward,v_cmd,w_cmd,dv,dw,v,w,step_us,candidate_command_v,candidate_command_w,nominal_command_v,nominal_command_w,executed_command_v,executed_command_w,proposed_residual_v,proposed_residual_w,applied_residual_v,applied_residual_w,mode,reason,nominal_rejection,proposed_norm,applied_v_abs,applied_w_abs

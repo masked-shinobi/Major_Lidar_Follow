@@ -1,0 +1,204 @@
+{
+  "A": {
+    "overall": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": -0.23333333333333375,
+      "vs_hybrid_v2_mae": 0.0011616807944383398,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 20.588888888888892,
+      "mae_delta_m": -0.04801161262426856,
+      "failed_scenarios": []
+    },
+    "constant": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 0.16666666666666666,
+      "vs_hybrid_v2_mae": -0.00010571535577365056,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 27.833333333333332,
+      "mae_delta_m": -0.05607434028829117,
+      "failed_scenarios": []
+    },
+    "direction": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": -0.38888888888889045,
+      "vs_hybrid_v2_mae": 0.003931196205310382,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 25.333333333333332,
+      "mae_delta_m": -0.030528652819140634,
+      "failed_scenarios": []
+    },
+    "gradual": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": -0.2222222222222232,
+      "vs_hybrid_v2_mae": 0.000566932219663784,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 16.72222222222222,
+      "mae_delta_m": -0.06070412121472307,
+      "failed_scenarios": []
+    },
+    "stop_resume": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": -0.6666666666666657,
+      "vs_hybrid_v2_mae": 0.0007993176099740489,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 23.055555555555554,
+      "mae_delta_m": -0.028756432545934286,
+      "failed_scenarios": []
+    },
+    "sudden": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": -0.05555555555555595,
+      "vs_hybrid_v2_mae": 0.0006166732930171342,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 10.0,
+      "mae_delta_m": -0.06399451625325359,
+      "failed_scenarios": []
+    }
+  },
+  "B": {
+    "overall": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 6.159274430757745,
+      "vs_hybrid_v2_mae": -0.06793523056211904,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 20.12222222222222,
+      "mae_delta_m": -0.04976121161315949,
+      "failed_scenarios": []
+    },
+    "crossing": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 21.236461347824154,
+      "vs_hybrid_v2_mae": -0.23449351441022698,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 6.799999999999999,
+      "mae_delta_m": -0.04752750272277796,
+      "failed_scenarios": []
+    },
+    "mixed": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 1.0222222222222228,
+      "vs_hybrid_v2_mae": -0.011438953370357165,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 24.711111111111112,
+      "mae_delta_m": -0.0473410928721636,
+      "failed_scenarios": []
+    },
+    "multiple": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 0.7358024691358025,
+      "vs_hybrid_v2_mae": -0.01532237619691863,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 19.6,
+      "mae_delta_m": -0.03807218053155039,
+      "failed_scenarios": []
+    },
+    "single": {
+      "primary": true,
+      "checks": {
+        "no_collision": true,
+        "no_boundary": true,
+        "completion": true,
+        "tracking": true
+      },
+      "preservation": true,
+      "passed": true,
+      "vs_hybrid_v2_pp": 1.6426116838487972,
+      "vs_hybrid_v2_mae": -0.010486078270973384,
+      "safety_passed": true,
+      "tracking_passed": true,
+      "following_delta_pp": 29.37777777777778,
+      "mae_delta_m": -0.06610407032614601,
+      "failed_scenarios": []
+    }
+  }
+}

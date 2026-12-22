@@ -1,0 +1,40 @@
+{
+  "accounting": {
+    "successful_resets": {
+      "5": 233,
+      "6": 249,
+      "7": 243
+    },
+    "finished_episodes": {
+      "5": 233,
+      "6": 249,
+      "7": 242
+    },
+    "terminated_episodes": {
+      "5": 17,
+      "6": 25,
+      "7": 82
+    },
+    "truncated_episodes": {
+      "5": 216,
+      "6": 224,
+      "7": 160
+    },
+    "interrupted_episodes": {
+      "5": 0,
+      "6": 0,
+      "7": 1
+    },
+    "transitions": {
+      "5": 34062,
+      "6": 35183,
+      "7": 30755
+    },
+    "current_world_id": null,
+    "total_transitions": 100000
+  },
+  "timesteps": 100000,
+  "updates": 24750,
+  "alpha": 0.041247591376304626,
+  "seconds": 910.8555216999994
+}

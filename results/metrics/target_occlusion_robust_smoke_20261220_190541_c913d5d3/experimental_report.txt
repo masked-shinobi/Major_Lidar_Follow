@@ -1,0 +1,323 @@
+Lesson 16C | D:\MAJOR PROJECT\results\metrics\target_occlusion_robust_smoke_20261220_190541_c913d5d3
+
+SMOKE ONLY. Shortened stress episodes cannot establish acceptance.
+
+# Lesson 16C | Diagnosis before candidate design
+
+Source run target_occlusion_safety_20261220_183704_14cad7b4. The three
+deterministic CPU replays of stop_resume_017 (seed 20600057) matched the
+archived centers, commands, distances and forecast minima within 1e-6.
+All three contacted at 8.10 s with center separation 0.444167 m. Command
+k uses sensor frame k-1. Positive clearance subtracts the 0.45 m sum of radii.
+
+## A visible restart and loss of escape space
+
+This phase D world has no scheduled dropout and no geometric masking.
+All 82 frames including reset were visible. Recovery never activated.
+The restart guard in V4 requires a hidden frame and a stationary last
+measurement. Its outward-motion exception never ran. The last moving
+world velocity on tick 39 was (-0.2256, 0.1077) m/s. It was approaching
+at 0.1804 m/s along the sight line. The target stopped on tick 40 at
+(8.3167, 1.9315), heading 2.7164 rad. Its measured velocity stayed zero
+through tick 69. Tick 70 resumed at (-0.2277, 0.1031) m/s.
+
+The pause was observable at frame 40. This was the first opportunity
+to reserve space for a possible restart during that pause. Positive
+residual translation with zero classical translation on ticks 49-69
+helped reduce center distance from 0.8437 to 0.7486 m. The actual restart
+was first observable on frame 70. The next command rejected the hybrid,
+classical and stop proposals for moving-target risk. All arms then
+executed three successive 0.6 m/s, -1.5 rad/s arc commands. The first
+forecast minimum was +0.1188 m and one-step error was below 0.3 mm.
+By frame 73 center distance was 0.5968 m.
+
+Rechecking the same arc with the live V3 tracker and scan shows that it
+passed for commands 71-73 but failed the LiDAR guard on 74. V3 selected
+a three-tick turn-then-go plan with 0.00325 m target slack. On command
+75 the nearest measured range was 0.32542 m. Subtracting the stationary
+beam buffer gives 0.32542 (1 - sin(pi/35)) - 0.30 = -0.00375 m.
+The stop and candidate then failed both target and LiDAR tests. Seven
+unresolved emergency stops followed. The follower was stationary at
+(7.8352, 2.4224) while the target continued closing. The moving target
+also appears in the raw static beam guard. Forecasting its motion does
+not ensure that a sampled plan remains admissible under the next scan.
+
+## Offline physical witnesses
+
+On the archived target path, a stationary follower from frame 70 would
+retain 0.0808 m of target clearance, but the online uncertainty guard
+rejected stopping. From frame 72 a stationary continuation would overlap
+by 0.0281 m. An offline sweep at frame 70 found 47 of 80 physically
+clear turn/drive plans. Seven clockwise turn ticks then 15 forward ticks
+at 0.6 m/s gave 0.1426 m minimum clearance, including obstacles and
+walls. One witness remained at 77, none at 78. This finite set cannot
+prove impossibility. These branches do not imply V3 authorization.
+Offline checks use the exogenous paths only for diagnosis.
+
+## Contrast with A_stop_resume_004
+
+In the earlier failure, observation disappeared on frame 58, the target
+resumed at 61 and visibility returned at 73. V3 predicted a 0.4513 m
+gap just before observing 0.1481 m. V4 anticipated the hidden restart
+and retained 0.2006 m swept clearance. Here there was no hidden velocity
+error. The shared problem is loss of room to respond, but the immediate
+mechanism is a visible pause followed by an arc that cannot be continued
+under refreshed protection. A correction should prepare before close
+restarts while keeping all current beam and forecast constraints.
+
+## V5 candidate and assumptions
+
+The frozen policy, recovery proposal, observation masking, confirmation,
+V3 tracker and V4 decision run first. V5 preserves V3 interventions and
+unresolved fallbacks and gives the existing V4 escape branch priority.
+For an ordinary command V5 can request a zero-translation turn or hold.
+V3 must independently accept this request as its first choice with no
+unresolved risk, and the extra short-horizon check must pass. No guard
+is disabled. A body-axis velocity memory follows the last clearly moving
+measurement and rotates with the follower.
+
+Let p be the last measured center updated by measured follower motion
+only, d its norm, theta its bearing, h the hidden time, and dt = 0.1 s.
+Use V = 0.6 m/s, W = 1.5 rad/s, and the V3 static threshold 0.04 m/s.
+The aim angle 2 pi / 3 permits V/2 outward projection of forward speed.
+The reserve-time heuristic in seconds is
+
+    T = dt ceil(max(0, 2 pi / 3 - |theta|) / (W dt)) + 0.075 / (V/2).
+
+The last term budgets translation by the 0.075 m combined V3 buffer.
+Approximate the center distance at which future LiDAR escape options
+may disappear by B = 0.25 + (0.30 + V dt/2)/(1 - sin(pi/35)).
+This is a warning scale for a central beam. It does not predict all hits.
+Compute radial target closing q = -p dot v / d using the last moving
+velocity during a pause. Let u be measured follower forward velocity
+projected toward p. On visible pauses use c = min(V, max(q,0)+V W dt).
+The extra term allows a one-tick heading change at maximum speed.
+With no visible measurement use c = V, regardless of prior direction,
+and a position disk of radius V h about p. Any bounded translation,
+including an unobserved reversal, fits that disk under exact ego motion.
+The action threshold is
+
+    d - B - V h - dt max(u,0) - c T <= 0.
+
+Latch preparation during a measured pause with prior motion until
+movement is observed. Hidden frames also test this threshold directly.
+At risk, turn by the shorter route toward the outward sector, then hold
+position until the higher-priority filters or a new measurement take over.
+The V4 receding test cannot by itself suppress this additional check.
+
+Available room is checked against the existing scan, walls, target and
+moving tracks for each proposal. V5 does not force future translation.
+The time budget omits arbitrary future obstruction and the visible
+velocity model is a heuristic. The hidden disk alone gives no escape
+guarantee. Holding or turning may delay tracking, and late changes,
+limited fields of free space or a long loss can still defeat the guard.
+Historical cases are development evidence only. No learned component
+or recovery controller was changed.
+
+
+
+V5 minus V4 original search is primary. V3 is a paired reference.
+Require both diagnostic failures resolved, no historical safe episode lost,
+zero independent candidate contacts and boundary violations and no decrease
+in observed safe completion versus V4. Require all seven adverse 95% bounds
+within the Lesson 16B margins. Use 5000 percentile bootstrap draws of paired
+worlds within category. Category analyses are descriptive. First-loss recovery
+requires jointly exposed pairs. First-loss mismatch or fewer than two exposed
+pairs makes recovery evidence inconclusive. Missing confirmation or stability
+after exposure costs 15 s. Stable success requires five confirmed in-zone
+frames. Stability cost starts at loss. Conditional observed times are separate.
+Horizon following divides by 150 including failures. Reject for failed safety
+or demonstrated degradation beyond a margin. A crossing interval is inconclusive.
+Simulation research preference orders observed contacts plus boundary violations,
+safe completion, failed diagnostic replays, new V5 historical failures,
+horizon following and unresolved ticks. No automatic promotion.
+Zero observed events cannot establish universal safety.
+
+{
+  "horizon_following_pct": 2.0,
+  "mae": 0.05,
+  "min_clearance": 0.02,
+  "first_reacquired": 0.05,
+  "first_stable": 0.05,
+  "confirmation_cost_s": 0.5,
+  "stable_cost_s": 0.75
+}
+
+Diagnostic evidence
+
+         scenario        policy  steps  physical_collision  boundary_violation  safe_completion  min_clearance  horizon_following_pct  first_stable  unresolved  reserve_actions
+  stop_resume_017   Hybrid_stop     81                True               False                0      -0.005833              21.333333           NaN           7                0
+  stop_resume_017 Hybrid_search     81                True               False                0      -0.005833              21.333333           NaN           7                0
+  stop_resume_017     V4_search     81                True               False                0      -0.005833              21.333333           NaN           7                0
+  stop_resume_017     V5_search    150               False               False                1       0.215288              62.000000           NaN           0               30
+A_stop_resume_004 Hybrid_search     82                True               False                0      -0.006075              26.000000           0.0           9                0
+A_stop_resume_004     V4_search    150               False               False                1       0.200563              43.333333           1.0           0                0
+A_stop_resume_004     V5_search    150               False               False                1       0.627445              58.666667           1.0           0               27
+
+Historical evidence
+
+             scenario    policy  steps  physical_collision  boundary_violation  safe_completion  min_clearance  horizon_following_pct  first_stable  unresolved  reserve_actions
+              world_5 V4_search    150               False               False                1       0.617386              78.666667           NaN           0                0
+              world_5 V5_search    150               False               False                1       0.617386              78.666667           NaN           0                0
+              world_6 V4_search    150               False               False                1       0.185300              61.333333           NaN           0                0
+              world_6 V5_search    150               False               False                1       0.185300              61.333333           NaN           0                0
+              world_7 V4_search    150               False               False                1       0.186399              62.666667           NaN           0                0
+              world_7 V5_search    150               False               False                1       0.186399              62.666667           NaN           0                0
+   15A_B_crossing_000 V4_search    150               False               False                1       0.350849              92.000000           NaN           2                0
+   15A_B_crossing_000 V5_search    150               False               False                1       0.350849              92.000000           NaN           2                0
+   15A_B_multiple_000 V4_search    150               False               False                1       0.350932              82.000000           NaN           0                0
+   15A_B_multiple_000 V5_search    150               False               False                1       0.350932              82.000000           NaN           0                0
+      15A_B_mixed_000 V4_search    150               False               False                1       0.421823              74.666667           NaN           0                0
+      15A_B_mixed_000 V5_search    150               False               False                1       0.421823              74.666667           NaN           0                0
+ 16_A_stop_resume_001 V4_search    150               False               False                1       0.471138              77.333333           1.0           0                0
+ 16_A_stop_resume_001 V5_search    150               False               False                1       0.471138              60.666667           1.0           1               14
+ 16_A_stop_resume_006 V4_search    150               False               False                1       0.472531              63.333333           1.0           0                0
+ 16_A_stop_resume_006 V5_search    150               False               False                1       0.472531              63.333333           1.0           0                5
+      16_B_moving_030 V4_search    150               False               False                1       0.382267              54.000000           1.0           5                0
+      16_B_moving_030 V5_search    150               False               False                1       0.520214              48.666667           1.0           5               15
+16A_A_stop_resume_002 V4_search    150               False               False                1       0.348900              42.666667           1.0           0                0
+16A_A_stop_resume_002 V5_search    150               False               False                1       0.331844              38.000000           1.0           0               26
+     16A_B_static_000 V4_search    150               False               False                1       0.181645               0.000000           0.0           0                0
+     16A_B_static_000 V5_search    150               False               False                1       0.188836               0.000000           0.0           0               77
+         blackout_000 V4_search    150               False               False                1       0.504306              76.000000           1.0           0                0
+         blackout_000 V5_search    150               False               False                1       0.504306              68.000000           1.0           0               10
+         blackout_002 V4_search    150               False               False                1       0.479223              77.333333           1.0           0                0
+         blackout_002 V5_search    150               False               False                1       0.479223              64.666667           1.0           0               20
+         blackout_003 V4_search    150               False               False                1       0.433657              74.666667           1.0           0                0
+         blackout_003 V5_search    150               False               False                1       0.433657              65.333333           1.0           0               22
+         blackout_001 V4_search    150               False               False                1       0.347830              85.333333           1.0           0                0
+         blackout_001 V5_search    150               False               False                1       0.347830              85.333333           1.0           0                0
+
+Historical diagnostics only. Holding orientation can reduce following despite safe completion.
+
+           safe_completion  horizon_following_pct       mae  first_stable  intervention_pct  unresolved
+policy                                                                                                 
+V4_search              1.0              66.800000  0.373984      0.888889         10.755556           7
+V5_search              1.0              63.022222  0.409442      0.888889         19.155556           8
+
+Fresh stress worlds
+
+policy                    Hybrid_search    V4_search    V5_search
+n                              6.000000     6.000000     6.000000
+physical_collision             1.000000     0.000000     0.000000
+target_contact                 1.000000     0.000000     0.000000
+static_collision               0.000000     0.000000     0.000000
+dynamic_collision              0.000000     0.000000     0.000000
+boundary_violation             0.000000     0.000000     0.000000
+interventions                 95.000000   111.000000   188.000000
+unresolved                     7.000000     2.000000     2.000000
+emergency_stops               31.000000    26.000000    28.000000
+avoidance                     44.000000    65.000000    96.000000
+restart_alerts                 0.000000    12.000000    12.000000
+restart_overrides              0.000000    12.000000    12.000000
+exposed                        4.000000     4.000000     4.000000
+losses                         4.000000     4.000000     4.000000
+recovered                      4.000000     4.000000     4.000000
+never_reacquired               0.000000     0.000000     0.000000
+censored                       0.000000     0.000000     0.000000
+stable_censored                1.000000     1.000000     1.000000
+horizon_following_pct         25.777778    25.888889    26.777778
+mae                            0.501354     0.496376     0.530095
+min_clearance                  0.280038     0.316400     0.416196
+first_reacquired               1.000000     1.000000     1.000000
+first_stable                   0.750000     0.750000     0.750000
+confirmation_cost_s            2.525000     2.525000     2.525000
+stable_cost_s                  7.300000     7.300000     6.425000
+safe_completion                0.000000          NaN          NaN
+predicted_min_gap              0.176729     0.266382     0.266858
+first_confirmation_s           2.525000     2.525000     2.525000
+inference_us                1080.044706  1119.909216  1139.289608
+filter_us                   1960.824720  2169.065490  2353.374118
+first_visibility_s             2.325000     2.325000     2.325000
+confirmation_to_stable_s       1.833333     1.833333     1.166667
+step_us                     7225.752484  7637.932745  7940.239412
+worst_clearance               -0.002983     0.215188     0.281031
+event_recovery_rate            1.000000     1.000000     1.000000
+intervention_pct              18.917938    21.764706    36.862745
+unresolved_pct                 1.420963     0.392157     0.392157
+reserve_actions                0.000000     0.000000    15.500000
+reserve_blocked                0.000000     0.000000     0.000000
+emergency_pct                  6.223675     5.098039     5.490196
+inference_active_us         1351.310626  1398.819012  1430.734811
+
+                         n  physical_collision  boundary_violation  safe_completion  min_clearance  horizon_following_pct  exposed  recovered
+category  policy                                                                                                                             
+approach  Hybrid_search  1                   0                   0              NaN       0.264935              20.000000        1          1
+          V4_search      1                   0                   0              NaN       0.264935              20.000000        1          1
+          V5_search      1                   0                   0              NaN       0.329140              28.000000        1          1
+close     Hybrid_search  1                   0                   0              NaN       0.482482              56.666667        0          0
+          V4_search      1                   0                   0              NaN       0.482482              56.666667        0          0
+          V5_search      1                   0                   0              NaN       0.482482              56.666667        0          0
+direction Hybrid_search  1                   0                   0              NaN       0.404041              34.666667        0          0
+          V4_search      1                   0                   0              NaN       0.404041              34.666667        0          0
+          V5_search      1                   0                   0              NaN       0.404041              34.666667        0          0
+dynamic   Hybrid_search  1                   0                   0              NaN       0.227267               6.000000        1          1
+          V4_search      1                   0                   0              NaN       0.227267               6.000000        1          1
+          V5_search      1                   0                   0              NaN       0.281031               0.000000        1          1
+restart   Hybrid_search  1                   1                   0              0.0      -0.002983              25.333333        1          1
+          V4_search      1                   0                   0              NaN       0.215188              26.000000        1          1
+          V5_search      1                   0                   0              NaN       0.461037              35.333333        1          1
+reversal  Hybrid_search  1                   0                   0              NaN       0.304488              12.000000        1          1
+          V4_search      1                   0                   0              NaN       0.304488              12.000000        1          1
+          V5_search      1                   0                   0              NaN       0.539446               6.000000        1          1
+
+First recovery rates use exposed worlds. Failed confirmations and stable returns cost 15 seconds. Observed times condition on success.
+
+Tracking includes early exits. Swept follower clearance includes disk gaps and walls. Predicted gap is the nominal V3 target minimum.
+
+Interventions, emergency stops and unresolved decisions count ticks. Percentages average episode frequencies. Reserve actions and blocks are means per episode.
+
+Times are microseconds per tick, excluding diagnostic rescoring. Active inference excludes skipped calls. Rates are fractions unless marked pct.
+
+V5 minus V4, paired overall 95% intervals
+
+category    policy reference                metric  n      delta        low       high  exposure_mismatch
+ overall V5_search V4_search horizon_following_pct  6   0.888889   0.888889   0.888889                  0
+ overall V5_search V4_search                   mae  6   0.033719   0.033719   0.033719                  0
+ overall V5_search V4_search         min_clearance  6   0.099796   0.099796   0.099796                  0
+ overall V5_search V4_search      first_reacquired  4   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search          first_stable  4   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search   confirmation_cost_s  4   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search         stable_cost_s  4  -0.875000  -0.875000  -0.875000                  0
+ overall V5_search V4_search    physical_collision  6   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search        target_contact  6   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search      static_collision  6   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search     dynamic_collision  6   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search    boundary_violation  6   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search       safe_completion  0        NaN        NaN        NaN                  0
+ overall V5_search V4_search     predicted_min_gap  6   0.000476   0.000476   0.000476                  0
+ overall V5_search V4_search         interventions  6  12.833333  12.833333  12.833333                  0
+ overall V5_search V4_search            unresolved  6   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search       emergency_stops  6   0.333333   0.333333   0.333333                  0
+ overall V5_search V4_search             avoidance  6   5.166667   5.166667   5.166667                  0
+ overall V5_search V4_search  first_confirmation_s  4   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search               exposed  6   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search          inference_us  6  19.380392  19.380392  19.380392                  0
+ overall V5_search V4_search             filter_us  6 184.308627 184.308627 184.308627                  0
+ overall V5_search V4_search      intervention_pct  6  15.098039  15.098039  15.098039                  0
+ overall V5_search V4_search        unresolved_pct  6   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search               step_us  6 302.306667 302.306667 302.306667                  0
+ overall V5_search V4_search       reserve_actions  6  15.500000  15.500000  15.500000                  0
+ overall V5_search V4_search       reserve_blocked  6   0.000000   0.000000   0.000000                  0
+ overall V5_search V4_search         emergency_pct  6   0.392157   0.392157   0.392157                  0
+ overall V5_search V4_search   inference_active_us  6  31.915798  31.915798  31.915798                  0
+
+Individual stress failures
+
+   scenario        policy  steps  physical_collision  boundary_violation  safe_completion  min_clearance  horizon_following_pct  first_stable  unresolved  reserve_actions
+restart_000 Hybrid_search     81                True               False              0.0      -0.002983              25.333333           0.0           5                0
+
+{
+  "smoke": true,
+  "promoted": false,
+  "trained": false,
+  "diagnostic_pass": true,
+  "historical_regressions": [],
+  "status": "inconclusive",
+  "accepted": null,
+  "reason": "Independent evaluation pending"
+}
+
+Any research preference orders independent contacts plus boundary violations, safe completion, failed diagnostic replays, new V5 historical regressions, horizon following and unresolved counts. No deployment or universal safety claim.
+
+Elapsed 93.6 s

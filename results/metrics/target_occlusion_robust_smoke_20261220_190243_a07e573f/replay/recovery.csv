@@ -1,0 +1,4 @@
+phase,scenario,category,seed,policy,loss,first_visible,reacquired,stable,hidden_ticks,end,lost_s,visibility_s,reacquire_s,stable_s,censored,stable_censored,censor_reason
+A,A_stop_resume_004,medium,1760028,Hybrid_search,58,73,75,,15,82,1.7000000000000002,1.5,1.7000000000000002,,False,True,collision
+A,A_stop_resume_004,medium,1760028,V4_search,58,73,75,83.0,15,83,1.7000000000000002,1.5,1.7000000000000002,0.8,False,False,
+A,A_stop_resume_004,medium,1760028,V5_search,58,73,75,104.0,15,104,1.7000000000000002,1.5,1.7000000000000002,2.9000000000000004,False,False,

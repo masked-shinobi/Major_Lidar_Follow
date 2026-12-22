@@ -1,0 +1,56 @@
+{
+  "smoke": true,
+  "controller_accepted": null,
+  "promoted": false,
+  "retrained": false,
+  "status": "smoke only",
+  "comparisons": {
+    "A": {
+      "test": "Hybrid V5 Full",
+      "reference": "Classical V5",
+      "scope": "Overall",
+      "status": "not evaluated",
+      "endpoints": {
+        "horizon_following_pct": "not evaluated"
+      },
+      "safety_pass": null,
+      "nondegradation": null
+    },
+    "B": {
+      "test": "Hybrid V5 Full",
+      "reference": "Hybrid V5 Stop",
+      "scope": "Occlusion",
+      "status": "not evaluated",
+      "endpoints": {
+        "horizon_following_pct": "not evaluated",
+        "first_stable": "not evaluated"
+      },
+      "safety_pass": null,
+      "nondegradation": null
+    },
+    "C": {
+      "test": "Hybrid V4",
+      "reference": "Hybrid V3",
+      "scope": "Overall",
+      "status": "not evaluated",
+      "endpoints": {
+        "physical_collision": "not evaluated",
+        "min_clearance": "not evaluated"
+      },
+      "safety_pass": null,
+      "nondegradation": null
+    },
+    "D": {
+      "test": "Hybrid V5 Full",
+      "reference": "Hybrid V4",
+      "scope": "Overall",
+      "status": "not evaluated",
+      "endpoints": {
+        "physical_collision": "not evaluated",
+        "min_clearance": "not evaluated"
+      },
+      "safety_pass": null,
+      "nondegradation": null
+    }
+  }
+}

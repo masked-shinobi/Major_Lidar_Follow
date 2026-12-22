@@ -1,0 +1,9 @@
+phase,scenario,category,seed,policy,step,visible
+A,A_stop_resume_008,long,1610032,Classical_stop,0,True
+A,A_stop_resume_008,long,1610032,Classical_stop,33,False
+A,A_stop_resume_008,long,1610032,Classical_search,0,True
+A,A_stop_resume_008,long,1610032,Classical_search,33,False
+A,A_stop_resume_008,long,1610032,Hybrid_stop,0,True
+A,A_stop_resume_008,long,1610032,Hybrid_stop,33,False
+A,A_stop_resume_008,long,1610032,Hybrid_search,0,True
+A,A_stop_resume_008,long,1610032,Hybrid_search,33,False

@@ -1,0 +1,16 @@
+phase,scenario,category,seed,policy,loss,first_visible,reacquired,stable,hidden_ticks,end,lost_s,visibility_s,reacquire_s,stable_s,censored,stable_censored,censor_reason
+A,occlusion_000,Occlusion,42700125,Classical V5,59,64.0,66.0,70.0,5,70,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_000,Occlusion,42700125,Hybrid V3,59,64.0,66.0,70.0,5,70,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_000,Occlusion,42700125,Hybrid V4,59,64.0,66.0,70.0,5,70,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_000,Occlusion,42700125,Hybrid V5 Stop,59,64.0,66.0,70.0,5,70,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+A,occlusion_000,Occlusion,42700125,Hybrid V5 Full,59,64.0,66.0,70.0,5,70,0.7000000000000001,0.5,0.7000000000000001,0.4,False,False,
+B,occlusion_010,Occlusion,42702000,Classical V5,25,,,,61,85,6.0,,,,True,False,smoke_limit
+B,occlusion_010,Occlusion,42702000,Hybrid V3,24,,,,62,85,6.1000000000000005,,,,True,False,smoke_limit
+B,occlusion_010,Occlusion,42702000,Hybrid V4,24,,,,62,85,6.1000000000000005,,,,True,False,smoke_limit
+B,occlusion_010,Occlusion,42702000,Hybrid V5 Stop,24,,,,62,85,6.1000000000000005,,,,True,False,smoke_limit
+B,occlusion_010,Occlusion,42702000,Hybrid V5 Full,24,,,,62,85,6.1000000000000005,,,,True,False,smoke_limit
+B,occlusion_015,Occlusion,42702030,Classical V5,14,41.0,43.0,78.0,27,78,2.9000000000000004,2.7,2.9000000000000004,3.5,False,False,
+B,occlusion_015,Occlusion,42702030,Hybrid V3,14,39.0,41.0,68.0,25,68,2.7,2.5,2.7,2.7,False,False,
+B,occlusion_015,Occlusion,42702030,Hybrid V4,14,39.0,41.0,68.0,25,68,2.7,2.5,2.7,2.7,False,False,
+B,occlusion_015,Occlusion,42702030,Hybrid V5 Stop,14,39.0,41.0,75.0,25,75,2.7,2.5,2.7,3.4000000000000004,False,False,
+B,occlusion_015,Occlusion,42702030,Hybrid V5 Full,14,39.0,41.0,73.0,25,73,2.7,2.5,2.7,3.2,False,False,

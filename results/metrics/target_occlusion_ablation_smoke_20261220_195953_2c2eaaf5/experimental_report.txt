@@ -1,0 +1,390 @@
+Lesson 17 | D:\MAJOR PROJECT\results\metrics\target_occlusion_ablation_smoke_20261220_195953_2c2eaaf5
+
+SMOKE ONLY. No independent evidence. Shortened follow-up cannot establish safe completion.
+
+V5 remains a simulation research candidate. Lesson 16C was inconclusive. No physical approval or automatic promotion.
+
+The classical backbone and V3 protection are shared. This design cannot measure their absolute effect against no controller or no shield.
+
+Predeclared contrasts use test minus reference. A estimates the incremental
+residual effect on horizon following across all worlds. B uses the occlusion
+category for horizon following and first-loss stable recovery. C and D test
+physical collision probability and mean minimum clearance across all worlds.
+Use 5000 paired bootstrap resamples within category and two-sided 95% percentile
+intervals. Seven primary tests share Bonferroni family error 0.05. Use adjusted
+percentile intervals for continuous endpoints and exact two-sided paired
+discordance tests for binary endpoints. Other intervals are descriptive.
+Require at least two paired observations. Pairwise SD and Cohen dz use ddof=1.
+A zero SD gives undefined dz. Constant bootstrap intervals cannot prove equivalence.
+Practical thresholds are 2 following points, 0.05 stable success, 0.02 m clearance
+and one collision per 120 worlds. Require the favorable adjusted bound to exceed
+the threshold for practical improvement. For binary outcomes also require the
+exact test. Negative supported effects are degradation. Otherwise inconclusive.
+A positive component conclusion requires a supported primary improvement, no
+supported primary degradation, zero contacts or boundary violations in the test
+arm, no lower observed completion and all applicable 95% non-degradation bounds
+within the seven inherited margins in the primary scope. Different first loss
+exposure or fewer than two recovery pairs makes recovery non-degradation
+inconclusive. Conditional times require joint successes. Missing first milestones
+after loss cost 15 s. Unexposed recovery metrics are undefined. Safety and
+horizon tracking retain every world. No controller acceptance or promotion.
+
+{
+  "base": 42700000,
+  "generator": {
+    "per_a": 60,
+    "per_b": 5,
+    "seed_a": 42700000,
+    "seed_b": 42701000,
+    "mover_min": 0.1,
+    "mover_max": 0.2,
+    "slow": 0.12,
+    "fast": 0.38,
+    "turn": 0.45,
+    "attempts": 4000
+  },
+  "static": "constant indices 0..59 by i modulo 3 (0, 1, 3 disks)",
+  "dynamic": "5 each single, crossing, multiple and mixed, full detection",
+  "varied": "first 5 each gradual, stop_resume, sudden and direction (0,1,3,0,1 disks)",
+  "occlusion": "stop_resume indices 5..14. Start resume tick minus 4, length 5/15/25 cyclic. Geometric indices 0..4 and 30..34 with base +2000",
+  "horizon": 150,
+  "dt": 0.1,
+  "nominal_target": [
+    0.25,
+    0.2
+  ],
+  "geometry": "World 05 and sim.valid, see architecture document",
+  "smoke_selection": "first per category plus both geometric types"
+}
+
+{
+  "horizon_following_pct": 2.0,
+  "mae": 0.05,
+  "min_clearance": 0.02,
+  "first_reacquired": 0.05,
+  "first_stable": 0.05,
+  "confirmation_cost_s": 0.5,
+  "stable_cost_s": 0.75
+}
+
+Overall
+
+policy                       Classical V5    Hybrid V3    Hybrid V4  Hybrid V5 Stop  Hybrid V5 Full
+n                                8.000000     8.000000     8.000000        8.000000        8.000000
+physical_collision               0.000000     0.000000     0.000000        0.000000        0.000000
+physical_collision_sd            0.000000     0.000000     0.000000        0.000000        0.000000
+physical_collision_n             8.000000     8.000000     8.000000        8.000000        8.000000
+physical_collision_sum           0.000000     0.000000     0.000000        0.000000        0.000000
+target_contact                   0.000000     0.000000     0.000000        0.000000        0.000000
+target_contact_sd                0.000000     0.000000     0.000000        0.000000        0.000000
+target_contact_n                 8.000000     8.000000     8.000000        8.000000        8.000000
+target_contact_sum               0.000000     0.000000     0.000000        0.000000        0.000000
+static_collision                 0.000000     0.000000     0.000000        0.000000        0.000000
+static_collision_sd              0.000000     0.000000     0.000000        0.000000        0.000000
+static_collision_n               8.000000     8.000000     8.000000        8.000000        8.000000
+static_collision_sum             0.000000     0.000000     0.000000        0.000000        0.000000
+dynamic_collision                0.000000     0.000000     0.000000        0.000000        0.000000
+dynamic_collision_sd             0.000000     0.000000     0.000000        0.000000        0.000000
+dynamic_collision_n              8.000000     8.000000     8.000000        8.000000        8.000000
+dynamic_collision_sum            0.000000     0.000000     0.000000        0.000000        0.000000
+boundary_violation               0.000000     0.000000     0.000000        0.000000        0.000000
+boundary_violation_sd            0.000000     0.000000     0.000000        0.000000        0.000000
+boundary_violation_n             8.000000     8.000000     8.000000        8.000000        8.000000
+boundary_violation_sum           0.000000     0.000000     0.000000        0.000000        0.000000
+target_lost                      0.000000     0.000000     0.000000        0.000000        0.000000
+target_lost_sd                   0.000000     0.000000     0.000000        0.000000        0.000000
+target_lost_n                    8.000000     8.000000     8.000000        8.000000        8.000000
+target_lost_sum                  0.000000     0.000000     0.000000        0.000000        0.000000
+safe_completion                 undefined    undefined    undefined       undefined       undefined
+safe_completion_sd              undefined    undefined    undefined       undefined       undefined
+safe_completion_n                0.000000     0.000000     0.000000        0.000000        0.000000
+safe_completion_sum             undefined    undefined    undefined       undefined       undefined
+exposed                          0.375000     0.375000     0.375000        0.375000        0.375000
+exposed_sd                       0.517549     0.517549     0.517549        0.517549        0.517549
+exposed_n                        8.000000     8.000000     8.000000        8.000000        8.000000
+exposed_sum                      3.000000     3.000000     3.000000        3.000000        3.000000
+losses                           0.375000     0.375000     0.375000        0.375000        0.375000
+losses_sd                        0.517549     0.517549     0.517549        0.517549        0.517549
+losses_n                         8.000000     8.000000     8.000000        8.000000        8.000000
+losses_sum                       3.000000     3.000000     3.000000        3.000000        3.000000
+recovered                        0.250000     0.250000     0.250000        0.250000        0.250000
+recovered_sd                     0.462910     0.462910     0.462910        0.462910        0.462910
+recovered_n                      8.000000     8.000000     8.000000        8.000000        8.000000
+recovered_sum                    2.000000     2.000000     2.000000        2.000000        2.000000
+censored                         0.125000     0.125000     0.125000        0.125000        0.125000
+censored_sd                      0.353553     0.353553     0.353553        0.353553        0.353553
+censored_n                       8.000000     8.000000     8.000000        8.000000        8.000000
+censored_sum                     1.000000     1.000000     1.000000        1.000000        1.000000
+never_reacquired                 0.125000     0.125000     0.125000        0.125000        0.125000
+never_reacquired_sd              0.353553     0.353553     0.353553        0.353553        0.353553
+never_reacquired_n               8.000000     8.000000     8.000000        8.000000        8.000000
+never_reacquired_sum             1.000000     1.000000     1.000000        1.000000        1.000000
+stable_censored                  0.000000     0.000000     0.000000        0.000000        0.000000
+stable_censored_sd               0.000000     0.000000     0.000000        0.000000        0.000000
+stable_censored_n                8.000000     8.000000     8.000000        8.000000        8.000000
+stable_censored_sum              0.000000     0.000000     0.000000        0.000000        0.000000
+horizon_censored                 0.000000     0.000000     0.000000        0.000000        0.000000
+horizon_censored_sd              0.000000     0.000000     0.000000        0.000000        0.000000
+horizon_censored_n               8.000000     8.000000     8.000000        8.000000        8.000000
+horizon_censored_sum             0.000000     0.000000     0.000000        0.000000        0.000000
+interventions                   17.750000    13.875000    14.500000       17.250000       23.250000
+interventions_sd                25.426364    13.054145    12.682947       14.547950       24.737190
+interventions_n                  8.000000     8.000000     8.000000        8.000000        8.000000
+interventions_sum              142.000000   111.000000   116.000000      138.000000      186.000000
+unresolved                       0.750000     0.125000     0.125000        0.125000        0.125000
+unresolved_sd                    1.752549     0.353553     0.353553        0.353553        0.353553
+unresolved_n                     8.000000     8.000000     8.000000        8.000000        8.000000
+unresolved_sum                   6.000000     1.000000     1.000000        1.000000        1.000000
+emergency_stops                  2.125000     1.250000     1.250000        1.250000        1.250000
+emergency_stops_sd               4.356850     3.535534     3.535534        3.535534        3.535534
+emergency_stops_n                8.000000     8.000000     8.000000        8.000000        8.000000
+emergency_stops_sum             17.000000    10.000000    10.000000       10.000000       10.000000
+avoidance                        9.750000     6.750000     7.375000       10.375000       10.750000
+avoidance_sd                    11.841211     8.464210     8.245128       12.258379       12.859127
+avoidance_n                      8.000000     8.000000     8.000000        8.000000        8.000000
+avoidance_sum                   78.000000    54.000000    59.000000       83.000000       86.000000
+stopped_ticks                   21.125000    19.750000    19.000000       19.250000       19.000000
+stopped_ticks_sd                25.996909    25.302456    25.450232       25.527296       25.450232
+stopped_ticks_n                  8.000000     8.000000     8.000000        8.000000        8.000000
+stopped_ticks_sum              169.000000   158.000000   152.000000      154.000000      152.000000
+restart_alerts                   0.625000     0.000000     0.625000        0.625000        0.625000
+restart_alerts_sd                1.767767     0.000000     1.767767        1.767767        1.767767
+restart_alerts_n                 8.000000     8.000000     8.000000        8.000000        8.000000
+restart_alerts_sum               5.000000     0.000000     5.000000        5.000000        5.000000
+restart_overrides                0.625000     0.000000     0.625000        0.625000        0.625000
+restart_overrides_sd             1.767767     0.000000     1.767767        1.767767        1.767767
+restart_overrides_n              8.000000     8.000000     8.000000        8.000000        8.000000
+restart_overrides_sum            5.000000     0.000000     5.000000        5.000000        5.000000
+reserve_actions                  9.250000     0.000000     0.000000        3.000000        9.000000
+reserve_actions_sd              20.190167     0.000000     0.000000        5.580579       20.396078
+reserve_actions_n                8.000000     8.000000     8.000000        8.000000        8.000000
+reserve_actions_sum             74.000000     0.000000     0.000000       24.000000       72.000000
+first_reacquired                 0.666667     0.666667     0.666667        0.666667        0.666667
+first_reacquired_sd              0.577350     0.577350     0.577350        0.577350        0.577350
+first_reacquired_n               3.000000     3.000000     3.000000        3.000000        3.000000
+first_stable                     0.666667     0.666667     0.666667        0.666667        0.666667
+first_stable_sd                  0.577350     0.577350     0.577350        0.577350        0.577350
+first_stable_n                   3.000000     3.000000     3.000000        3.000000        3.000000
+first_confirmation_s             1.800000     1.700000     1.700000        1.700000        1.700000
+first_confirmation_s_sd          1.555635     1.414214     1.414214        1.414214        1.414214
+first_confirmation_s_n           2.000000     2.000000     2.000000        2.000000        2.000000
+confirmation_to_stable_s         1.950000     1.550000     1.550000        1.900000        1.800000
+confirmation_to_stable_s_sd      2.192031     1.626346     1.626346        2.121320        1.979899
+confirmation_to_stable_s_n       2.000000     2.000000     2.000000        2.000000        2.000000
+first_visibility_s               1.600000     1.500000     1.500000        1.500000        1.500000
+first_visibility_s_sd            1.555635     1.414214     1.414214        1.414214        1.414214
+first_visibility_s_n             2.000000     2.000000     2.000000        2.000000        2.000000
+confirmation_cost_s              6.200000     6.133333     6.133333        6.133333        6.133333
+confirmation_cost_s_sd           7.700000     7.743600     7.743600        7.743600        7.743600
+confirmation_cost_s_n            3.000000     3.000000     3.000000        3.000000        3.000000
+stable_cost_s                    7.500000     7.166667     7.166667        7.400000        7.333333
+stable_cost_s_sd                 7.014984     7.116413     7.116413        7.040597        7.059981
+stable_cost_s_n                  3.000000     3.000000     3.000000        3.000000        3.000000
+event_rate                       0.666667     0.666667     0.666667        0.666667        0.666667
+event_rate_sd                    0.577350     0.577350     0.577350        0.577350        0.577350
+event_rate_n                     3.000000     3.000000     3.000000        3.000000        3.000000
+horizon_following_pct           13.083333    24.666667    24.666667       24.083333       24.250000
+horizon_following_pct_sd        15.557114    13.874723    13.874723       14.441727       14.262561
+horizon_following_pct_n          8.000000     8.000000     8.000000        8.000000        8.000000
+executed_pct                    23.088235    43.529412    43.529412       42.500000       42.794118
+executed_pct_sd                 27.453731    24.484805    24.484805       25.485401       25.169225
+executed_pct_n                   8.000000     8.000000     8.000000        8.000000        8.000000
+mae                              0.579288     0.538532     0.538539        0.555086        0.550090
+mae_sd                           0.327343     0.309169     0.309160        0.329730        0.322872
+mae_n                            8.000000     8.000000     8.000000        8.000000        8.000000
+distance_sd_m                    0.379540     0.406907     0.407054        0.401630        0.402571
+distance_sd_m_sd                 0.092138     0.105764     0.105682        0.097421        0.098682
+distance_sd_m_n                  8.000000     8.000000     8.000000        8.000000        8.000000
+stable_following_pct            11.083333    22.000000    22.000000       21.416667       21.583333
+stable_following_pct_sd         14.417527    13.314272    13.314272       13.904150       13.717964
+stable_following_pct_n           8.000000     8.000000     8.000000        8.000000        8.000000
+longest_run_s                    1.762500     3.500000     3.500000        3.412500        3.437500
+longest_run_s_sd                 2.250040     2.188280     2.188280        2.260491        2.237305
+longest_run_s_n                  8.000000     8.000000     8.000000        8.000000        8.000000
+min_clearance                    0.520278     0.457380     0.457380        0.479253        0.475649
+min_clearance_sd                 0.176025     0.164913     0.164913        0.164014        0.162550
+min_clearance_n                  8.000000     8.000000     8.000000        8.000000        8.000000
+predicted_min_gap                0.462053     0.448407     0.448407        0.445169        0.444077
+predicted_min_gap_sd             0.273145     0.281407     0.281407        0.283907        0.284812
+predicted_min_gap_n              8.000000     8.000000     8.000000        8.000000        8.000000
+min_target_gap                   0.709098     0.643845     0.643845        0.645235        0.644032
+min_target_gap_sd                0.317716     0.336559     0.336559        0.336093        0.336494
+min_target_gap_n                 8.000000     8.000000     8.000000        8.000000        8.000000
+mean_abs_residual_v              0.000000     0.070115     0.070277        0.069847        0.069841
+mean_abs_residual_v_sd           0.000000     0.022435     0.022330        0.022603        0.022606
+mean_abs_residual_v_n            8.000000     8.000000     8.000000        8.000000        8.000000
+mean_abs_residual_w              0.000000     0.146408     0.145411        0.146464        0.146242
+mean_abs_residual_w_sd           0.000000     0.042506     0.041370        0.041229        0.041143
+mean_abs_residual_w_n            8.000000     8.000000     8.000000        8.000000        8.000000
+clip_delta_v                     0.000000     0.054076     0.054599        0.054394        0.054498
+clip_delta_v_sd                  0.000000     0.024614     0.024536        0.024729        0.024622
+clip_delta_v_n                   8.000000     8.000000     8.000000        8.000000        8.000000
+clip_delta_w                     0.000000     0.114708     0.113250        0.110819        0.111128
+clip_delta_w_sd                  0.000000     0.034833     0.032883        0.032666        0.032883
+clip_delta_w_n                   8.000000     8.000000     8.000000        8.000000        8.000000
+smooth_v                         0.024132     0.024354     0.024194        0.023553        0.023870
+smooth_v_sd                      0.013675     0.009887     0.009800        0.008993        0.009370
+smooth_v_n                       8.000000     8.000000     8.000000        8.000000        8.000000
+smooth_w                         0.117809     0.162077     0.163182        0.149698        0.155226
+smooth_w_sd                      0.093330     0.107219     0.108069        0.099673        0.102122
+smooth_w_n                       8.000000     8.000000     8.000000        8.000000        8.000000
+intervention_pct                20.882353    16.323529    17.058824       20.294118       27.352941
+intervention_pct_sd             29.913370    15.357818    14.921114       17.115236       29.102577
+intervention_pct_n               8.000000     8.000000     8.000000        8.000000        8.000000
+unresolved_pct                   0.882353     0.147059     0.147059        0.147059        0.147059
+unresolved_pct_sd                2.061823     0.415945     0.415945        0.415945        0.415945
+unresolved_pct_n                 8.000000     8.000000     8.000000        8.000000        8.000000
+emergency_pct                    2.500000     1.470588     1.470588        1.470588        1.470588
+emergency_pct_sd                 5.125706     4.159452     4.159452        4.159452        4.159452
+emergency_pct_n                  8.000000     8.000000     8.000000        8.000000        8.000000
+inference_us                     0.000000   747.181765   690.675000      780.136324      761.182353
+inference_us_sd                  0.000000   191.505691   157.376657      184.121357      151.824466
+inference_us_n                   8.000000     8.000000     8.000000        8.000000        8.000000
+inference_active_us             undefined   891.820640   842.807057      943.245033      942.388269
+inference_active_us_sd          undefined   116.083452   174.246910      148.132960      226.103811
+inference_active_us_n            0.000000     8.000000     8.000000        8.000000        8.000000
+filter_us                     1360.076029  1248.078235  1198.435441     1453.353971     1465.423676
+filter_us_sd                   614.383382   319.417365   308.664089      410.578616      532.769396
+filter_us_n                      8.000000     8.000000     8.000000        8.000000        8.000000
+sensor_us                      106.340000    70.380588    85.365588      102.941471       97.976471
+sensor_us_sd                    82.540419    57.710162    52.124095       65.194839       64.182411
+sensor_us_n                      8.000000     8.000000     8.000000        8.000000        8.000000
+control_us                    1606.039265  2267.615441  2142.693382     2516.734265     2501.102500
+control_us_sd                  649.011212   366.118898   323.243114      325.159391      471.553032
+control_us_n                     8.000000     8.000000     8.000000        8.000000        8.000000
+step_us                       4073.841176  4693.625588  4367.084706     4988.772206     4947.704265
+step_us_sd                    1497.424996   715.432392   569.527669      637.313287      965.826271
+step_us_n                        8.000000     8.000000     8.000000        8.000000        8.000000
+wall_us                       5888.225147  6403.582941  6335.623088     6765.702794     6782.434118
+wall_us_sd                    2126.563899  1013.497442  1623.809510      951.014144     1471.568571
+wall_us_n                        8.000000     8.000000     8.000000        8.000000        8.000000
+reward_sum                      84.741178   108.963391   108.703898      104.123047      104.689720
+reward_sum_sd                   60.899712    53.971428    53.580791       61.387788       60.987330
+reward_sum_n                     8.000000     8.000000     8.000000        8.000000        8.000000
+pooled_confirmation              0.666667     0.666667     0.666667        0.666667        0.666667
+worst_clearance                  0.181442     0.171313     0.171313        0.171313        0.171313
+
+By environment
+
+                                n  horizon_following_pct  executed_pct       mae  physical_collision_sum  boundary_violation_sum  safe_completion  min_clearance  exposed_sum  first_reacquired  first_stable  intervention_pct  unresolved_sum
+category        policy                                                                                                                                                                                                                         
+Empty           Classical V5    1              23.333333     41.176471  0.273263                     0.0                     0.0        undefined       0.181442          0.0         undefined     undefined         36.470588             0.0
+                Hybrid V3       1              22.666667     40.000000  0.273716                     0.0                     0.0        undefined       0.171313          0.0         undefined     undefined         49.411765             0.0
+                Hybrid V4       1              22.666667     40.000000  0.273716                     0.0                     0.0        undefined       0.171313          0.0         undefined     undefined         49.411765             0.0
+                Hybrid V5 Stop  1              22.666667     40.000000  0.273716                     0.0                     0.0        undefined       0.171313          0.0         undefined     undefined         49.411765             0.0
+                Hybrid V5 Full  1              22.666667     40.000000  0.273716                     0.0                     0.0        undefined       0.171313          0.0         undefined     undefined         49.411765             0.0
+Single static   Classical V5    1              21.333333     37.647059  0.415187                     0.0                     0.0        undefined       0.670862          0.0         undefined     undefined          0.000000             0.0
+                Hybrid V3       1              38.666667     68.235294  0.360036                     0.0                     0.0        undefined       0.594453          0.0         undefined     undefined          3.529412             0.0
+                Hybrid V4       1              38.666667     68.235294  0.360036                     0.0                     0.0        undefined       0.594453          0.0         undefined     undefined          3.529412             0.0
+                Hybrid V5 Stop  1              38.666667     68.235294  0.360036                     0.0                     0.0        undefined       0.594453          0.0         undefined     undefined          3.529412             0.0
+                Hybrid V5 Full  1              38.666667     68.235294  0.360036                     0.0                     0.0        undefined       0.594453          0.0         undefined     undefined          3.529412             0.0
+Multiple static Classical V5    1               0.000000      0.000000  0.465911                     0.0                     0.0        undefined       0.472003          0.0         undefined     undefined          2.352941             0.0
+                Hybrid V3       1              28.666667     50.588235  0.425391                     0.0                     0.0        undefined       0.472003          0.0         undefined     undefined         10.588235             0.0
+                Hybrid V4       1              28.666667     50.588235  0.425391                     0.0                     0.0        undefined       0.472003          0.0         undefined     undefined         10.588235             0.0
+                Hybrid V5 Stop  1              28.666667     50.588235  0.425391                     0.0                     0.0        undefined       0.472003          0.0         undefined     undefined         10.588235             0.0
+                Hybrid V5 Full  1              28.666667     50.588235  0.425391                     0.0                     0.0        undefined       0.472003          0.0         undefined     undefined         10.588235             0.0
+Dynamic         Classical V5    1               8.000000     14.117647  0.648232                     0.0                     0.0        undefined       0.450042          0.0         undefined     undefined          0.000000             0.0
+                Hybrid V3       1              20.666667     36.470588  0.614045                     0.0                     0.0        undefined       0.350859          0.0         undefined     undefined          9.411765             0.0
+                Hybrid V4       1              20.666667     36.470588  0.614045                     0.0                     0.0        undefined       0.350859          0.0         undefined     undefined          9.411765             0.0
+                Hybrid V5 Stop  1              20.666667     36.470588  0.614045                     0.0                     0.0        undefined       0.350859          0.0         undefined     undefined          9.411765             0.0
+                Hybrid V5 Full  1              20.666667     36.470588  0.614045                     0.0                     0.0        undefined       0.350859          0.0         undefined     undefined          9.411765             0.0
+Varied motion   Classical V5    1               0.000000      0.000000  0.522812                     0.0                     0.0        undefined       0.786792          0.0         undefined     undefined          0.000000             0.0
+                Hybrid V3       1              27.333333     48.235294  0.468674                     0.0                     0.0        undefined       0.707062          0.0         undefined     undefined          7.058824             0.0
+                Hybrid V4       1              27.333333     48.235294  0.468674                     0.0                     0.0        undefined       0.707062          0.0         undefined     undefined          7.058824             0.0
+                Hybrid V5 Stop  1              27.333333     48.235294  0.468674                     0.0                     0.0        undefined       0.707062          0.0         undefined     undefined          7.058824             0.0
+                Hybrid V5 Full  1              27.333333     48.235294  0.468674                     0.0                     0.0        undefined       0.707062          0.0         undefined     undefined          7.058824             0.0
+Occlusion       Classical V5    3              17.333333     30.588235  0.769632                     0.0                     0.0        undefined       0.533695          3.0          0.666667      0.666667         42.745098             6.0
+                Hybrid V3       3              19.777778     34.901961  0.722132                     0.0                     0.0        undefined       0.454450          3.0          0.666667      0.666667         16.862745             1.0
+                Hybrid V4       3              19.777778     34.901961  0.722151                     0.0                     0.0        undefined       0.454450          3.0          0.666667      0.666667         18.823529             1.0
+                Hybrid V5 Stop  3              18.222222     32.156863  0.766276                     0.0                     0.0        undefined       0.512778          3.0          0.666667      0.666667         27.450980             1.0
+                Hybrid V5 Full  3              18.666667     32.941176  0.752953                     0.0                     0.0        undefined       0.503166          3.0          0.666667      0.666667         46.274510             1.0
+
+Means are episode-weighted. Suffixes sd, n and sum give sample SD, contributing episodes and count. Rates are fractions except pct.
+
+Horizon following and stable ticks use 150 steps. Distance SD uses executed frames. Stable ticks count each in-band frame from the fifth consecutive one.
+
+First recovery measures use exposed episodes. Timings in seconds. Confirmation requires three hits and stability five confirmed in-band frames. No exposure means undefined.
+
+Physical clearance is swept follower separation from target and obstacles plus wall checks. Predicted minimum refers to nominal target clearance.
+
+Residual magnitudes include zero commands during loss. Smoothness is mean absolute command change including the initial change from rest.
+
+Control and filter timings are microseconds per tick. Inference includes skipped zeros unless active. Step includes simulation, sensing and control. Wall adds setup and diagnostic rescoring.
+
+Primary results
+
+               metric    conclusion     scope comparison           test      reference  primary  exposure_mismatch  n     delta  sd_difference        dz       low      high  adjusted_low  adjusted_high   exact_p  adjusted_p
+horizon_following_pct not evaluated   Overall          A Hybrid V5 Full   Classical V5     True                  1  8 11.166667      12.213706  0.914273 10.666667 11.916667     10.666667      11.916667 undefined   undefined
+horizon_following_pct not evaluated Occlusion          B Hybrid V5 Full Hybrid V5 Stop     True                  0  3  0.444444       0.769800  0.577350  0.000000  1.333333      0.000000       1.333333 undefined   undefined
+         first_stable not evaluated Occlusion          B Hybrid V5 Full Hybrid V5 Stop     True                  0  3  0.000000       0.000000 undefined  0.000000  0.000000      0.000000       0.000000       1.0         1.0
+   physical_collision not evaluated   Overall          C      Hybrid V4      Hybrid V3     True                  0  8  0.000000       0.000000 undefined  0.000000  0.000000      0.000000       0.000000       1.0         1.0
+        min_clearance not evaluated   Overall          C      Hybrid V4      Hybrid V3     True                  0  8  0.000000       0.000000 undefined  0.000000  0.000000      0.000000       0.000000 undefined   undefined
+   physical_collision not evaluated   Overall          D Hybrid V5 Full      Hybrid V4     True                  0  8  0.000000       0.000000 undefined  0.000000  0.000000      0.000000       0.000000       1.0         1.0
+        min_clearance not evaluated   Overall          D Hybrid V5 Full      Hybrid V4     True                  0  8  0.018269       0.051672  0.353553  0.000000  0.054806      0.000000       0.054806 undefined   undefined
+
+All paired comparisons, including safety and computational costs, are in paired_comparisons.csv.
+
+{
+  "smoke": true,
+  "controller_accepted": null,
+  "promoted": false,
+  "retrained": false,
+  "status": "smoke only",
+  "comparisons": {
+    "A": {
+      "test": "Hybrid V5 Full",
+      "reference": "Classical V5",
+      "scope": "Overall",
+      "status": "not evaluated",
+      "endpoints": {
+        "horizon_following_pct": "not evaluated"
+      },
+      "safety_pass": null,
+      "nondegradation": null
+    },
+    "B": {
+      "test": "Hybrid V5 Full",
+      "reference": "Hybrid V5 Stop",
+      "scope": "Occlusion",
+      "status": "not evaluated",
+      "endpoints": {
+        "horizon_following_pct": "not evaluated",
+        "first_stable": "not evaluated"
+      },
+      "safety_pass": null,
+      "nondegradation": null
+    },
+    "C": {
+      "test": "Hybrid V4",
+      "reference": "Hybrid V3",
+      "scope": "Overall",
+      "status": "not evaluated",
+      "endpoints": {
+        "physical_collision": "not evaluated",
+        "min_clearance": "not evaluated"
+      },
+      "safety_pass": null,
+      "nondegradation": null
+    },
+    "D": {
+      "test": "Hybrid V5 Full",
+      "reference": "Hybrid V4",
+      "scope": "Overall",
+      "status": "not evaluated",
+      "endpoints": {
+        "physical_collision": "not evaluated",
+        "min_clearance": "not evaluated"
+      },
+      "safety_pass": null,
+      "nondegradation": null
+    }
+  }
+}
+
+Individual failures
+
+Empty DataFrame
+Columns: [scenario, seed, policy, steps, termination, min_clearance]
+Index: []
+
+Elapsed 45.5 seconds

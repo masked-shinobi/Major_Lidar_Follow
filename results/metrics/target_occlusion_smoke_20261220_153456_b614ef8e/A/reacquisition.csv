@@ -1,0 +1,5 @@
+phase,scenario,category,seed,policy,loss,first_visible,reacquired,stable,hidden_ticks,end,lost_s,visibility_s,reacquire_s,stable_s,censored,stable_censored,censor_reason
+A,A_stop_resume_008,long,1610032,Classical_stop,33,,,,28,60,2.7,,,,True,False,smoke_limit
+A,A_stop_resume_008,long,1610032,Classical_search,33,,,,28,60,2.7,,,,True,False,smoke_limit
+A,A_stop_resume_008,long,1610032,Hybrid_stop,33,,,,28,60,2.7,,,,True,False,smoke_limit
+A,A_stop_resume_008,long,1610032,Hybrid_search,33,,,,28,60,2.7,,,,True,False,smoke_limit

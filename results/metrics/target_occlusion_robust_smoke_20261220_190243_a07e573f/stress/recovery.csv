@@ -1,0 +1,13 @@
+phase,scenario,category,seed,policy,loss,first_visible,reacquired,stable,hidden_ticks,end,lost_s,visibility_s,reacquire_s,stable_s,censored,stable_censored,censor_reason
+A,restart_000,restart,32600040,Hybrid_search,64,76,78,,12,81,1.4000000000000001,1.2000000000000002,1.4000000000000001,,False,True,collision
+A,restart_000,restart,32600040,V4_search,64,76,78,,12,85,1.4000000000000001,1.2000000000000002,1.4000000000000001,,False,True,smoke_limit
+A,restart_000,restart,32600040,V5_search,64,76,78,83.0,12,83,1.4000000000000001,1.2000000000000002,1.4000000000000001,0.5,False,False,
+A,reversal_000,reversal,32602000,Hybrid_search,17,53,55,71.0,36,71,3.8000000000000003,3.6,3.8000000000000003,1.6,False,False,
+A,reversal_000,reversal,32602000,V4_search,17,53,55,71.0,36,71,3.8000000000000003,3.6,3.8000000000000003,1.6,False,False,
+A,reversal_000,reversal,32602000,V5_search,17,53,55,81.0,36,81,3.8000000000000003,3.6,3.8000000000000003,2.6,False,False,
+A,approach_000,approach,32603000,Hybrid_search,24,42,44,48.0,18,48,2.0,1.8,2.0,0.4,False,False,
+A,approach_000,approach,32603000,V4_search,24,42,44,48.0,18,48,2.0,1.8,2.0,0.4,False,False,
+A,approach_000,approach,32603000,V5_search,24,42,44,48.0,18,48,2.0,1.8,2.0,0.4,False,False,
+B,dynamic_000,dynamic,32605030,Hybrid_search,17,44,46,81.0,27,81,2.9000000000000004,2.7,2.9000000000000004,3.5,False,False,
+B,dynamic_000,dynamic,32605030,V4_search,17,44,46,81.0,27,81,2.9000000000000004,2.7,2.9000000000000004,3.5,False,False,
+B,dynamic_000,dynamic,32605030,V5_search,17,44,46,,27,85,2.9000000000000004,2.7,2.9000000000000004,,False,True,smoke_limit

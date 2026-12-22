@@ -1,0 +1,83 @@
+{
+  "run": "generalization_20261219_204827_d2ef3d5d",
+  "previous": "hybrid_residual_20261219_201427_d44b5d48",
+  "design": {
+    "seed": 1408000,
+    "count": 30,
+    "radius_min": 0.25,
+    "radius_max": 0.45,
+    "distance_min": 1.5,
+    "distance_max": 3.0,
+    "multiple": 3,
+    "attempts": 5000
+  },
+  "bootstrap_seed": 149977,
+  "draws": 5000,
+  "fixed_seed": 42,
+  "device": "cpu",
+  "threads": 2,
+  "horizon": 150,
+  "low_speed": 0.05,
+  "reward": {
+    "tracking_weight": 2.0,
+    "tracking_decay": 2.0,
+    "following_bonus": 1.0,
+    "following_tolerance": 0.2,
+    "heading_weight": 0.2,
+    "linear_change_weight": 0.2,
+    "angular_change_weight": 0.3,
+    "obstacle_weight": 3.0,
+    "obstacle_margin": 0.5,
+    "boundary_weight": 2.0,
+    "boundary_margin": 0.5,
+    "physical_penalty": 250.0,
+    "target_loss_penalty": 250.0
+  },
+  "shield": {
+    "linear": 0.1,
+    "angular": 0.3,
+    "shield": true,
+    "ticks": 3,
+    "margin": 0.025,
+    "radius": 0.2,
+    "controller": {
+      "desired_distance": 1.0,
+      "distance_gain": 1.0,
+      "heading_gain": 2.8,
+      "angular_damping": 0.12,
+      "corridor_half_width": 0.34,
+      "stop_distance": 0.3,
+      "slow_distance": 0.85,
+      "lookahead": 0.76,
+      "reaction_time": 0.2,
+      "heading_samples": 36,
+      "preferred_turn": -1
+    }
+  },
+  "tolerance": 1e-06,
+  "policies": [
+    "Classical",
+    "Shielded",
+    "B60",
+    "Hybrid_080000"
+  ],
+  "models": {
+    "B60": {
+      "path": "D:\\MAJOR PROJECT\\models\\sac_v4_ablation_20261219_150558_06664e77\\B\\step_060000.zip",
+      "sha256": "db4cd34c76c5bc575a3ea732b753473e46aed55c0721fd59cfe482fd06ea7413"
+    },
+    "Hybrid_080000": {
+      "path": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_080000.zip",
+      "sha256": "92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc"
+    }
+  },
+  "versions": {
+    "ir-sim": "2.12.1",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "torch": "2.15.0+cpu",
+    "PyYAML": "6.0.4"
+  }
+}

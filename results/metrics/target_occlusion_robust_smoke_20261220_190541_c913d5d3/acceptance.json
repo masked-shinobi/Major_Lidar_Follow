@@ -1,0 +1,10 @@
+{
+  "smoke": true,
+  "promoted": false,
+  "trained": false,
+  "diagnostic_pass": true,
+  "historical_regressions": [],
+  "status": "inconclusive",
+  "accepted": null,
+  "reason": "Independent evaluation pending"
+}

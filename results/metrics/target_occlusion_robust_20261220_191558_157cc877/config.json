@@ -1,0 +1,178 @@
+{
+  "smoke": false,
+  "limit": 150,
+  "dt": 0.1,
+  "horizon": 150,
+  "arms": [
+    "Hybrid_search",
+    "V4_search",
+    "V5_search"
+  ],
+  "groups": [
+    "restart",
+    "reversal",
+    "approach",
+    "direction",
+    "close",
+    "dynamic"
+  ],
+  "observer": {
+    "confirmation": 3,
+    "predict_ticks": 15,
+    "growth": 0.12,
+    "speed": 0.18,
+    "turn": 0.65,
+    "sweep_ticks": 14,
+    "stable_ticks": 5
+  },
+  "inputs": {
+    "lock": {
+      "v2": {
+        "config_sha256": "2ff13c0a4967da47d0066e6b632f334e9b955c1369954fcf8ae694c448091cb1",
+        "forecast": {
+          "ticks": 15,
+          "margin": 0.05,
+          "acceleration": 0.09,
+          "unknown_speed": 0.4,
+          "speeds": [
+            0.3,
+            0.6
+          ],
+          "turns": [
+            -1.5,
+            -0.8,
+            0.0,
+            0.8,
+            1.5
+          ],
+          "delays": [
+            3,
+            6,
+            9
+          ]
+        },
+        "module": "4acd8b20d791b35e68a1146764a7b93adfa9796afba5891d3d8e82b421bd929f",
+        "model": "92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc"
+      },
+      "v3": {
+        "ticks": 15,
+        "margin": 0.05,
+        "acceleration": 0.09,
+        "unknown_speed": 0.4,
+        "speeds": [
+          0.3,
+          0.6
+        ],
+        "turns": [
+          -1.5,
+          -0.8,
+          0.0,
+          0.8,
+          1.5
+        ],
+        "delays": [
+          3,
+          6,
+          9
+        ],
+        "association": 0.3,
+        "memory": 5,
+        "max_speed": 0.24,
+        "cluster_gap": 0.4,
+        "padding": 0.1,
+        "drift": 0.035,
+        "turn_limit": 0.65,
+        "reserve": 15,
+        "tentative_ticks": 6,
+        "static_threshold": 0.04
+      },
+      "design": {
+        "per_a": 12,
+        "per_b": 15,
+        "seed_a": 1511000,
+        "seed_b": 1512000,
+        "mover_min": 0.1,
+        "mover_max": 0.2,
+        "slow": 0.12,
+        "fast": 0.38,
+        "turn": 0.45,
+        "attempts": 4000
+      },
+      "policies": [
+        "ClassicalV2",
+        "HybridV2",
+        "ClassicalV3",
+        "HybridV3"
+      ],
+      "common": {
+        "tracking_weight": 2.0,
+        "tracking_decay": 2.0,
+        "following_bonus": 1.0,
+        "following_tolerance": 0.2,
+        "heading_weight": 0.2,
+        "linear_change_weight": 0.2,
+        "angular_change_weight": 0.3,
+        "obstacle_weight": 3.0,
+        "obstacle_margin": 0.5,
+        "boundary_weight": 2.0,
+        "boundary_margin": 0.5,
+        "physical_penalty": 250.0,
+        "target_loss_penalty": 250.0
+      },
+      "shield": {
+        "linear": 0.1,
+        "angular": 0.3,
+        "shield": true,
+        "ticks": 3,
+        "margin": 0.025,
+        "radius": 0.2,
+        "controller": {
+          "desired_distance": 1.0,
+          "distance_gain": 1.0,
+          "heading_gain": 2.8,
+          "angular_damping": 0.12,
+          "corridor_half_width": 0.34,
+          "stop_distance": 0.3,
+          "slow_distance": 0.85,
+          "lookahead": 0.76,
+          "reaction_time": 0.2,
+          "heading_samples": 36,
+          "preferred_turn": -1
+        }
+      },
+      "source": {
+        "D:\\MAJOR PROJECT\\src\\environments\\dynamic_predictive_safety_filter_eval.py": "ce4b289ed3c157a63b842b1884ad6b94889036125a489a9cbf5de9fd442aeea6",
+        "D:\\MAJOR PROJECT\\src\\environments\\dynamic_predictive_safety_filter.py": "1db5106c7dffa05ce70ce5026c824e47b34c21591abf719d333712292a36dd1f",
+        "D:\\MAJOR PROJECT\\src\\environments\\dynamic_environment_evaluation.py": "4c7d8d55cc166ad1d52f016d9918f6d3eca70176265e9f072b478235b41c1f22",
+        "D:\\MAJOR PROJECT\\results\\metrics\\dynamic_environment_evaluation_20261219_213222_7a499ec0\\episodes.csv": "33a106081bca072134c706d6a0e070207caccdbd4a74de9a097c88b47b34c13e",
+        "D:\\MAJOR PROJECT\\results\\metrics\\dynamic_environment_evaluation_20261219_213222_7a499ec0\\scenario_manifest.json": "b5489f32ebf4cf1735890d93436b39cf2331254b610bf4d38c465e023df6a5e1",
+        "D:\\MAJOR PROJECT\\results\\metrics\\dynamic_environment_evaluation_20261219_213222_7a499ec0\\trajectories.csv": "60c16e3994b032cd3e2d4d427d5812adb8ac008b241c04a900da4f2558d133d0",
+        "D:\\MAJOR PROJECT\\results\\metrics\\dynamic_environment_evaluation_20261219_213222_7a499ec0\\failure_windows.csv": "e846e0adb7b6790218f247f02caa8d9410e78dae758a339ddfce404981cb7daa",
+        "D:\\MAJOR PROJECT\\results\\metrics\\dynamic_environment_evaluation_20261219_213222_7a499ec0\\safety_interventions.csv": "87140aa57b42e52371fce9929434c5a6506702c3f2cabd5a29c190d49fb8ab11",
+        "D:\\MAJOR PROJECT\\results\\metrics\\dynamic_environment_evaluation_20261219_213222_7a499ec0\\target_motion_schedules.csv": "cadb9b9e6685909526ebfc4b71e8e2689e12c6c8c80ee926df58413ab1755ba3",
+        "D:\\MAJOR PROJECT\\results\\metrics\\dynamic_environment_evaluation_20261219_213222_7a499ec0\\dynamic_obstacle_schedules.csv": "7e0556db43c924afe54f54527f98829c5c95f627d45b91545ee8e4f7b67969ca"
+      }
+    },
+    "checkpoint": "D:\\MAJOR PROJECT\\models\\hybrid_residual_20261219_201427_d44b5d48\\Hybrid\\step_080000.zip",
+    "sources": {
+      "target_occlusion_eval.py": "435a8b420b4ea02729258a58d804173d402ca31a3cb92ac39387a9ba599a3d17",
+      "target_occlusion.py": "40eb1422a2810705e86645c3af2a689f85c5e35b9754eaa929204114e593f112",
+      "05_moving_target_lidar.yaml": "01752f29c74212323daaf088afc74e37473210a0a136a1a2530ce37caf14dc72",
+      "frozen_filter.json": "7750f3d09dbdbae565f8de69a5372085444647b444636ed66588de32d8ebea24"
+    }
+  },
+  "angle": 2.0943951023931953,
+  "bootstrap_seed": 160316,
+  "draws": 5000,
+  "protocol": "V5 minus V4 original search is primary. V3 is a paired reference.\nRequire both diagnostic failures resolved, no historical safe episode lost,\nzero independent candidate contacts and boundary violations and no decrease\nin observed safe completion versus V4. Require all seven adverse 95% bounds\nwithin the Lesson 16B margins. Use 5000 percentile bootstrap draws of paired\nworlds within category. Category analyses are descriptive. First-loss recovery\nrequires jointly exposed pairs. First-loss mismatch or fewer than two exposed\npairs makes recovery evidence inconclusive. Missing confirmation or stability\nafter exposure costs 15 s. Stable success requires five confirmed in-zone\nframes. Stability cost starts at loss. Conditional observed times are separate.\nHorizon following divides by 150 including failures. Reject for failed safety\nor demonstrated degradation beyond a margin. A crossing interval is inconclusive.\nSimulation research preference orders observed contacts plus boundary violations,\nsafe completion, failed diagnostic replays, new V5 historical failures,\nhorizon following and unresolved ticks. No automatic promotion.\nZero observed events cannot establish universal safety.",
+  "margins": {
+    "horizon_following_pct": 2.0,
+    "mae": 0.05,
+    "min_clearance": 0.02,
+    "first_reacquired": 0.05,
+    "first_stable": 0.05,
+    "confirmation_cost_s": 0.5,
+    "stable_cost_s": 0.75
+  },
+  "threads": 1
+}
