@@ -1,0 +1,25 @@
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Python 3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]
+ir-sim 2.12.1
+numpy 2.5.5
+torch 2.15.0+cpu
+stable-baselines3 2.9.2
+pytest 9.2.0
+dpkg-query: no packages found matching gz-harmonic
+dpkg-query: no packages found matching libgz-sim8
+ros-jazzy-ros-gz-bridge	1.0.25-1noble.20261105.093704
+ros-jazzy-gz-sim-vendor	0.0.13-1noble.20261031.125555
+ros-jazzy-gz-transport-vendor	0.0.9-1noble.20261031.122401
+8.15.0

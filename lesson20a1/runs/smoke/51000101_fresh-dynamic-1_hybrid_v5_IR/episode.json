@@ -1,0 +1,1 @@
+{"scenario": "fresh-dynamic-1", "mode": "hybrid_v5", "sim": "IR", "reason": "horizon", "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747", "initial": {"f": [2.0, 5.0, 0.0], "t": [4.0, 5.0, 0.0], "diagnostics": {"f_contact": false, "t_contact": false}}, "active_s": 3.0623244359994715, "steps": 150, "elapsed": 3.182973908000349, "skipped": 0, "events": []}

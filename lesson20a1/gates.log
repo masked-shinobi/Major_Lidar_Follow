@@ -1,0 +1,2 @@
+hybrid_adaptive_21 retain V4 ['restart safety', 'both collision replays reached horizon', 'collision replay safety and deadline', 'ir completed', 'gazebo completed', 'seeds completed', 'practical tracking improvement']
+hybrid_selective_21 retain V4 ['ir completed', 'gazebo completed', 'seeds completed']

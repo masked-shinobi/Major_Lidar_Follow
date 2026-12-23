@@ -1,0 +1,26 @@
+                              ticks  adaptive  predictive
+seed     mode                                            
+42       hybrid_adaptive_21     450         9           0
+         hybrid_selective_21    450         0          21
+         hybrid_tracking        450         0           0
+         hybrid_v4              450         0           0
+         hybrid_v5              450         0           0
+         hybrid_v6              450         0           0
+51000101 hybrid_adaptive_21     450         4           0
+         hybrid_selective_21    450         0          20
+         hybrid_tracking        450         0           0
+         hybrid_v4              450         0           0
+         hybrid_v5              450         0           0
+         hybrid_v6              450         0           0
+51000102 hybrid_adaptive_21     450         5           0
+         hybrid_selective_21    450         0          22
+         hybrid_tracking        450         0           0
+         hybrid_v4              450         0           0
+         hybrid_v5              450         0           0
+         hybrid_v6              450         0           0
+51000103 hybrid_adaptive_21     450         4           0
+         hybrid_selective_21    450         0          21
+         hybrid_tracking        450         0           0
+         hybrid_v4              450         0           0
+         hybrid_v5              450         0           0
+         hybrid_v6              450         0           0

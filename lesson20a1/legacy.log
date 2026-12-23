@@ -1,0 +1,150 @@
+2026-12-22 17:32 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'stop_resume_017', 'mode': 'Guarded', 'steps': 150, 'gap': 0.2003612602640818, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 15.918585999315837, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'stop_resume_017', 'mode': 'Reserve', 'steps': 150, 'gap': 0.24391897002169466, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 13.274818000354571, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'stop_resume_017', 'mode': 'Tracking', 'steps': 150, 'gap': 0.2003612602640818, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 18.866290000005392, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'stop_resume_017', 'mode': 'SafetyV6', 'steps': 150, 'gap': 0.24391897002169466, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 19.855295000525075, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'stop_resume_017', 'mode': 'AdaptiveTracking', 'steps': 150, 'gap': 0.2100028525232827, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 11.20737700148311, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'stop_resume_017', 'mode': 'SelectiveSafety', 'steps': 150, 'gap': 0.24391897002169466, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 11.510608001117362, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'A_stop_resume_004', 'mode': 'Guarded', 'steps': 150, 'gap': 0.21675462489021707, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 12.716326998997829, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'A_stop_resume_004', 'mode': 'Reserve', 'steps': 150, 'gap': 0.656037707706346, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 10.802791999594774, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'A_stop_resume_004', 'mode': 'Tracking', 'steps': 150, 'gap': 0.21675462489021707, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 11.774855998737621, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'A_stop_resume_004', 'mode': 'SafetyV6', 'steps': 150, 'gap': 0.656037707706346, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 8.435503001237521, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:32 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'A_stop_resume_004', 'mode': 'AdaptiveTracking', 'steps': 150, 'gap': 0.21295463162545974, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 9.680986000603298, 'reason': 'time_limit'}
+2026-12-22 17:32 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000101, 'scenario': 'A_stop_resume_004', 'mode': 'SelectiveSafety', 'steps': 150, 'gap': 0.656037707706346, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 10.936511000181781, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'stop_resume_017', 'mode': 'Guarded', 'steps': 150, 'gap': 0.2340350054096904, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 9.467887999562663, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'stop_resume_017', 'mode': 'Reserve', 'steps': 150, 'gap': 0.2680514632233739, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 8.0867489996308, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'stop_resume_017', 'mode': 'Tracking', 'steps': 150, 'gap': 0.2340350054096904, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 13.068865000605001, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'stop_resume_017', 'mode': 'SafetyV6', 'steps': 150, 'gap': 0.2680514632233739, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 10.070013999211369, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'stop_resume_017', 'mode': 'AdaptiveTracking', 'steps': 150, 'gap': 0.2340350054096904, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 8.743399999730173, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'stop_resume_017', 'mode': 'SelectiveSafety', 'steps': 150, 'gap': 0.2680514632233739, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 11.328067999784253, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'A_stop_resume_004', 'mode': 'Guarded', 'steps': 150, 'gap': 0.19975165721111926, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 9.341492999737966, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'A_stop_resume_004', 'mode': 'Reserve', 'steps': 150, 'gap': 0.6641364153056346, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 6.7207089996372815, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'A_stop_resume_004', 'mode': 'Tracking', 'steps': 150, 'gap': 0.20303495127109233, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 16.809968999950797, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'A_stop_resume_004', 'mode': 'SafetyV6', 'steps': 150, 'gap': 0.6641364153056346, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 16.109828999105957, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'A_stop_resume_004', 'mode': 'AdaptiveTracking', 'steps': 150, 'gap': 0.2032891621884088, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 9.131947999776457, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000102, 'scenario': 'A_stop_resume_004', 'mode': 'SelectiveSafety', 'steps': 150, 'gap': 0.6641364153056346, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 17.775728998458362, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'stop_resume_017', 'mode': 'Guarded', 'steps': 150, 'gap': 0.21280405792230978, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 31.876470000497648, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'stop_resume_017', 'mode': 'Reserve', 'steps': 150, 'gap': 0.2715277428125473, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 17.842905001089093, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'stop_resume_017', 'mode': 'Tracking', 'steps': 150, 'gap': 0.21280405792230978, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 20.390968000356224, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'stop_resume_017', 'mode': 'SafetyV6', 'steps': 150, 'gap': 0.2715277428125473, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 16.37068700074451, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'stop_resume_017', 'mode': 'AdaptiveTracking', 'steps': 150, 'gap': 0.21280405792230978, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 29.303461000381503, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'stop_resume_017', 'mode': 'SelectiveSafety', 'steps': 150, 'gap': 0.2715277428125473, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 15.82236899957934, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'A_stop_resume_004', 'mode': 'Guarded', 'steps': 150, 'gap': 0.21464013905073692, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 17.339721000098507, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'A_stop_resume_004', 'mode': 'Reserve', 'steps': 150, 'gap': 0.6602002862271987, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 17.30092300022079, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'A_stop_resume_004', 'mode': 'Tracking', 'steps': 150, 'gap': 0.20777770527577005, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 18.238722999740276, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'A_stop_resume_004', 'mode': 'SafetyV6', 'steps': 150, 'gap': 0.6602002862271987, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 15.616898999724071, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'A_stop_resume_004', 'mode': 'AdaptiveTracking', 'steps': 150, 'gap': 0.20142380872686455, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 9.673706999819842, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 51000103, 'scenario': 'A_stop_resume_004', 'mode': 'SelectiveSafety', 'steps': 150, 'gap': 0.6602002862271987, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 6.782183998438995, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | WARNING  | robot_0 collided with robot_1 at state [7.84, 2.42, -2.59]
+2026-12-22 17:33 | WARNING  | robot_1 collided with robot_0 at state [8.03, 2.02, 2.96]
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 8.10 seconds.
+{'seed': 42, 'scenario': 'stop_resume_017', 'mode': 'Guarded', 'steps': 81, 'gap': -0.005832959777510305, 'contact': True, 'boundary': np.False_, 'controller_ms_max': 5.793438000182505, 'reason': 'collision'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 42, 'scenario': 'stop_resume_017', 'mode': 'Reserve', 'steps': 150, 'gap': 0.21528765538256817, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 15.846672000407125, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | WARNING  | robot_0 collided with robot_1 at state [7.84, 2.42, -2.59]
+2026-12-22 17:33 | WARNING  | robot_1 collided with robot_0 at state [8.03, 2.02, 2.96]
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 8.10 seconds.
+{'seed': 42, 'scenario': 'stop_resume_017', 'mode': 'Tracking', 'steps': 81, 'gap': -0.005832959777510305, 'contact': True, 'boundary': np.False_, 'controller_ms_max': 17.749338998328312, 'reason': 'collision'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 42, 'scenario': 'stop_resume_017', 'mode': 'SafetyV6', 'steps': 150, 'gap': 0.21528765538256817, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 15.475739000976318, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | WARNING  | robot_0 collided with robot_1 at state [7.84, 2.42, -2.59]
+2026-12-22 17:33 | WARNING  | robot_1 collided with robot_0 at state [8.03, 2.02, 2.96]
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 8.10 seconds.
+{'seed': 42, 'scenario': 'stop_resume_017', 'mode': 'AdaptiveTracking', 'steps': 81, 'gap': -0.005832959777510305, 'contact': True, 'boundary': np.False_, 'controller_ms_max': 15.504725999562652, 'reason': 'collision'}
+2026-12-22 17:33 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+{'seed': 42, 'scenario': 'stop_resume_017', 'mode': 'SelectiveSafety', 'steps': 150, 'gap': 0.21528765538256817, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 17.69738800066989, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 42, 'scenario': 'A_stop_resume_004', 'mode': 'Guarded', 'steps': 150, 'gap': 0.20056303515416624, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 18.98188300037873, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 42, 'scenario': 'A_stop_resume_004', 'mode': 'Reserve', 'steps': 150, 'gap': 0.6274449804423792, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 15.637876998880529, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 42, 'scenario': 'A_stop_resume_004', 'mode': 'Tracking', 'steps': 150, 'gap': 0.20056303515416624, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 16.734945000280277, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 42, 'scenario': 'A_stop_resume_004', 'mode': 'SafetyV6', 'steps': 150, 'gap': 0.6274449804423792, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 14.532495999446837, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 42, 'scenario': 'A_stop_resume_004', 'mode': 'AdaptiveTracking', 'steps': 150, 'gap': 0.21129538060773428, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 14.609485000619316, 'reason': 'time_limit'}
+2026-12-22 17:33 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 17:33 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+{'seed': 42, 'scenario': 'A_stop_resume_004', 'mode': 'SelectiveSafety', 'steps': 150, 'gap': 0.6274449804423792, 'contact': False, 'boundary': np.False_, 'controller_ms_max': 7.915607999166241, 'reason': 'time_limit'}

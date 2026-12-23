@@ -1,0 +1,222 @@
+F..............F........................................................ [ 32%]
+..........................F........................................F.... [ 65%]
+........F............................................................... [ 97%]
+...F.                                                                    [100%]
+=================================== FAILURES ===================================
+___________________________ test_checkpoint_contract ___________________________
+
+    def test_checkpoint_contract():
+>       fn, arch = a.compatibility()
+                   ^^^^^^^^^^^^^^^^^
+
+tests/test_architecture_ablation.py:32: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/environments/architecture_ablation.py:194: in compatibility
+    frozen = prev.prev.integrity()
+             ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def integrity():
+        lock = json.loads((PREVIOUS / "frozen_filter.json").read_text())
+        if lock != json.loads(json.dumps(prior.lock())):
+>           raise ValueError("Lesson 15A lock changed")
+E           ValueError: Lesson 15A lock changed
+
+src/environments/target_occlusion_eval.py:40: ValueError
+____________________________ test_fixed_and_frozen _____________________________
+
+models = <function frozen.<locals>.<lambda> at 0x7c667ecc1c60>
+
+    def test_fixed_and_frozen(models):
+>       data=d.fixed_check(models)
+             ^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_dynamic_environment_evaluation.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/environments/dynamic_environment_evaluation.py:452: in fixed_check
+    assert ev.verify(rows,True)
+           ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+e =          policy scenario  ...  actual_gap_mean   filter_us
+0   ClassicalV1  world_5  ...         0.806824         NaN
+..._7  ...         1.024944  585.068380
+11     HybridV2  world_7  ...         0.889502  500.497053
+
+[12 rows x 54 columns]
+fixed_world = True
+
+    def verify(e,fixed_world=False):
+        path=h.PRIOR if fixed_world else OLD
+        previous=pd.read_csv(path/"episodes.csv")
+        if fixed_world:
+            previous["scenario"]=previous.world.map(lambda x:f"world_{x}")
+        for row in e[e.policy.str.endswith("V1")].itertuples():
+            name=h.HYBRID if row.policy=="HybridV1" else "Shielded"
+            ref=previous[(previous.policy==name)&(previous.scenario==row.scenario)].iloc[0]
+            for metric in ("steps","following_pct","mae","common_reward","completed","unsafe"):
+>               np.testing.assert_allclose(float(getattr(row,metric)),float(ref[metric]),rtol=0,atol=TOL)
+E               AssertionError: 
+E               Not equal to tolerance rtol=0, atol=1e-06
+E               
+E               Mismatched elements: 1 / 1 (100%)
+E               Max absolute difference among violations: 1.71923082e-06
+E               Max relative difference among violations: 8.88212728e-09
+E                ACTUAL: array(193.560707)
+E                DESIRED: array(193.560706)
+
+src/environments/predictive_safety_filter_eval.py:264: AssertionError
+----------------------------- Captured stdout call -----------------------------
+2026-12-22 17:30 | INFO     | Simulation environment '05_moving_target_lidar' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '05_moving_target_lidar' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '05_moving_target_lidar' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '05_moving_target_lidar' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '05_moving_target_lidar' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '05_moving_target_lidar' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '05_moving_target_lidar' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '05_moving_target_lidar' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '06_single_static_obstacle' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '06_single_static_obstacle' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '06_single_static_obstacle' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '06_single_static_obstacle' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '06_single_static_obstacle' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '06_single_static_obstacle' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '06_single_static_obstacle' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '06_single_static_obstacle' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '07_multiple_static_obstacles' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '07_multiple_static_obstacles' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '07_multiple_static_obstacles' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '07_multiple_static_obstacles' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '07_multiple_static_obstacles' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '07_multiple_static_obstacles' ended. Total time 15.00 seconds.
+2026-12-22 17:30 | INFO     | Simulation environment '07_multiple_static_obstacles' started. Step time 0.100 s.
+2026-12-22 17:30 | INFO     | Simulation Environment '07_multiple_static_obstacles' ended. Total time 15.00 seconds.
+___________ test_world_configuration_and_observation[world2-layout2] ___________
+
+world = PosixPath('/mnt/d/MAJOR PROJECT/simulations/2d/worlds/07_multiple_static_obstacles.yaml')
+layout = [(3, 2, 0.35), (3, 3.35, 0.4), (4.4, 1.05, 0.32)]
+
+    @pytest.mark.parametrize(
+        ("world", "layout"), [(V2_WORLD, []), (DEFAULT_WORLD, SINGLE_LAYOUT), (MULTIPLE, MULTIPLE_LAYOUT)]
+    )
+    def test_world_configuration_and_observation(world, layout):
+        actual = yaml.safe_load(world.read_text())
+        actual.pop("obstacle", None)
+        assert actual == yaml.safe_load(V2_WORLD.read_text())
+        instance = MovingTargetFollowingEnvV3(world)
+        try:
+            observation, info = instance.reset(seed=42)
+            assert observation.shape == (42,) and observation.dtype == np.float32
+            assert instance.observation_space.contains(observation)
+            assert instance.action_space.shape == (2,)
+            np.testing.assert_array_equal(observation[:36], (info["lidar_ranges"] / 6).astype(np.float32))
+            obstacles = instance.sim.obstacle_list
+            assert len(obstacles) == info["obstacle_count"] == len(layout)
+            for obstacle, (x, y, radius) in zip(obstacles, layout, strict=True):
+                assert obstacle.static and obstacle.shape == "circle"
+                np.testing.assert_array_equal(obstacle.state[:, 0], [x, y, 0])
+>               assert obstacle.radius == radius
+E               assert np.float64(0.4000000000000001) == 0.4
+E                +  where np.float64(0.4000000000000001) = <irsim.world.obstacles.obstacle_static.ObjectStatic object at 0x7c6676f77ce0>.radius
+
+tests/test_moving_target_following_env_v3.py:72: AssertionError
+----------------------------- Captured stdout call -----------------------------
+2026-12-22 17:31 | INFO     | Simulation environment '07_multiple_static_obstacles' started. Step time 0.100 s.
+2026-12-22 17:31 | INFO     | Simulation Environment '07_multiple_static_obstacles' ended. Total time 0.00 seconds.
+________________________________ test_reference ________________________________
+
+    def test_reference():
+>       c = tr.config(False)
+            ^^^^^^^^^^^^^^^^
+
+tests/test_multiseed_validation.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/environments/multiseed_training.py:108: in config
+    verify(
+src/environments/multiseed_training.py:47: in verify
+    require(h.digest(root / key) == digest, f"Changed file {key}")
+            ^^^^^^^^^^^^^^^^^^^^
+src/environments/randomized_generalization.py:37: in digest
+    with path.open("rb") as stream:
+         ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/d/MAJOR PROJECT/src\\agents\\obstacle_aware_controller.py')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/d/MAJOR PROJECT/src\\agents\\obstacle_aware_controller.py'
+
+/usr/lib/python3.12/pathlib.py:1015: FileNotFoundError
+________________________ test_audit_and_frozen_archive _________________________
+
+    def test_audit_and_frozen_archive():
+>       assert ev.history()["frozen"]["checkpoint"].endswith("step_080000.zip")
+               ^^^^^^^^^^^^
+
+tests/test_occlusion_refinement.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/environments/occlusion_refinement_eval.py:58: in history
+    if not manifest["unchanged"] or prev.integrity() != manifest["verified"]:
+                                    ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def integrity():
+        lock = json.loads((PREVIOUS / "frozen_filter.json").read_text())
+        if lock != json.loads(json.dumps(prior.lock())):
+>           raise ValueError("Lesson 15A lock changed")
+E           ValueError: Lesson 15A lock changed
+
+src/environments/target_occlusion_eval.py:40: ValueError
+___________________________ test_frozen_smoke_report ___________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-baska/pytest-6/test_frozen_smoke_report0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7c6676f05700>
+
+    def test_frozen_smoke_report(tmp_path, monkeypatch):
+        monkeypatch.setattr(ev, "ROOT", tmp_path)
+        start = ev.perf_counter()
+>       folder, policy, initial = ev.setup(True)
+                                  ^^^^^^^^^^^^^^
+
+tests/test_target_occlusion.py:157: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/environments/target_occlusion_eval.py:57: in setup
+    initial = integrity()
+              ^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def integrity():
+        lock = json.loads((PREVIOUS / "frozen_filter.json").read_text())
+        if lock != json.loads(json.dumps(prior.lock())):
+>           raise ValueError("Lesson 15A lock changed")
+E           ValueError: Lesson 15A lock changed
+
+src/environments/target_occlusion_eval.py:40: ValueError
+=============================== warnings summary ===============================
+tests/test_mixed_world_following_env_v4.py::test_environment_checkers[check_env0]
+  /home/baska/major_robot_ws/py312/lib/python3.12/site-packages/gymnasium/utils/env_checker.py:445: UserWarning: [33mWARN: The environment (<MixedWorldFollowingEnvV4<MixedWorldFollowingEnv instance>>) is different from the unwrapped version (<MixedWorldFollowingEnv instance>). This could effect the environment checker as the environment most likely has a wrapper applied to it. We recommend using the raw environment for `check_env` using `env.unwrapped`.[0m
+    logger.warn(
+
+tests/test_moving_target_following_env_v4.py::test_environment_checkers[check_env0]
+  /home/baska/major_robot_ws/py312/lib/python3.12/site-packages/gymnasium/utils/env_checker.py:445: UserWarning: [33mWARN: The environment (<MovingTargetFollowingEnvV4<MovingTargetFollowingEnvV3 instance>>) is different from the unwrapped version (<MovingTargetFollowingEnvV3 instance>). This could effect the environment checker as the environment most likely has a wrapper applied to it. We recommend using the raw environment for `check_env` using `env.unwrapped`.[0m
+    logger.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_architecture_ablation.py::test_checkpoint_contract - ValueE...
+FAILED tests/test_dynamic_environment_evaluation.py::test_fixed_and_frozen - ...
+FAILED tests/test_moving_target_following_env_v3.py::test_world_configuration_and_observation[world2-layout2]
+FAILED tests/test_multiseed_validation.py::test_reference - FileNotFoundError...
+FAILED tests/test_occlusion_refinement.py::test_audit_and_frozen_archive - Va...
+FAILED tests/test_target_occlusion.py::test_frozen_smoke_report - ValueError:...
+6 failed, 215 passed, 2 warnings in 387.44s (0:06:27)

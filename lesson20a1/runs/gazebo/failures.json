@@ -1,0 +1,27 @@
+[
+  {
+    "folder": "51000101_fresh-occlusion-1_hybrid_selective_21_Gazebo",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 36,
+        "first_visible": 57,
+        "reacquired": 59,
+        "stable": null,
+        "hidden_ticks": 21,
+        "end": 150,
+        "lost_s": 2.3000000000000003,
+        "visibility_s": 2.1,
+        "reacquire_s": 2.3000000000000003,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  }
+]

@@ -1,0 +1,653 @@
+FFFF..FFF..F..........FFFFFFFF.FF.F..............                        [100%]
+=================================== FAILURES ===================================
+_________________________________ test_sac[42] _________________________________
+
+seed = 42
+
+    @pytest.mark.parametrize('seed',archived.SEEDS)
+    def test_sac(seed):
+>       p = Policy('hybrid_v5',seed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+/home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 42
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 42
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+______________________________ test_sac[51000101] ______________________________
+
+seed = 51000101
+
+    @pytest.mark.parametrize('seed',archived.SEEDS)
+    def test_sac(seed):
+>       p = Policy('hybrid_v5',seed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+/home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+______________________________ test_sac[51000102] ______________________________
+
+seed = 51000102
+
+    @pytest.mark.parametrize('seed',archived.SEEDS)
+    def test_sac(seed):
+>       p = Policy('hybrid_v5',seed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+/home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000102
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000102
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+______________________________ test_sac[51000103] ______________________________
+
+seed = 51000103
+
+    @pytest.mark.parametrize('seed',archived.SEEDS)
+    def test_sac(seed):
+>       p = Policy('hybrid_v5',seed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+/home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000103
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000103
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+____________________ test_against_archived_loop[hybrid_v4] _____________________
+
+mode = 'hybrid_v4'
+
+    @pytest.mark.parametrize('mode',['classical_v4','classical_v5','hybrid_v4','hybrid_v5'])
+    def test_against_archived_loop(mode):
+        layout = scene('Multiple static obstacles')
+>       original = archived.Simulation(layout,mode.replace('_',' ').title())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+apps/interactive_robot_sim/simulation.py:136: in __init__
+    path, sha = checkpoint(seed)
+                ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+____________________ test_against_archived_loop[hybrid_v5] _____________________
+
+mode = 'hybrid_v5'
+
+    @pytest.mark.parametrize('mode',['classical_v4','classical_v5','hybrid_v4','hybrid_v5'])
+    def test_against_archived_loop(mode):
+        layout = scene('Multiple static obstacles')
+>       original = archived.Simulation(layout,mode.replace('_',' ').title())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+apps/interactive_robot_sim/simulation.py:136: in __init__
+    path, sha = checkpoint(seed)
+                ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+_________________________ test_censorship_and_recovery _________________________
+
+    def test_censorship_and_recovery():
+        f = [2.,5.,0.]
+        objects = [dict(xy=[3.,5.],radius=.36)]
+        a,visible = measure(np.ones(36),f,[4,5,0],None,objects,False)
+        b,_ = measure(np.full(36,3.),f,[9,5,0],None,objects,True)
+        assert not visible
+        np.testing.assert_array_equal(a,b)
+        assert not a[36:40].any()
+>       p = Policy('hybrid_v5',51000101)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py:61: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+_________________ test_reverse_slip_is_clipped_to_archived_low _________________
+
+    def test_reverse_slip_is_clipped_to_archived_low():
+        x,_ = measure(np.full(36,6.),[1.999,5,0],[4,5,0],([2,5,0],[4,5,0]),[],False)
+        assert x[40]==0
+>       assert Policy('hybrid_v5',51000101).step(x,True)[2]['inference_ms'] is not None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py:100: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+_________________________ test_contract[hybrid_v6-42] __________________________
+
+seed = 42, mode = 'hybrid_v6'
+
+    @pytest.mark.parametrize('seed',sim.SEEDS)
+    @pytest.mark.parametrize('mode',['hybrid_v6','hybrid_tracking'])
+    def test_contract(seed,mode):
+>       p=StudyPolicy(mode,seed)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 42
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 42
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+______________________ test_contract[hybrid_v6-51000101] _______________________
+
+seed = 51000101, mode = 'hybrid_v6'
+
+    @pytest.mark.parametrize('seed',sim.SEEDS)
+    @pytest.mark.parametrize('mode',['hybrid_v6','hybrid_tracking'])
+    def test_contract(seed,mode):
+>       p=StudyPolicy(mode,seed)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+______________________ test_contract[hybrid_v6-51000102] _______________________
+
+seed = 51000102, mode = 'hybrid_v6'
+
+    @pytest.mark.parametrize('seed',sim.SEEDS)
+    @pytest.mark.parametrize('mode',['hybrid_v6','hybrid_tracking'])
+    def test_contract(seed,mode):
+>       p=StudyPolicy(mode,seed)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000102
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000102
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+______________________ test_contract[hybrid_v6-51000103] _______________________
+
+seed = 51000103, mode = 'hybrid_v6'
+
+    @pytest.mark.parametrize('seed',sim.SEEDS)
+    @pytest.mark.parametrize('mode',['hybrid_v6','hybrid_tracking'])
+    def test_contract(seed,mode):
+>       p=StudyPolicy(mode,seed)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000103
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000103
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+______________________ test_contract[hybrid_tracking-42] _______________________
+
+seed = 42, mode = 'hybrid_tracking'
+
+    @pytest.mark.parametrize('seed',sim.SEEDS)
+    @pytest.mark.parametrize('mode',['hybrid_v6','hybrid_tracking'])
+    def test_contract(seed,mode):
+>       p=StudyPolicy(mode,seed)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 42
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 42
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+___________________ test_contract[hybrid_tracking-51000101] ____________________
+
+seed = 51000101, mode = 'hybrid_tracking'
+
+    @pytest.mark.parametrize('seed',sim.SEEDS)
+    @pytest.mark.parametrize('mode',['hybrid_v6','hybrid_tracking'])
+    def test_contract(seed,mode):
+>       p=StudyPolicy(mode,seed)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+___________________ test_contract[hybrid_tracking-51000102] ____________________
+
+seed = 51000102, mode = 'hybrid_tracking'
+
+    @pytest.mark.parametrize('seed',sim.SEEDS)
+    @pytest.mark.parametrize('mode',['hybrid_v6','hybrid_tracking'])
+    def test_contract(seed,mode):
+>       p=StudyPolicy(mode,seed)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000102
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000102
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+___________________ test_contract[hybrid_tracking-51000103] ____________________
+
+seed = 51000103, mode = 'hybrid_tracking'
+
+    @pytest.mark.parametrize('seed',sim.SEEDS)
+    @pytest.mark.parametrize('mode',['hybrid_v6','hybrid_tracking'])
+    def test_contract(seed,mode):
+>       p=StudyPolicy(mode,seed)
+          ^^^^^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000103
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000103
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+___________________________ test_identity[hybrid_v4] ___________________________
+
+mode = 'hybrid_v4'
+
+    @pytest.mark.parametrize('mode',['classical_v4','hybrid_v4','hybrid_v5'])
+    def test_identity(mode):
+>       a,b=[cls(mode,51000101) for cls in [Policy,StudyPolicy]]
+             ^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+___________________________ test_identity[hybrid_v5] ___________________________
+
+mode = 'hybrid_v5'
+
+    @pytest.mark.parametrize('mode',['classical_v4','hybrid_v4','hybrid_v5'])
+    def test_identity(mode):
+>       a,b=[cls(mode,51000101) for cls in [Policy,StudyPolicy]]
+             ^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+_____________________________ test_yield_decision ______________________________
+
+    def test_yield_decision():
+>       p=StudyPolicy('hybrid_v6',51000101)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+lesson20a/test_candidate.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/baska/major_robot_ws/src/follow_sim/nodes/controller.py:19: in __init__
+    path,self.digest = checkpoint(seed)
+                       ^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+seed = 51000101
+
+    def checkpoint(seed):
+        if seed not in SEEDS:
+            raise ValueError("Unknown checkpoint")
+        path = (training.h.FILES[training.h.HYBRID] if seed == 42
+                else PRODUCTION / str(seed) / "step_080000/model.zip")
+        manifest = training.read(EVALUATION / "model_manifest.json")
+        record = manifest[("Historical" if seed == 42 else f"Seed {SEEDS.index(seed)}")]
+        if (record["seed"] != seed or record["steps"] != 80000
+                or Path(record["path"]).name != path.name
+                or training.h.digest(path) != record["sha256"]):
+>           raise ValueError(f"Lesson 18 checkpoint verification failed for {seed}")
+E           ValueError: Lesson 18 checkpoint verification failed for 51000101
+
+apps/interactive_robot_sim/simulation.py:49: ValueError
+=============================== warnings summary ===============================
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: Type google.protobuf.pyext._message.ScalarMapContainer uses PyType_Spec with a metaclass that has custom tp_new. This is deprecated and will no longer be allowed in Python 3.14.
+
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: Type google.protobuf.pyext._message.MessageMapContainer uses PyType_Spec with a metaclass that has custom tp_new. This is deprecated and will no longer be allowed in Python 3.14.
+
+../../../usr/lib/python3/dist-packages/google/protobuf/internal/well_known_types.py:91
+  /usr/lib/python3/dist-packages/google/protobuf/internal/well_known_types.py:91: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    _EPOCH_DATETIME_NAIVE = datetime.datetime.utcfromtimestamp(0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED ../../../home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py::test_sac[42]
+FAILED ../../../home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py::test_sac[51000101]
+FAILED ../../../home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py::test_sac[51000102]
+FAILED ../../../home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py::test_sac[51000103]
+FAILED ../../../home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py::test_against_archived_loop[hybrid_v4]
+FAILED ../../../home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py::test_against_archived_loop[hybrid_v5]
+FAILED ../../../home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py::test_censorship_and_recovery
+FAILED ../../../home/baska/major_robot_ws/src/follow_sim/tests/test_adapter.py::test_reverse_slip_is_clipped_to_archived_low
+FAILED lesson20a/test_candidate.py::test_contract[hybrid_v6-42] - ValueError:...
+FAILED lesson20a/test_candidate.py::test_contract[hybrid_v6-51000101] - Value...
+FAILED lesson20a/test_candidate.py::test_contract[hybrid_v6-51000102] - Value...
+FAILED lesson20a/test_candidate.py::test_contract[hybrid_v6-51000103] - Value...
+FAILED lesson20a/test_candidate.py::test_contract[hybrid_tracking-42] - Value...
+FAILED lesson20a/test_candidate.py::test_contract[hybrid_tracking-51000101]
+FAILED lesson20a/test_candidate.py::test_contract[hybrid_tracking-51000102]
+FAILED lesson20a/test_candidate.py::test_contract[hybrid_tracking-51000103]
+FAILED lesson20a/test_candidate.py::test_identity[hybrid_v4] - ValueError: Le...
+FAILED lesson20a/test_candidate.py::test_identity[hybrid_v5] - ValueError: Le...
+FAILED lesson20a/test_candidate.py::test_yield_decision - ValueError: Lesson ...
+19 failed, 30 passed, 3 warnings in 67.91s (0:01:07)

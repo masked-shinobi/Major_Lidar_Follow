@@ -1,0 +1,784 @@
+[
+  {
+    "folder": "51000101_dynamic-4-F_hybrid_v4_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "unresolved",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [
+      103,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    "contacts": [
+      {
+        "step": 114,
+        "contacts": [
+          [
+            "follower",
+            11.465,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.47,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.475,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.48,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.485,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.49,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.495,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.5,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": true,
+        "t_contact": false,
+        "geometric_contacts": [
+          "follower/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dynamic-4-F_hybrid_v5_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "unresolved",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [
+      103,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    "contacts": [
+      {
+        "step": 114,
+        "contacts": [
+          [
+            "follower",
+            11.465,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.47,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.475,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.48,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.485,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.49,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.495,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.5,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": true,
+        "t_contact": false,
+        "geometric_contacts": [
+          "follower/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dynamic-4-F_hybrid_tracking_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "unresolved",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [
+      103,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    "contacts": [
+      {
+        "step": 114,
+        "contacts": [
+          [
+            "follower",
+            11.465,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.47,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.475,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.48,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.485,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.49,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.495,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.5,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": true,
+        "t_contact": false,
+        "geometric_contacts": [
+          "follower/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dynamic-4-F_hybrid_v6_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      135,
+      136,
+      137,
+      139,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dynamic-4-F_hybrid_adaptive_21_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "unresolved",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [
+      103,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    "contacts": [
+      {
+        "step": 114,
+        "contacts": [
+          [
+            "follower",
+            11.465,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.47,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.475,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.48,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.485,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.49,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.495,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.5,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": true,
+        "t_contact": false,
+        "geometric_contacts": [
+          "follower/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dynamic-4-F_hybrid_selective_21_Gazebo",
+    "flags": [
+      "unconfirmed"
+    ],
+    "events": [
+      {
+        "loss": 147,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 4,
+        "end": 150,
+        "lost_s": 0.30000000000000004,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-0_hybrid_v4_Gazebo",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 98,
+        "first_visible": 135,
+        "reacquired": 137,
+        "stable": null,
+        "hidden_ticks": 37,
+        "end": 150,
+        "lost_s": 3.9000000000000004,
+        "visibility_s": 3.7,
+        "reacquire_s": 3.9000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-0_hybrid_v5_Gazebo",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 98,
+        "first_visible": 135,
+        "reacquired": 137,
+        "stable": null,
+        "hidden_ticks": 37,
+        "end": 150,
+        "lost_s": 3.9000000000000004,
+        "visibility_s": 3.7,
+        "reacquire_s": 3.9000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-0_hybrid_tracking_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      67
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-0_hybrid_v6_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "unresolved",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [
+      126,
+      127,
+      128,
+      130,
+      131,
+      133,
+      134,
+      135,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145
+    ],
+    "contacts": [
+      {
+        "step": 145,
+        "contacts": [
+          [
+            "follower",
+            14.53,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.535,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.54,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.545,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.55,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.555,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.56,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.565,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.57,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.575,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.58,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.585,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.59,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.595,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.6,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": true,
+        "t_contact": false,
+        "geometric_contacts": [
+          "follower/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dev-dynamic-0_hybrid_adaptive_21_Gazebo",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 98,
+        "first_visible": 135,
+        "reacquired": 137,
+        "stable": null,
+        "hidden_ticks": 37,
+        "end": 150,
+        "lost_s": 3.9000000000000004,
+        "visibility_s": 3.7,
+        "reacquire_s": 3.9000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  }
+]

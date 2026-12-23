@@ -1,0 +1,46 @@
+[
+  {
+    "folder": "51000103_fresh-dynamic-1_hybrid_v4_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      85
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000103_fresh-dynamic-1_hybrid_v5_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      85
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000103_fresh-dynamic-1_hybrid_adaptive_21_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      85
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "42_fresh-dynamic-1_hybrid_selective_21_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      85
+    ],
+    "contacts": []
+  }
+]
