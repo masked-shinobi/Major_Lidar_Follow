@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/mnt/d/MAJOR PROJECT/lesson19f/replay.py", line 28, in run
+    f,t,_,a = env.start()
+              ^^^^^^^^^^^
+  File "/mnt/d/MAJOR PROJECT/lesson19e/backends.py", line 73, in start
+    self.world = sim.Simulation(self.layout, "Classical V4")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/baska/major_robot_ws/archive/apps/interactive_robot_sim/simulation.py", line 132, in __init__
+    self.yaml = world_yaml(layout)
+                ^^^^^^^^^^^^^^^^^^
+  File "/home/baska/major_robot_ws/archive/apps/interactive_robot_sim/worlds.py", line 70, in world_yaml
+    validate(layout)
+  File "/home/baska/major_robot_ws/archive/apps/interactive_robot_sim/worlds.py", line 49, in validate
+    if not isinstance(objects, list) or layout != scene(name, objects):
+                                                  ^^^^^^^^^^^^^^^^^^^^
+  File "/home/baska/major_robot_ws/archive/apps/interactive_robot_sim/worlds.py", line 36, in scene
+    raise ValueError("Unknown scenario")
+ValueError: Unknown scenario

@@ -1,0 +1,2 @@
+Counter({(): 132, ('contact',): 64, ('unstable',): 25, ('unconfirmed', 'contact'): 8, ('unresolved',): 4, ('unconfirmed', 'unstable'): 4, ('unconfirmed', 'unresolved'): 2, ('unstable', 'unresolved'): 1})
+Counter({'IR': 72, 'Gazebo': 68})

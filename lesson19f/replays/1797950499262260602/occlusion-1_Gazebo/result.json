@@ -1,0 +1,1 @@
+{"steps": 150, "last": {"clock": 15.1, "scan_time": 15.1, "delay": 0.0, "skew": 0.0, "contacts": [], "f_contact": false, "t_contact": false, "odom_counts": {"follower": 5, "target": 5}, "scan_count": 1, "wheel": [-1.2031626941794258e-17, -6.061898057430922e-34, 7.821597632910434e-17], "wheel_stamp": 15.1, "echo_wall_s": 0.0025912339999649703}}

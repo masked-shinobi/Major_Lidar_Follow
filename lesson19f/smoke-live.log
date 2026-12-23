@@ -1,0 +1,3 @@
+[WARN] [1797919895.332079029] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1797919895.335455782] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+occlusion-4-F_hybrid_v5_Gazebo 150 horizon 36.03

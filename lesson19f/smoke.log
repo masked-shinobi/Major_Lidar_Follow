@@ -1,0 +1,4 @@
+2026-12-22 06:09 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 06:09 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+occlusion-4-F_hybrid_v5_IR 150 horizon 7.05
+error in getifaddrs: Unknown error -1

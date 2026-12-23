@@ -1,0 +1,1 @@
+Gazebo transport initialization terminated the sandboxed Python process before it could record result.json. The parent shell observed exit code 255 and "error in getifaddrs: Unknown error -1". No control ticks were executed. The separately timestamped rerun used local interface access.
