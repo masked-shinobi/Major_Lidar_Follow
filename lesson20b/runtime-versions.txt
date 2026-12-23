@@ -1,0 +1,18 @@
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 GNU/Linux
+Python 3.12.3
+ir-sim: 2.12.1
+numpy: 2.5.5
+torch: 2.15.0+cpu
+stable-baselines3: 2.9.2
+gymnasium: 1.4.0
+psutil: 7.2.2
+pandas: 3.1.2
+scipy: 1.18.1
+matplotlib: 3.11.2
+Gazebo Sim, version 8.15.0
+Copyright (C) 2018 Open Source Robotics Foundation.
+Released under the Apache 2.0 License.
+
+ros-jazzy-gz-sim-vendor	0.0.13-1noble.20261031.125555
+ros-jazzy-gz-transport-vendor	0.0.9-1noble.20261031.122401
+ros-jazzy-ros-gz-bridge	1.0.25-1noble.20261105.093704

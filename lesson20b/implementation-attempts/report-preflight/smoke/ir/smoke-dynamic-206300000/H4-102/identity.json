@@ -1,0 +1,12 @@
+{
+  "version": "63f4077d980867302569e0526d75ed86b15d90d7a05aa16fda577e3b06579785",
+  "admission_sha256": "5227ca234af0523392f692b990052e1d055f868c4b67cca4610d053adb004b32",
+  "case": "smoke-dynamic-206300000",
+  "case_sha256": "9dfb64da3c94f3c1024e6de770bb92aadf9a34c43891c753a8be0e373704f2c6",
+  "category": "dynamic",
+  "simulator": "ir",
+  "configuration": "H4-102",
+  "controller": "hybrid_v4",
+  "actor_seed": 51000102,
+  "checkpoint_sha256": "2404d728e887e133d4c0dab99bcabceb0be745712b4e30650ea518f49d073e33"
+}

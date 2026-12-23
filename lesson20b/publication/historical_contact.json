@@ -1,0 +1,10 @@
+{
+  "suite": "Lesson 19F",
+  "scenario": "dynamic-4-F",
+  "tick": 114,
+  "selection": "Earliest Hybrid V4 Gazebo contact by tick and scenario ID, paired with IR-SIM",
+  "traces_sha256": {
+    "lesson19f/runs/full/dynamic-4-F_hybrid_v4_IR": "57f05e292675b548315a31f636ef7653a7802e404f1d951f98d5b57ae7e92e53",
+    "lesson19f/runs/full/dynamic-4-F_hybrid_v4_Gazebo": "616372ef5263c8fc4a3ccbc448781ce164820634855dd27f6bb8430e86d5fadd"
+  }
+}

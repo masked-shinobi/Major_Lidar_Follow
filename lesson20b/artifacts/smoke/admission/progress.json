@@ -1,0 +1,23 @@
+{
+  "decisions": [
+    {
+      "id": "smoke-dynamic-206300000",
+      "seed": 206300000,
+      "parameters_sha256": "f956af327df275d7eb4ea70ee08ee6ad5dcc53f4faff7de0321ece3956222f15",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "c824fc693e5b60bc6decf28865cfe7921483700bcb4a83101e7cb093ba7d776d"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "7a8bdda3c05b926d8c308e8cb3cf35882977c6dc5e2eacfd2c0b02b999925c51"
+        }
+      ]
+    }
+  ],
+  "accepted": [
+    "smoke-dynamic-206300000"
+  ]
+}

@@ -1,0 +1,1382 @@
+{
+  "version": "20B.1",
+  "historical_git_head": "65d75313fb99dffe733d434fb3e11fcc2e897e5a",
+  "checkpoints": {
+    "42": {
+      "path": "models/hybrid_residual_20261219_201427_d44b5d48/Hybrid/step_080000.zip",
+      "sha256": "92673db5b30572de4ed0625e527155dac0257d28c8e22352a50b96a67c7b76dc"
+    },
+    "51000101": {
+      "path": "models/lesson18/production_79a4f98456/51000101/step_080000/model.zip",
+      "sha256": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747"
+    },
+    "51000102": {
+      "path": "models/lesson18/production_79a4f98456/51000102/step_080000/model.zip",
+      "sha256": "2404d728e887e133d4c0dab99bcabceb0be745712b4e30650ea518f49d073e33"
+    },
+    "51000103": {
+      "path": "models/lesson18/production_79a4f98456/51000103/step_080000/model.zip",
+      "sha256": "078d5d9970aa77b2ef8cd3010e29368bb2e0f2565f835420ecbd58f738605b43"
+    }
+  },
+  "configurations": {
+    "C4": {
+      "controller": "classical_v4",
+      "training_seed": null
+    },
+    "H4-101": {
+      "controller": "hybrid_v4",
+      "training_seed": 51000101
+    },
+    "H4-102": {
+      "controller": "hybrid_v4",
+      "training_seed": 51000102
+    },
+    "H4-103": {
+      "controller": "hybrid_v4",
+      "training_seed": 51000103
+    },
+    "C5": {
+      "controller": "classical_v5",
+      "training_seed": null
+    },
+    "H5-101": {
+      "controller": "hybrid_v5",
+      "training_seed": 51000101
+    },
+    "SS-101": {
+      "controller": "hybrid_selective_21",
+      "training_seed": 51000101
+    }
+  },
+  "controller": {
+    "primary": "Original Hybrid V4",
+    "classical": "original obstacle-aware nominal policy",
+    "actor": "Frozen deterministic SAC",
+    "observation_dimensions": 50,
+    "observation_groups": [
+      "36 lidar",
+      "4 target position/velocity",
+      "2 follower twist",
+      "4 wall ranges",
+      "2 previous command",
+      "2 classical command"
+    ],
+    "residual_limit": [
+      0.1,
+      0.3
+    ],
+    "physical_v": [
+      0,
+      0.6
+    ],
+    "physical_w": [
+      -1.5,
+      1.5
+    ],
+    "recovery": "Original V4 search and confirmation observer",
+    "safety_filter": "V4",
+    "desired_distance_m": 1.0,
+    "tolerance_m": 0.2,
+    "interval_s": 0.1,
+    "steps": 150,
+    "limitations": [
+      "visible restart collision in Lesson 16C regression",
+      "moving disk contact at tick 114 in Lesson 19F Gazebo"
+    ]
+  },
+  "geometry": {
+    "arena_m": [
+      10,
+      10
+    ],
+    "follower": {
+      "kinematics": {
+        "name": "diff"
+      },
+      "shape": {
+        "name": "circle",
+        "radius": 0.2
+      },
+      "state": [
+        2,
+        2,
+        0
+      ],
+      "goal": [
+        8,
+        8,
+        0
+      ],
+      "vel_min": [
+        0,
+        -1.5
+      ],
+      "vel_max": [
+        0.6,
+        1.5
+      ],
+      "sensors": [
+        {
+          "name": "lidar2d",
+          "range_min": 0.05,
+          "range_max": 6.0,
+          "angle_range": 6.283185307179586,
+          "number": 36,
+          "noise": false
+        }
+      ]
+    },
+    "target": {
+      "kinematics": {
+        "name": "diff"
+      },
+      "shape": {
+        "name": "circle",
+        "radius": 0.25
+      },
+      "state": [
+        4,
+        2,
+        0
+      ],
+      "goal": [
+        8,
+        8,
+        0
+      ],
+      "vel_min": [
+        0,
+        -1.5
+      ],
+      "vel_max": [
+        0.6,
+        1.5
+      ]
+    },
+    "gazebo": {
+      "follower_radius_m": 0.2,
+      "target_radius_m": 0.25,
+      "follower_height_m": 0.14,
+      "target_height_m": 0.26,
+      "wheel_radius_m": 0.06,
+      "wheel_separation_m": 0.3,
+      "caster_radius_m": 0.025,
+      "chassis_mass_kg": 4.0,
+      "obstacle_pool": [
+        [
+          true,
+          0.36,
+          2
+        ],
+        [
+          false,
+          0.36,
+          4
+        ],
+        [
+          false,
+          0.4,
+          1
+        ],
+        [
+          false,
+          0.45,
+          6
+        ]
+      ]
+    }
+  },
+  "simulators": {
+    "ir": "IR-SIM, archived LiveWorld and dynamic geometry, Euler step 0.1 s",
+    "gazebo": "Gazebo Sim 8 / Harmonic, ROS 2 Jazzy, SDF 1.10, OGRE2, 20 \u00d7 0.005 s per tick",
+    "sensor": "36 planar rays, 0.05\u20136 m, 10 Hz; world odom and bumper at 50 Hz",
+    "common": "Phase B visibility and registered blackout; target command echo in Gazebo",
+    "ros_domain_id": 95,
+    "process_threads": 1
+  },
+  "dependencies": {
+    "os_release": {
+      "NAME": "Ubuntu",
+      "ID": "ubuntu",
+      "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+      "VERSION_ID": "24.04",
+      "VERSION": "24.04.5 LTS (Noble Numbat)",
+      "VERSION_CODENAME": "noble",
+      "ID_LIKE": "debian",
+      "HOME_URL": "https://www.ubuntu.com/",
+      "SUPPORT_URL": "https://help.ubuntu.com/",
+      "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+      "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+      "UBUNTU_CODENAME": "noble",
+      "LOGO": "ubuntu-logo"
+    },
+    "python": "3.12.3",
+    "platform": "x86_64",
+    "python_packages": [
+      [
+        "Farama-Notifications",
+        "0.0.6"
+      ],
+      [
+        "ImageIO",
+        "2.39.0"
+      ],
+      [
+        "Jinja2",
+        "3.1.6"
+      ],
+      [
+        "MarkupSafe",
+        "3.0.3"
+      ],
+      [
+        "PyYAML",
+        "6.0.5"
+      ],
+      [
+        "Pygments",
+        "2.21.0"
+      ],
+      [
+        "action-msgs",
+        "2.0.4"
+      ],
+      [
+        "action-tutorials-interfaces",
+        "0.33.11"
+      ],
+      [
+        "action-tutorials-py",
+        "0.33.11"
+      ],
+      [
+        "actionlib-msgs",
+        "5.3.8"
+      ],
+      [
+        "actuator-msgs",
+        "0.0.1"
+      ],
+      [
+        "ament-cmake-test",
+        "2.5.7"
+      ],
+      [
+        "ament-copyright",
+        "0.17.5"
+      ],
+      [
+        "ament-cppcheck",
+        "0.17.5"
+      ],
+      [
+        "ament-cpplint",
+        "0.17.5"
+      ],
+      [
+        "ament-flake8",
+        "0.17.5"
+      ],
+      [
+        "ament-index-python",
+        "1.8.4"
+      ],
+      [
+        "ament-lint",
+        "0.17.5"
+      ],
+      [
+        "ament-lint-cmake",
+        "0.17.5"
+      ],
+      [
+        "ament-package",
+        "0.16.5"
+      ],
+      [
+        "ament-pep257",
+        "0.17.5"
+      ],
+      [
+        "ament-uncrustify",
+        "0.17.5"
+      ],
+      [
+        "ament-xmllint",
+        "0.17.5"
+      ],
+      [
+        "angles",
+        "1.16.1"
+      ],
+      [
+        "builtin-interfaces",
+        "2.0.4"
+      ],
+      [
+        "cloudpickle",
+        "3.1.3"
+      ],
+      [
+        "composition-interfaces",
+        "2.0.4"
+      ],
+      [
+        "contourpy",
+        "1.4.0"
+      ],
+      [
+        "cv-bridge",
+        "4.1.0"
+      ],
+      [
+        "cycler",
+        "0.12.1"
+      ],
+      [
+        "demo-nodes-py",
+        "0.33.11"
+      ],
+      [
+        "diagnostic-msgs",
+        "5.3.8"
+      ],
+      [
+        "domain-coordinator",
+        "0.12.2"
+      ],
+      [
+        "example-interfaces",
+        "0.12.1"
+      ],
+      [
+        "examples-rclpy-executors",
+        "0.19.7"
+      ],
+      [
+        "examples-rclpy-minimal-action-client",
+        "0.19.7"
+      ],
+      [
+        "examples-rclpy-minimal-action-server",
+        "0.19.7"
+      ],
+      [
+        "examples-rclpy-minimal-client",
+        "0.19.7"
+      ],
+      [
+        "examples-rclpy-minimal-publisher",
+        "0.19.7"
+      ],
+      [
+        "examples-rclpy-minimal-service",
+        "0.19.7"
+      ],
+      [
+        "examples-rclpy-minimal-subscriber",
+        "0.19.7"
+      ],
+      [
+        "filelock",
+        "4.6.1"
+      ],
+      [
+        "fonttools",
+        "4.69.1"
+      ],
+      [
+        "fsspec",
+        "2026.9.0"
+      ],
+      [
+        "geometry-msgs",
+        "5.3.8"
+      ],
+      [
+        "gps-msgs",
+        "3.1.1"
+      ],
+      [
+        "gymnasium",
+        "1.4.0"
+      ],
+      [
+        "image-geometry",
+        "4.1.0"
+      ],
+      [
+        "iniconfig",
+        "2.3.1"
+      ],
+      [
+        "interactive-markers",
+        "2.5.5"
+      ],
+      [
+        "ir-sim",
+        "2.12.1"
+      ],
+      [
+        "kiwisolver",
+        "1.5.1"
+      ],
+      [
+        "laser-geometry",
+        "2.7.2"
+      ],
+      [
+        "launch",
+        "3.4.13"
+      ],
+      [
+        "launch-ros",
+        "0.26.13"
+      ],
+      [
+        "launch-testing",
+        "3.4.13"
+      ],
+      [
+        "launch-testing-ros",
+        "0.26.13"
+      ],
+      [
+        "launch-xml",
+        "3.4.13"
+      ],
+      [
+        "launch-yaml",
+        "3.4.13"
+      ],
+      [
+        "lifecycle-msgs",
+        "2.0.4"
+      ],
+      [
+        "logging-demo",
+        "0.33.11"
+      ],
+      [
+        "loguru",
+        "0.8.0"
+      ],
+      [
+        "map-msgs",
+        "2.4.1"
+      ],
+      [
+        "marine-acoustic-msgs",
+        "2.1.0"
+      ],
+      [
+        "matplotlib",
+        "3.11.2"
+      ],
+      [
+        "message-filters",
+        "4.11.18"
+      ],
+      [
+        "mpmath",
+        "1.3.0"
+      ],
+      [
+        "nav-msgs",
+        "5.3.8"
+      ],
+      [
+        "networkx",
+        "3.7"
+      ],
+      [
+        "numpy",
+        "2.5.5"
+      ],
+      [
+        "osrf-pycommon",
+        "2.1.7"
+      ],
+      [
+        "packaging",
+        "26.4"
+      ],
+      [
+        "pandas",
+        "3.1.2"
+      ],
+      [
+        "pcl-msgs",
+        "1.0.0"
+      ],
+      [
+        "pendulum-msgs",
+        "0.33.11"
+      ],
+      [
+        "pillow",
+        "13.0.0"
+      ],
+      [
+        "pip",
+        "26.3.1"
+      ],
+      [
+        "pluggy",
+        "1.7.0"
+      ],
+      [
+        "psutil",
+        "7.2.2"
+      ],
+      [
+        "pyparsing",
+        "3.3.4"
+      ],
+      [
+        "pytest",
+        "9.2.0"
+      ],
+      [
+        "python-dateutil",
+        "4.0.0"
+      ],
+      [
+        "python-qt-binding",
+        "2.2.2"
+      ],
+      [
+        "qt-dotgraph",
+        "2.7.6"
+      ],
+      [
+        "qt-gui",
+        "2.7.6"
+      ],
+      [
+        "qt-gui-cpp",
+        "2.7.6"
+      ],
+      [
+        "qt-gui-py-common",
+        "2.7.6"
+      ],
+      [
+        "quality-of-service-demo-py",
+        "0.33.11"
+      ],
+      [
+        "rcl-interfaces",
+        "2.0.4"
+      ],
+      [
+        "rclpy",
+        "7.1.13"
+      ],
+      [
+        "rcutils",
+        "6.7.7"
+      ],
+      [
+        "resource-retriever",
+        "3.4.4"
+      ],
+      [
+        "rmw-dds-common",
+        "3.1.1"
+      ],
+      [
+        "ros-gz-bridge",
+        "1.0.25"
+      ],
+      [
+        "ros-gz-interfaces",
+        "1.0.25"
+      ],
+      [
+        "ros-gz-sim",
+        "1.0.25"
+      ],
+      [
+        "ros2action",
+        "0.32.14"
+      ],
+      [
+        "ros2bag",
+        "0.26.11"
+      ],
+      [
+        "ros2bag-mcap-cli",
+        "0.26.11"
+      ],
+      [
+        "ros2bag-sqlite3-cli",
+        "0.26.11"
+      ],
+      [
+        "ros2cli",
+        "0.32.14"
+      ],
+      [
+        "ros2component",
+        "0.32.14"
+      ],
+      [
+        "ros2doctor",
+        "0.32.14"
+      ],
+      [
+        "ros2interface",
+        "0.32.14"
+      ],
+      [
+        "ros2launch",
+        "0.26.13"
+      ],
+      [
+        "ros2lifecycle",
+        "0.32.14"
+      ],
+      [
+        "ros2multicast",
+        "0.32.14"
+      ],
+      [
+        "ros2node",
+        "0.32.14"
+      ],
+      [
+        "ros2param",
+        "0.32.14"
+      ],
+      [
+        "ros2pkg",
+        "0.32.14"
+      ],
+      [
+        "ros2plugin",
+        "5.4.6"
+      ],
+      [
+        "ros2run",
+        "0.32.14"
+      ],
+      [
+        "ros2service",
+        "0.32.14"
+      ],
+      [
+        "ros2topic",
+        "0.32.14"
+      ],
+      [
+        "rosbag2-interfaces",
+        "0.26.11"
+      ],
+      [
+        "rosbag2-py",
+        "0.26.11"
+      ],
+      [
+        "rosgraph-msgs",
+        "2.0.4"
+      ],
+      [
+        "rosidl-adapter",
+        "4.6.10"
+      ],
+      [
+        "rosidl-cli",
+        "4.6.10"
+      ],
+      [
+        "rosidl-cmake",
+        "4.6.10"
+      ],
+      [
+        "rosidl-generator-c",
+        "4.6.10"
+      ],
+      [
+        "rosidl-generator-cpp",
+        "4.6.10"
+      ],
+      [
+        "rosidl-generator-py",
+        "0.22.2"
+      ],
+      [
+        "rosidl-generator-rs",
+        "0.5.0"
+      ],
+      [
+        "rosidl-generator-type-description",
+        "4.6.10"
+      ],
+      [
+        "rosidl-parser",
+        "4.6.10"
+      ],
+      [
+        "rosidl-pycommon",
+        "4.6.10"
+      ],
+      [
+        "rosidl-runtime-py",
+        "0.13.3"
+      ],
+      [
+        "rosidl-typesupport-c",
+        "3.2.3"
+      ],
+      [
+        "rosidl-typesupport-cpp",
+        "3.2.3"
+      ],
+      [
+        "rosidl-typesupport-fastrtps-c",
+        "3.6.4"
+      ],
+      [
+        "rosidl-typesupport-fastrtps-cpp",
+        "3.6.4"
+      ],
+      [
+        "rosidl-typesupport-introspection-c",
+        "4.6.10"
+      ],
+      [
+        "rosidl-typesupport-introspection-cpp",
+        "4.6.10"
+      ],
+      [
+        "rpyutils",
+        "0.4.2"
+      ],
+      [
+        "rqt-action",
+        "2.2.1"
+      ],
+      [
+        "rqt-bag",
+        "1.5.6"
+      ],
+      [
+        "rqt-bag-plugins",
+        "1.5.6"
+      ],
+      [
+        "rqt-console",
+        "2.2.2"
+      ],
+      [
+        "rqt-graph",
+        "1.5.6"
+      ],
+      [
+        "rqt-gui",
+        "1.6.4"
+      ],
+      [
+        "rqt-gui-py",
+        "1.6.4"
+      ],
+      [
+        "rqt-msg",
+        "1.5.3"
+      ],
+      [
+        "rqt-plot",
+        "1.4.5"
+      ],
+      [
+        "rqt-publisher",
+        "1.7.3"
+      ],
+      [
+        "rqt-py-common",
+        "1.6.4"
+      ],
+      [
+        "rqt-py-console",
+        "1.2.3"
+      ],
+      [
+        "rqt-reconfigure",
+        "1.6.4"
+      ],
+      [
+        "rqt-service-caller",
+        "1.2.2"
+      ],
+      [
+        "rqt-shell",
+        "1.2.3"
+      ],
+      [
+        "rqt-srv",
+        "1.2.3"
+      ],
+      [
+        "rqt-topic",
+        "1.7.5"
+      ],
+      [
+        "scipy",
+        "1.18.1"
+      ],
+      [
+        "sensor-msgs",
+        "5.3.8"
+      ],
+      [
+        "sensor-msgs-py",
+        "5.3.8"
+      ],
+      [
+        "service-msgs",
+        "2.0.4"
+      ],
+      [
+        "setuptools",
+        "78.1.0"
+      ],
+      [
+        "shape-msgs",
+        "5.3.8"
+      ],
+      [
+        "shapely",
+        "2.2.0"
+      ],
+      [
+        "simulation-interfaces",
+        "1.5.1"
+      ],
+      [
+        "sros2",
+        "0.13.6"
+      ],
+      [
+        "stable_baselines3",
+        "2.9.2"
+      ],
+      [
+        "statistics-msgs",
+        "2.0.4"
+      ],
+      [
+        "std-msgs",
+        "5.3.8"
+      ],
+      [
+        "std-srvs",
+        "5.3.8"
+      ],
+      [
+        "stereo-msgs",
+        "5.3.8"
+      ],
+      [
+        "sympy",
+        "1.14.0"
+      ],
+      [
+        "teleop-twist-keyboard",
+        "2.4.1"
+      ],
+      [
+        "tf2-geometry-msgs",
+        "0.36.23"
+      ],
+      [
+        "tf2-kdl",
+        "0.36.23"
+      ],
+      [
+        "tf2-msgs",
+        "0.36.23"
+      ],
+      [
+        "tf2-py",
+        "0.36.23"
+      ],
+      [
+        "tf2-ros-py",
+        "0.36.23"
+      ],
+      [
+        "tf2-sensor-msgs",
+        "0.36.23"
+      ],
+      [
+        "tf2-tools",
+        "0.36.23"
+      ],
+      [
+        "theora-image-transport",
+        "4.0.7"
+      ],
+      [
+        "topic-monitor",
+        "0.33.11"
+      ],
+      [
+        "torch",
+        "2.15.0+cpu"
+      ],
+      [
+        "trajectory-msgs",
+        "5.3.8"
+      ],
+      [
+        "turtlesim",
+        "1.8.4"
+      ],
+      [
+        "type-description-interfaces",
+        "2.0.4"
+      ],
+      [
+        "typing_extensions",
+        "4.16.0"
+      ],
+      [
+        "tzdata",
+        "2026.6"
+      ],
+      [
+        "unique-identifier-msgs",
+        "2.5.1"
+      ],
+      [
+        "vision-msgs",
+        "4.1.1"
+      ],
+      [
+        "visualization-msgs",
+        "5.3.8"
+      ],
+      [
+        "xacro",
+        "2.1.1"
+      ]
+    ],
+    "native_packages": [
+      "libgl1-mesa-dev:amd64\t25.2.8-0ubuntu0.24.04.5",
+      "libgl1-mesa-dri:amd64\t25.2.8-0ubuntu0.24.04.5",
+      "libogre-1.9-dev\t1.9.0+dfsg1-14.1build2",
+      "libogre-1.9.0t64:amd64\t1.9.0+dfsg1-14.1build2",
+      "mesa-libgallium:amd64\t25.2.8-0ubuntu0.24.04.5",
+      "mesa-va-drivers:amd64\t25.2.8-0ubuntu0.24.04.5",
+      "mesa-vdpau-drivers:amd64\t25.2.8-0ubuntu0.24.04.5",
+      "mesa-vulkan-drivers:amd64\t25.2.8-0ubuntu0.24.04.5",
+      "ros-jazzy-action-msgs\t2.0.4-1noble.20261105.051812",
+      "ros-jazzy-action-tutorials-cpp\t0.33.11-1noble.20261105.103212",
+      "ros-jazzy-action-tutorials-interfaces\t0.33.11-1noble.20261105.052829",
+      "ros-jazzy-action-tutorials-py\t0.33.11-1noble.20261105.085619",
+      "ros-jazzy-actionlib-msgs\t5.3.8-1noble.20261105.054427",
+      "ros-jazzy-actuator-msgs\t0.0.1-4noble.20261105.054428",
+      "ros-jazzy-ament-cmake\t2.5.7-1noble.20261025.225914",
+      "ros-jazzy-ament-cmake-auto\t2.5.7-1noble.20261031.120940",
+      "ros-jazzy-ament-cmake-copyright\t0.17.5-1noble.20261025.230424",
+      "ros-jazzy-ament-cmake-core\t2.5.7-1noble.20261024.193249",
+      "ros-jazzy-ament-cmake-cppcheck\t0.17.5-1noble.20261025.230313",
+      "ros-jazzy-ament-cmake-cpplint\t0.17.5-1noble.20261025.230429",
+      "ros-jazzy-ament-cmake-export-definitions\t2.5.7-1noble.20261025.200000",
+      "ros-jazzy-ament-cmake-export-dependencies\t2.5.7-1noble.20261025.201752",
+      "ros-jazzy-ament-cmake-export-include-directories\t2.5.7-1noble.20261025.195958",
+      "ros-jazzy-ament-cmake-export-interfaces\t2.5.7-1noble.20261025.201729",
+      "ros-jazzy-ament-cmake-export-libraries\t2.5.7-1noble.20261025.200044",
+      "ros-jazzy-ament-cmake-export-link-flags\t2.5.7-1noble.20261025.200049",
+      "ros-jazzy-ament-cmake-export-targets\t2.5.7-1noble.20261025.201824",
+      "ros-jazzy-ament-cmake-flake8\t0.17.5-1noble.20261025.225921",
+      "ros-jazzy-ament-cmake-gen-version-h\t2.5.7-1noble.20261025.200052",
+      "ros-jazzy-ament-cmake-gmock\t2.5.7-1noble.20261025.230715",
+      "ros-jazzy-ament-cmake-gtest\t2.5.7-1noble.20261025.230436",
+      "ros-jazzy-ament-cmake-include-directories\t2.5.7-1noble.20261025.200108",
+      "ros-jazzy-ament-cmake-libraries\t2.5.7-1noble.20261025.200118",
+      "ros-jazzy-ament-cmake-lint-cmake\t0.17.5-1noble.20261025.225930",
+      "ros-jazzy-ament-cmake-pep257\t0.17.5-1noble.20261025.225946",
+      "ros-jazzy-ament-cmake-pytest\t2.5.7-1noble.20261025.230611",
+      "ros-jazzy-ament-cmake-python\t2.5.7-1noble.20261025.200156",
+      "ros-jazzy-ament-cmake-ros\t0.12.2-1noble.20261031.121514",
+      "ros-jazzy-ament-cmake-target-dependencies\t2.5.7-1noble.20261025.201826",
+      "ros-jazzy-ament-cmake-test\t2.5.7-1noble.20261025.201953",
+      "ros-jazzy-ament-cmake-uncrustify\t0.17.5-1noble.20261031.121002",
+      "ros-jazzy-ament-cmake-version\t2.5.7-1noble.20261025.200158",
+      "ros-jazzy-ament-cmake-xmllint\t0.17.5-1noble.20261025.225643",
+      "ros-jazzy-ament-copyright\t0.17.5-1noble.20260410.105859",
+      "ros-jazzy-ament-cppcheck\t0.17.5-1noble.20260410.080408",
+      "ros-jazzy-ament-cpplint\t0.17.5-1noble.20260410.080348",
+      "ros-jazzy-ament-flake8\t0.17.5-1noble.20260410.113507",
+      "ros-jazzy-ament-index-cpp\t1.8.4-1noble.20261025.230122",
+      "ros-jazzy-ament-index-python\t1.8.4-1noble.20260519.010916",
+      "ros-jazzy-ament-lint\t0.17.5-1noble.20260410.080358",
+      "ros-jazzy-ament-lint-auto\t0.17.5-1noble.20261025.225944",
+      "ros-jazzy-ament-lint-cmake\t0.17.5-1noble.20260410.080405",
+      "ros-jazzy-ament-lint-common\t0.17.5-1noble.20261031.121345",
+      "ros-jazzy-ament-package\t0.16.5-1noble.20260121.174946",
+      "ros-jazzy-ament-pep257\t0.17.5-1noble.20260410.113520",
+      "ros-jazzy-ament-uncrustify\t0.17.5-1noble.20260410.080359",
+      "ros-jazzy-ament-xmllint\t0.17.5-1noble.20260410.113521",
+      "ros-jazzy-angles\t1.16.1-1noble.20261025.230138",
+      "ros-jazzy-builtin-interfaces\t2.0.4-1noble.20261104.171803",
+      "ros-jazzy-class-loader\t2.7.1-1noble.20261031.122417",
+      "ros-jazzy-common-interfaces\t5.3.8-1noble.20261105.063420",
+      "ros-jazzy-composition\t0.33.11-1noble.20261105.092656",
+      "ros-jazzy-composition-interfaces\t2.0.4-1noble.20261105.054016",
+      "ros-jazzy-compressed-depth-image-transport\t4.0.7-1noble.20261105.115010",
+      "ros-jazzy-compressed-image-transport\t4.0.7-1noble.20261105.115017",
+      "ros-jazzy-console-bridge-vendor\t1.7.2-1noble.20260603.150411",
+      "ros-jazzy-cv-bridge\t4.1.0-1noble.20261105.092050",
+      "ros-jazzy-demo-nodes-cpp\t0.33.11-1noble.20261105.092654",
+      "ros-jazzy-demo-nodes-cpp-native\t0.33.11-1noble.20261105.093346",
+      "ros-jazzy-demo-nodes-py\t0.33.11-1noble.20261105.085713",
+      "ros-jazzy-depthimage-to-laserscan\t2.5.1-3noble.20261105.094045",
+      "ros-jazzy-desktop\t0.11.0-1noble.20261105.164848",
+      "ros-jazzy-diagnostic-msgs\t5.3.8-1noble.20261105.060146",
+      "ros-jazzy-domain-coordinator\t0.12.2-1noble.20260911.044440",
+      "ros-jazzy-dummy-map-server\t0.33.11-1noble.20261105.092251",
+      "ros-jazzy-dummy-robot-bringup\t0.33.11-1noble.20261105.114431",
+      "ros-jazzy-dummy-sensors\t0.33.11-1noble.20261105.092021",
+      "ros-jazzy-eigen3-cmake-module\t0.3.1-1noble.20260603.150413",
+      "ros-jazzy-example-interfaces\t0.12.1-1noble.20261105.053151",
+      "ros-jazzy-examples-rclcpp-minimal-action-client\t0.19.7-1noble.20261105.103254",
+      "ros-jazzy-examples-rclcpp-minimal-action-server\t0.19.7-1noble.20261105.103320",
+      "ros-jazzy-examples-rclcpp-minimal-client\t0.19.7-1noble.20261105.090139",
+      "ros-jazzy-examples-rclcpp-minimal-composition\t0.19.7-1noble.20261105.093416",
+      "ros-jazzy-examples-rclcpp-minimal-publisher\t0.19.7-1noble.20261105.090726",
+      "ros-jazzy-examples-rclcpp-minimal-service\t0.19.7-1noble.20261105.090206",
+      "ros-jazzy-examples-rclcpp-minimal-subscriber\t0.19.7-1noble.20261105.093417",
+      "ros-jazzy-examples-rclcpp-minimal-timer\t0.19.7-1noble.20261105.102704",
+      "ros-jazzy-examples-rclcpp-multithreaded-executor\t0.19.7-1noble.20261105.090728",
+      "ros-jazzy-examples-rclpy-executors\t0.19.7-1noble.20261105.091122",
+      "ros-jazzy-examples-rclpy-minimal-action-client\t0.19.7-1noble.20261105.101610",
+      "ros-jazzy-examples-rclpy-minimal-action-server\t0.19.7-1noble.20261105.085732",
+      "ros-jazzy-examples-rclpy-minimal-client\t0.19.7-1noble.20261105.085742",
+      "ros-jazzy-examples-rclpy-minimal-publisher\t0.19.7-1noble.20261105.091149",
+      "ros-jazzy-examples-rclpy-minimal-service\t0.19.7-1noble.20261105.090227",
+      "ros-jazzy-examples-rclpy-minimal-subscriber\t0.19.7-1noble.20261105.091150",
+      "ros-jazzy-fastcdr\t2.2.8-1noble.20260901.205404",
+      "ros-jazzy-fastrtps\t2.14.7-1noble.20260911.035053",
+      "ros-jazzy-fastrtps-cmake-module\t3.6.4-1noble.20260603.150331",
+      "ros-jazzy-foonathan-memory-vendor\t1.3.1-3noble.20260225.055155",
+      "ros-jazzy-geometry-msgs\t5.3.8-1noble.20261105.055127",
+      "ros-jazzy-geometry2\t0.36.23-1noble.20261105.112046",
+      "ros-jazzy-gmock-vendor\t1.14.9000-2noble.20260225.143751",
+      "ros-jazzy-gps-msgs\t3.1.1-1noble.20261105.055133",
+      "ros-jazzy-gtest-vendor\t1.14.9000-2noble.20260225.055309",
+      "ros-jazzy-gz-cmake-vendor\t0.0.12-1noble.20261025.230435",
+      "ros-jazzy-gz-common-vendor\t0.0.10-1noble.20261031.120939",
+      "ros-jazzy-gz-dartsim-vendor\t0.0.3-1noble.20260225.232143",
+      "ros-jazzy-gz-fuel-tools-vendor\t0.0.6-1noble.20261031.123122",
+      "ros-jazzy-gz-gui-vendor\t0.0.5-1noble.20261031.124008",
+      "ros-jazzy-gz-math-vendor\t0.0.11-1noble.20261025.231053",
+      "ros-jazzy-gz-msgs-vendor\t0.0.8-1noble.20261031.121010",
+      "ros-jazzy-gz-ogre-next-vendor\t0.0.5-1noble.20260225.232146",
+      "ros-jazzy-gz-physics-vendor\t0.0.10-1noble.20261031.122410",
+      "ros-jazzy-gz-plugin-vendor\t0.0.5-1noble.20261025.231105",
+      "ros-jazzy-gz-rendering-vendor\t0.0.8-1noble.20261031.121817",
+      "ros-jazzy-gz-sensors-vendor\t0.0.7-1noble.20261031.124010",
+      "ros-jazzy-gz-sim-vendor\t0.0.13-1noble.20261031.125555",
+      "ros-jazzy-gz-tools-vendor\t0.0.8-1noble.20261025.230735",
+      "ros-jazzy-gz-transport-vendor\t0.0.9-1noble.20261031.122401",
+      "ros-jazzy-gz-utils-vendor\t0.0.5-1noble.20261025.230754",
+      "ros-jazzy-image-geometry\t4.1.0-1noble.20261105.070217",
+      "ros-jazzy-image-tools\t0.33.11-1noble.20261105.093415",
+      "ros-jazzy-image-transport\t5.1.8-1noble.20261105.094051",
+      "ros-jazzy-image-transport-plugins\t4.0.7-1noble.20261105.120750",
+      "ros-jazzy-interactive-markers\t2.5.5-1noble.20261105.105736",
+      "ros-jazzy-intra-process-demo\t0.33.11-1noble.20261105.090756",
+      "ros-jazzy-joy\t3.3.0-3noble.20261105.094108",
+      "ros-jazzy-kdl-parser\t2.11.0-3noble.20261031.123449",
+      "ros-jazzy-keyboard-handler\t0.3.2-1noble.20260225.235108",
+      "ros-jazzy-laser-geometry\t2.7.2-1noble.20261105.092219",
+      "ros-jazzy-launch\t3.4.13-1noble.20261025.200209",
+      "ros-jazzy-launch-ros\t0.26.13-1noble.20261105.085658",
+      "ros-jazzy-launch-testing\t3.4.13-1noble.20261025.202303",
+      "ros-jazzy-launch-testing-ament-cmake\t3.4.13-1noble.20261031.121005",
+      "ros-jazzy-launch-testing-ros\t0.26.13-1noble.20261105.101710",
+      "ros-jazzy-launch-xml\t3.4.13-1noble.20261025.201942",
+      "ros-jazzy-launch-yaml\t3.4.13-1noble.20261025.202007",
+      "ros-jazzy-libcurl-vendor\t3.4.4-1noble.20260225.235243",
+      "ros-jazzy-liblz4-vendor\t0.26.11-1noble.20260603.150356",
+      "ros-jazzy-libstatistics-collector\t1.7.4-1noble.20261105.084333",
+      "ros-jazzy-libyaml-vendor\t1.6.4-2noble.20260603.150356",
+      "ros-jazzy-lifecycle\t0.33.11-1noble.20261105.090304",
+      "ros-jazzy-lifecycle-msgs\t2.0.4-1noble.20261105.053320",
+      "ros-jazzy-logging-demo\t0.33.11-1noble.20261105.092348",
+      "ros-jazzy-map-msgs\t2.4.1-2noble.20261105.061819",
+      "ros-jazzy-marine-acoustic-msgs\t2.1.0-2noble.20261105.060320",
+      "ros-jazzy-mcap-vendor\t0.26.11-1noble.20260603.151024",
+      "ros-jazzy-message-filters\t4.11.18-1noble.20261105.090818",
+      "ros-jazzy-nav-msgs\t5.3.8-1noble.20261105.060954",
+      "ros-jazzy-orocos-kdl-vendor\t0.5.2-1noble.20260603.150813",
+      "ros-jazzy-osrf-pycommon\t2.1.7-1noble.20260225.055811",
+      "ros-jazzy-pcl-conversions\t2.6.5-1noble.20261105.091206",
+      "ros-jazzy-pcl-msgs\t1.0.0-9noble.20261105.061709",
+      "ros-jazzy-pendulum-control\t0.33.11-1noble.20261105.091401",
+      "ros-jazzy-pendulum-msgs\t0.33.11-1noble.20261105.053359",
+      "ros-jazzy-pluginlib\t5.4.6-1noble.20261031.122708",
+      "ros-jazzy-point-cloud-transport\t4.0.10-1noble.20261105.094227",
+      "ros-jazzy-pybind11-vendor\t3.1.3-1noble.20260226.000033",
+      "ros-jazzy-python-cmake-module\t0.11.1-2noble.20260226.000327",
+      "ros-jazzy-python-orocos-kdl-vendor\t0.5.2-1noble.20260603.151028",
+      "ros-jazzy-python-qt-binding\t2.2.2-1noble.20260226.000339",
+      "ros-jazzy-qt-dotgraph\t2.7.6-1noble.20260330.190755",
+      "ros-jazzy-qt-gui\t2.7.6-1noble.20260519.011141",
+      "ros-jazzy-qt-gui-cpp\t2.7.6-1noble.20261031.123115",
+      "ros-jazzy-qt-gui-py-common\t2.7.6-1noble.20260519.011126",
+      "ros-jazzy-quality-of-service-demo-cpp\t0.33.11-1noble.20261105.092650",
+      "ros-jazzy-quality-of-service-demo-py\t0.33.11-1noble.20261105.091310",
+      "ros-jazzy-rcl\t9.2.11-1noble.20261105.083913",
+      "ros-jazzy-rcl-action\t9.2.11-1noble.20261105.084244",
+      "ros-jazzy-rcl-interfaces\t2.0.4-1noble.20261105.053447",
+      "ros-jazzy-rcl-lifecycle\t9.2.11-1noble.20261105.084252",
+      "ros-jazzy-rcl-logging-interface\t3.1.1-1noble.20261031.122133",
+      "ros-jazzy-rcl-logging-spdlog\t3.1.1-1noble.20261031.122410",
+      "ros-jazzy-rcl-yaml-param-parser\t9.2.11-1noble.20261104.170930",
+      "ros-jazzy-rclcpp\t28.1.23-1noble.20261105.084818",
+      "ros-jazzy-rclcpp-action\t28.1.23-1noble.20261105.102757",
+      "ros-jazzy-rclcpp-components\t28.1.23-1noble.20261105.091748",
+      "ros-jazzy-rclcpp-lifecycle\t28.1.23-1noble.20261105.085939",
+      "ros-jazzy-rclpy\t7.1.13-1noble.20261105.084753",
+      "ros-jazzy-rcpputils\t2.11.4-1noble.20261031.122131",
+      "ros-jazzy-rcutils\t6.7.7-1noble.20261031.121858",
+      "ros-jazzy-resource-retriever\t3.4.4-1noble.20261031.121912",
+      "ros-jazzy-rmw\t7.3.4-1noble.20261104.092047",
+      "ros-jazzy-rmw-dds-common\t3.1.1-1noble.20261105.053553",
+      "ros-jazzy-rmw-fastrtps-cpp\t8.4.5-1noble.20261105.065411",
+      "ros-jazzy-rmw-fastrtps-shared-cpp\t8.4.5-1noble.20261105.063410",
+      "ros-jazzy-rmw-implementation\t2.15.7-1noble.20261105.083506",
+      "ros-jazzy-rmw-implementation-cmake\t7.3.4-1noble.20261031.121243",
+      "ros-jazzy-robot-state-publisher\t3.3.4-1noble.20261105.103958",
+      "ros-jazzy-ros-base\t0.11.0-1noble.20261105.164630",
+      "ros-jazzy-ros-core\t0.11.0-1noble.20261105.150350",
+      "ros-jazzy-ros-environment\t4.2.1-1noble.20260225.043405",
+      "ros-jazzy-ros-gz\t1.0.25-1noble.20261105.155008",
+      "ros-jazzy-ros-gz-bridge\t1.0.25-1noble.20261105.093704",
+      "ros-jazzy-ros-gz-image\t1.0.25-1noble.20261105.100212",
+      "ros-jazzy-ros-gz-interfaces\t1.0.25-1noble.20261105.060808",
+      "ros-jazzy-ros-gz-sim\t1.0.25-1noble.20261105.125630",
+      "ros-jazzy-ros-gz-sim-demos\t1.0.25-1noble.20261105.154053",
+      "ros-jazzy-ros-workspace\t1.0.3-7noble.20260224.191628",
+      "ros-jazzy-ros2action\t0.32.14-1noble.20261105.102221",
+      "ros-jazzy-ros2bag\t0.26.11-1noble.20261105.163929",
+      "ros-jazzy-ros2cli\t0.32.14-1noble.20261105.101733",
+      "ros-jazzy-ros2cli-common-extensions\t0.3.1-1noble.20261105.150105",
+      "ros-jazzy-ros2component\t0.32.14-1noble.20261105.125612",
+      "ros-jazzy-ros2doctor\t0.32.14-1noble.20261105.101947",
+      "ros-jazzy-ros2interface\t0.32.14-1noble.20261105.102042",
+      "ros-jazzy-ros2launch\t0.26.13-1noble.20261105.125738",
+      "ros-jazzy-ros2lifecycle\t0.32.14-1noble.20261105.102617",
+      "ros-jazzy-ros2multicast\t0.32.14-1noble.20261105.125423",
+      "ros-jazzy-ros2node\t0.32.14-1noble.20261105.102417",
+      "ros-jazzy-ros2param\t0.32.14-1noble.20261105.102627",
+      "ros-jazzy-ros2pkg\t0.32.14-1noble.20261105.125438",
+      "ros-jazzy-ros2plugin\t5.4.6-1noble.20261105.125802",
+      "ros-jazzy-ros2run\t0.32.14-1noble.20261105.125759",
+      "ros-jazzy-ros2service\t0.32.14-1noble.20261105.102404",
+      "ros-jazzy-ros2topic\t0.32.14-1noble.20261105.102241",
+      "ros-jazzy-rosbag2\t0.26.11-1noble.20261105.164454",
+      "ros-jazzy-rosbag2-compression\t0.26.11-1noble.20261105.125924",
+      "ros-jazzy-rosbag2-compression-zstd\t0.26.11-1noble.20261105.162045",
+      "ros-jazzy-rosbag2-cpp\t0.26.11-1noble.20261105.103444",
+      "ros-jazzy-rosbag2-interfaces\t0.26.11-1noble.20261105.053651",
+      "ros-jazzy-rosbag2-py\t0.26.11-1noble.20261105.145218",
+      "ros-jazzy-rosbag2-storage\t0.26.11-1noble.20261105.103038",
+      "ros-jazzy-rosbag2-storage-default-plugins\t0.26.11-1noble.20261105.162013",
+      "ros-jazzy-rosbag2-storage-mcap\t0.26.11-1noble.20261105.125916",
+      "ros-jazzy-rosbag2-storage-sqlite3\t0.26.11-1noble.20261105.125937",
+      "ros-jazzy-rosbag2-transport\t0.26.11-1noble.20261105.140846",
+      "ros-jazzy-rosgraph-msgs\t2.0.4-1noble.20261105.054006",
+      "ros-jazzy-rosidl-adapter\t4.6.10-1noble.20261103.144927",
+      "ros-jazzy-rosidl-cli\t4.6.10-1noble.20261103.144109",
+      "ros-jazzy-rosidl-cmake\t4.6.10-1noble.20261103.204039",
+      "ros-jazzy-rosidl-core-generators\t0.2.1-1noble.20261104.171153",
+      "ros-jazzy-rosidl-core-runtime\t0.2.1-1noble.20261104.171211",
+      "ros-jazzy-rosidl-default-generators\t1.6.1-1noble.20261105.052201",
+      "ros-jazzy-rosidl-default-runtime\t1.6.1-1noble.20261105.052217",
+      "ros-jazzy-rosidl-dynamic-typesupport\t0.1.2-3noble.20261104.091531",
+      "ros-jazzy-rosidl-dynamic-typesupport-fastrtps\t0.1.0-3noble.20261104.091828",
+      "ros-jazzy-rosidl-generator-c\t4.6.10-1noble.20261104.081142",
+      "ros-jazzy-rosidl-generator-cpp\t4.6.10-1noble.20261104.091921",
+      "ros-jazzy-rosidl-generator-py\t0.22.2-1noble.20261104.170349",
+      "ros-jazzy-rosidl-generator-rs\t0.5.0-1noble.20261104.092037",
+      "ros-jazzy-rosidl-generator-type-description\t4.6.10-1noble.20261103.162049",
+      "ros-jazzy-rosidl-parser\t4.6.10-1noble.20261103.145923",
+      "ros-jazzy-rosidl-pycommon\t4.6.10-1noble.20261103.161734",
+      "ros-jazzy-rosidl-runtime-c\t4.6.10-1noble.20261104.081319",
+      "ros-jazzy-rosidl-runtime-cpp\t4.6.10-1noble.20261104.091418",
+      "ros-jazzy-rosidl-runtime-py\t0.13.3-1noble.20261103.162053",
+      "ros-jazzy-rosidl-typesupport-c\t3.2.3-1noble.20261104.091547",
+      "ros-jazzy-rosidl-typesupport-cpp\t3.2.3-1noble.20261104.170227",
+      "ros-jazzy-rosidl-typesupport-fastrtps-c\t3.6.4-1noble.20261104.170915",
+      "ros-jazzy-rosidl-typesupport-fastrtps-cpp\t3.6.4-1noble.20261104.170319",
+      "ros-jazzy-rosidl-typesupport-interface\t4.6.10-1noble.20261104.080519",
+      "ros-jazzy-rosidl-typesupport-introspection-c\t4.6.10-1noble.20261104.091111",
+      "ros-jazzy-rosidl-typesupport-introspection-cpp\t4.6.10-1noble.20261104.092402",
+      "ros-jazzy-rpyutils\t0.4.2-1noble.20260225.142204",
+      "ros-jazzy-rqt-action\t2.2.1-1noble.20261105.151031",
+      "ros-jazzy-rqt-bag\t1.5.6-1noble.20261105.145912",
+      "ros-jazzy-rqt-bag-plugins\t1.5.6-1noble.20261105.164632",
+      "ros-jazzy-rqt-common-plugins\t1.2.0-4noble.20261105.164757",
+      "ros-jazzy-rqt-console\t2.2.2-1noble.20261105.140530",
+      "ros-jazzy-rqt-graph\t1.5.6-1noble.20261105.151049",
+      "ros-jazzy-rqt-gui\t1.6.4-1noble.20261105.101724",
+      "ros-jazzy-rqt-gui-cpp\t1.6.4-1noble.20261105.103039",
+      "ros-jazzy-rqt-gui-py\t1.6.4-1noble.20261105.125541",
+      "ros-jazzy-rqt-image-view\t1.3.0-2noble.20261105.103701",
+      "ros-jazzy-rqt-msg\t1.5.3-1noble.20261105.145319",
+      "ros-jazzy-rqt-plot\t1.4.5-1noble.20261105.141055",
+      "ros-jazzy-rqt-publisher\t1.7.3-1noble.20261105.145422",
+      "ros-jazzy-rqt-py-common\t1.6.4-1noble.20261105.101733",
+      "ros-jazzy-rqt-py-console\t1.2.3-1noble.20261105.145451",
+      "ros-jazzy-rqt-reconfigure\t1.6.4-1noble.20261105.145406",
+      "ros-jazzy-rqt-service-caller\t1.2.2-1noble.20261105.152429",
+      "ros-jazzy-rqt-shell\t1.2.3-1noble.20261105.152407",
+      "ros-jazzy-rqt-srv\t1.2.3-1noble.20261105.151046",
+      "ros-jazzy-rqt-topic\t1.7.5-1noble.20261105.145229",
+      "ros-jazzy-rttest\t0.17.1-3noble.20260225.225641",
+      "ros-jazzy-rviz-assimp-vendor\t14.1.24-1noble.20260911.033744",
+      "ros-jazzy-rviz-common\t14.1.24-1noble.20261105.104010",
+      "ros-jazzy-rviz-default-plugins\t14.1.24-1noble.20261105.110836",
+      "ros-jazzy-rviz-ogre-vendor\t14.1.24-1noble.20260911.033743",
+      "ros-jazzy-rviz-rendering\t14.1.24-1noble.20261031.122134",
+      "ros-jazzy-rviz2\t14.1.24-1noble.20261105.153247",
+      "ros-jazzy-sdformat-urdf\t1.0.2-1noble.20261031.123456",
+      "ros-jazzy-sdformat-vendor\t0.0.14-1noble.20261031.120928",
+      "ros-jazzy-sdl2-vendor\t3.3.0-3noble.20260225.225708",
+      "ros-jazzy-sensor-msgs\t5.3.8-1noble.20261105.060814",
+      "ros-jazzy-sensor-msgs-py\t5.3.8-1noble.20261105.063444",
+      "ros-jazzy-service-msgs\t2.0.4-1noble.20261104.172346",
+      "ros-jazzy-shape-msgs\t5.3.8-1noble.20261105.060831",
+      "ros-jazzy-simulation-interfaces\t1.5.1-1noble.20261105.055737",
+      "ros-jazzy-spdlog-vendor\t1.6.2-1noble.20260603.150612",
+      "ros-jazzy-sqlite3-vendor\t0.26.11-1noble.20260603.150654",
+      "ros-jazzy-sros2\t0.13.6-1noble.20261105.102428",
+      "ros-jazzy-sros2-cmake\t0.13.6-1noble.20261105.125454",
+      "ros-jazzy-statistics-msgs\t2.0.4-1noble.20261105.053737",
+      "ros-jazzy-std-msgs\t5.3.8-1noble.20261105.053803",
+      "ros-jazzy-std-srvs\t5.3.8-1noble.20261105.053807",
+      "ros-jazzy-stereo-msgs\t5.3.8-1noble.20261105.061719",
+      "ros-jazzy-tango-icons-vendor\t0.3.1-1noble.20260225.230515",
+      "ros-jazzy-teleop-twist-joy\t2.6.5-1noble.20261105.115428",
+      "ros-jazzy-teleop-twist-keyboard\t2.4.1-1noble.20261105.090256",
+      "ros-jazzy-tf2\t0.36.23-1noble.20261105.065623",
+      "ros-jazzy-tf2-bullet\t0.36.23-1noble.20261105.105004",
+      "ros-jazzy-tf2-eigen\t0.36.23-1noble.20261105.104956",
+      "ros-jazzy-tf2-eigen-kdl\t0.36.23-1noble.20261105.083803",
+      "ros-jazzy-tf2-geometry-msgs\t0.36.23-1noble.20261105.105021",
+      "ros-jazzy-tf2-kdl\t0.36.23-1noble.20261105.105217",
+      "ros-jazzy-tf2-msgs\t0.36.23-1noble.20261105.060904",
+      "ros-jazzy-tf2-py\t0.36.23-1noble.20261105.091749",
+      "ros-jazzy-tf2-ros\t0.36.23-1noble.20261105.103321",
+      "ros-jazzy-tf2-ros-py\t0.36.23-1noble.20261105.092016",
+      "ros-jazzy-tf2-sensor-msgs\t0.36.23-1noble.20261105.104423",
+      "ros-jazzy-tf2-tools\t0.36.23-1noble.20261105.092155",
+      "ros-jazzy-theora-image-transport\t4.0.7-1noble.20261105.115751",
+      "ros-jazzy-tinyxml2-vendor\t0.9.2-1noble.20260225.230621",
+      "ros-jazzy-tlsf\t0.9.1-2noble.20261031.120940",
+      "ros-jazzy-tlsf-cpp\t0.17.1-3noble.20261105.091056",
+      "ros-jazzy-topic-monitor\t0.33.11-1noble.20261105.091249",
+      "ros-jazzy-tracetools\t8.2.6-1noble.20261031.121956",
+      "ros-jazzy-trajectory-msgs\t5.3.8-1noble.20261105.060952",
+      "ros-jazzy-turtlesim\t1.8.4-1noble.20261105.103213",
+      "ros-jazzy-type-description-interfaces\t2.0.4-1noble.20261105.051836",
+      "ros-jazzy-uncrustify-vendor\t3.0.1-1noble.20260225.230730",
+      "ros-jazzy-unique-identifier-msgs\t2.5.1-1noble.20261104.171806",
+      "ros-jazzy-urdf\t2.10.1-2noble.20261031.123217",
+      "ros-jazzy-urdf-parser-plugin\t2.10.1-2noble.20261031.122018",
+      "ros-jazzy-urdfdom\t4.0.2-1noble.20260603.151654",
+      "ros-jazzy-urdfdom-headers\t1.1.3-1noble.20260603.150728",
+      "ros-jazzy-vision-msgs\t4.1.1-3noble.20261105.061031",
+      "ros-jazzy-visualization-msgs\t5.3.8-1noble.20261105.062110",
+      "ros-jazzy-xacro\t2.1.1-1noble.20261025.230251",
+      "ros-jazzy-yaml-cpp-vendor\t9.0.1-1noble.20260225.230938",
+      "ros-jazzy-zstd-image-transport\t4.0.7-1noble.20261105.115915",
+      "ros-jazzy-zstd-vendor\t0.26.11-1noble.20260603.150731"
+    ]
+  },
+  "project_files": {
+    "apps/interactive_robot_sim/__main__.py": "4f495231aa5fd91a2a5498cae0fc4605acaa723accc14bd3abfe0cf3f8807b3b",
+    "apps/interactive_robot_sim/dashboard.py": "5d062fe93c5b11fbfde84c2dc239dc5656338f27a4547ce84c6166b3fa08aed6",
+    "apps/interactive_robot_sim/keyboard.py": "6c55f332956bc549e049d7f93c392f15163dd77382fc8a78544ab8609916ab55",
+    "apps/interactive_robot_sim/recording.py": "9d56f3f94d7db7e97ae31a863888d7c632573a7e48f379986aa07ff00a9a7bd6",
+    "apps/interactive_robot_sim/session.py": "f73a4acb43ec4d29ad3076503bfaff297a3da810840fcc7b8fa05678c424d904",
+    "apps/interactive_robot_sim/simulation.py": "d04dcd0ebdd74e09a6eaa9cd47c2b50def10af4e1cc6f1be5ff2dee1cc4aa54b",
+    "apps/interactive_robot_sim/test_interactive.py": "45aeb2895c6c5c816cb405bb3539ffb473cb64061e305b3a231808d1283d9d05",
+    "apps/interactive_robot_sim/worlds.py": "ebac971d98f6e795b11e0ac9d365c90befcd67decabe2a5c3cf6ed79bb534203",
+    "lesson19d/follow_sim/generate.py": "2adf2437166c4ff109fb42f1a2392b4774fc40ed079b4abdf3842a7dc6a2b83c",
+    "lesson19d/follow_sim/nodes/adapter.py": "709bf9c02a26e0c73daf38a72154c7f0f7cd0101ff0d8f027069ebc550b50965",
+    "lesson19d/follow_sim/nodes/common.py": "b2381138239a551a65cf1aaf4049d5efd14a9314ad380a5391f95601f3e109ab",
+    "lesson19d/follow_sim/nodes/controller.py": "2749d76036e7a6883d23041d73e00e4a07361947631229f4ae1c5d1b61ff79d0",
+    "lesson19d/follow_sim/nodes/detector.py": "db00b801bc5dea0f1daa3db55188e8dfe8e6cd5c51785a2e4bc686ed9871b450",
+    "lesson19e/backends.py": "ed5a4abc573b5233bdaf1036264e90b3bf0a3b07755015259757fe01c144ee33",
+    "lesson19f/contact_routes.py": "e528f52acd3d1e542e0ad2fca9e9f0d6a7a1e4d439fe74a6c43f02568444dac7",
+    "lesson19f/episode.py": "6a7e9940557c49d4d941dc32f3aa411e842dba652f898bb08d47186763dc4962",
+    "lesson19f/geometry.py": "5658151ddcbf53b865b36c3abef36d92d8b767337dc5920340d713fb4e3ee520",
+    "lesson19f/register.py": "a572888a3a805b1bfb086e98468687facac90a97c03b9abe05c4e65e62a8e142",
+    "lesson20a/candidate.py": "d18ed14ca7206f9727d787be51285f78c33a8eb46565b40983024a5ff572e865",
+    "lesson20a/gazebo_backend.py": "20415eef04490c778ea9babb4cfa2213ea6aac10ecd7a1f8ab42109de35061c9",
+    "lesson20a1/checkpoint21.py": "416506d85eef8480293adee142e0a319ea3200b05c9a70c3d660789aa06cc578",
+    "lesson20a1/refinement.py": "54bfe9021136fc158c5aa1b321002a45bdd85d2d00f4e70867729e6a5dc1c6de",
+    "lesson20b/PROTOCOL.md": "551407b4ea789e6488cee41d70f2c9165609268f15512ea9d909996c831dac36",
+    "lesson20b/benchmark.py": "84771564be366e8a5fd81b805b4377e5dbe5f7dd13a7dcbcb661022883fe863a",
+    "lesson20b/design.py": "eadbe4b1ffc5417fc709afef63adda8c71596668ef8972f3126e4f1b64c102d7",
+    "lesson20b/independence.json": "f7b1d92c600b2f015ef82e737395b8cb9f8699a57c60e4b9739afbc46c19aa7b",
+    "lesson20b/manifest.py": "1747628f028c806d31f6cdf1a9fd0b543020c595165e3c77f8a3dadeb9bd1436",
+    "lesson20b/metrics.py": "b42b4a1c8bca66e1ddade425cce95fef670056e1fcfcf0909c8da4a5e95cc9c9",
+    "lesson20b/registration.json": "cfa5693729b130a8492cf01b66fbb611d58f08a3f8577e315bc4b0330cdd75d1",
+    "lesson20b/run.sh": "fb3f0cd65d276eef82a3ee08b91f7ccd10a7ad11b3736c23b7bda2200de2b152",
+    "lesson20b/statistics.py": "4846db4f9c7ec9b0ae67a5d647746dc4d21224b4b5b4cc90711324dbdfdc5cff",
+    "lesson20b/store.py": "b2399eaa380c9bdfcec8fed64946cdab3899d7a5d69eb1f77356689af9b14248",
+    "simulations/2d/worlds/01_empty_world.yaml": "216e8ef66a08f8ae864ddf8a2f42fae6374c30adff3d349f267efc6c7f803746",
+    "simulations/2d/worlds/02_obstacle_world.yaml": "3489666116075b38cdafb2931094f41e29b006f964d39daeca02e5b0bcf16725",
+    "simulations/2d/worlds/03_lidar_world.yaml": "9c04e6622a13ae8eee3f74b81e363145db9a12a847e1ecebacda462a1bc8de48",
+    "simulations/2d/worlds/04_moving_target.yaml": "d11df74f6511343aa07bc101434f99c6f90637c2ce53bf91931a3c148e9c5b07",
+    "simulations/2d/worlds/05_moving_target_lidar.yaml": "01752f29c74212323daaf088afc74e37473210a0a136a1a2530ce37caf14dc72",
+    "simulations/2d/worlds/06_single_static_obstacle.yaml": "c2e533fd1ca3e88b3f8ccc4646bc4a421ecec3a7d20ce3075ac5544fdd0637a7",
+    "simulations/2d/worlds/07_multiple_static_obstacles.yaml": "d012a731d2ba5e1a518bf2e61f62aaaad43e3df05e52c55f99754686a435024f",
+    "src/agents/obstacle_aware_controller.py": "07063f349c468beefa2cdf9620c0298b667fcac3d1e4f233f9543c9c8de0201c",
+    "src/environments/.ipynb_checkpoints/moving_target_following_env-checkpoint.py": "79cda3e9dae14af24b54704df6acdfb9d5df4e172d4d814106f79b0235942b99",
+    "src/environments/architecture_ablation.py": "8d8238f885b2d04803037a383d25c00aa9cbde0babed6bc0efec95153cdfeae2",
+    "src/environments/architecture_ablation_plots.py": "1368c2805ee50ad0b0106282fd3105d57f7c6189b09c3b5957e061a4edc4cc42",
+    "src/environments/dynamic_environment_evaluation.py": "4c7d8d55cc166ad1d52f016d9918f6d3eca70176265e9f072b478235b41c1f22",
+    "src/environments/dynamic_predictive_safety_filter.py": "1db5106c7dffa05ce70ce5026c824e47b34c21591abf719d333712292a36dd1f",
+    "src/environments/dynamic_predictive_safety_filter_eval.py": "ce4b289ed3c157a63b842b1884ad6b94889036125a489a9cbf5de9fd442aeea6",
+    "src/environments/hybrid_residual.py": "7cfbf96a3fc5084ed6114c0d6e1e05fbc3d557d753676717f901a0467f24a851",
+    "src/environments/mixed_world_following_env.py": "0b50d1c48ec4b7a66bcebfa6764be83db13ce90e32cc518426fd34194ca23f8d",
+    "src/environments/mixed_world_following_env_v4.py": "ad474a5513e85659d5c8f6da1712f3cffdbac49baba255d5a9c34403c856c3cc",
+    "src/environments/moving_target_following_env.py": "79cda3e9dae14af24b54704df6acdfb9d5df4e172d4d814106f79b0235942b99",
+    "src/environments/moving_target_following_env_v2.py": "27c912d6f64ff0df018b6298c3ddc9ef939387e0cffe0b8ee8690564e4c80b7d",
+    "src/environments/moving_target_following_env_v3.py": "07079168e778e39e80c290ed248c79c0603db070e20fb325e0d7489720c7cddf",
+    "src/environments/moving_target_following_env_v4.py": "8aa359d10546f2f737c8749faa75156868f53d07d114e608674849053bff537f",
+    "src/environments/multiseed_evaluation.py": "30e154526adf661c42c99aeb3f242028e085c29a73ef8ac8486ca285772206a3",
+    "src/environments/multiseed_training.py": "642ccd9314358d269ba332dfd825640c8c92e076424ec4b7ea13a352f52b901c",
+    "src/environments/occlusion_refinement.py": "aad8f47723715e3c7676e21e3bc4cd01b1631b76d026feeb0112c91d2af67ef6",
+    "src/environments/occlusion_refinement_eval.py": "e3641597acf433d44f5c2d7fcd1645c9d2098a72acad41199855640f94f6a6ad",
+    "src/environments/occlusion_safety_eval.py": "16c6eba0124e53b92abeb83a4f88af5b2f128a62d769b2a871f73937d50da7d9",
+    "src/environments/occlusion_safety_replay.py": "458c84870ff4df5be12b922bb5bcfbc2c776c2075b28ab8cf4705758bb0b8771",
+    "src/environments/occlusion_safety_v4.py": "3c5f505321ba7a30f5eacfb45b68f9b962470f587d964b99c34ec9e7cfe50bac",
+    "src/environments/occlusion_safety_v5.py": "8e0902e7fda60a87552417f247d965159147611fe6326a6a1404314c5520a287",
+    "src/environments/predictive_safety_filter.py": "4acd8b20d791b35e68a1146764a7b93adfa9796afba5891d3d8e82b421bd929f",
+    "src/environments/predictive_safety_filter_eval.py": "ae28515e8af79a654bc80ddf63c6c6c83e0b808e7eadc51de9f1dcf2a8574350",
+    "src/environments/randomized_generalization.py": "37f8b42420a02db9d951998ccd33432e63330f814f66cfa1698a0524fa6404e5",
+    "src/environments/robust_occlusion_eval.py": "697a6ce8db2ba668f8e45230ddfec8cf5324c9b9e063b90aca5a6d0011c1c487",
+    "src/environments/target_occlusion.py": "40eb1422a2810705e86645c3af2a689f85c5e35b9754eaa929204114e593f112",
+    "src/environments/target_occlusion_eval.py": "435a8b420b4ea02729258a58d804173d402ca31a3cb92ac39387a9ba599a3d17"
+  },
+  "workspace_files": {
+    "env.sh": "2b5a6aa96c84bde834c20194fb740787eccdab569b43853e9a0800b930f8d4d4",
+    "install/follow_sim/share/follow_sim/models/follower/model.config": "de8136d7199898802ccbbc84cb040dc62eeb5198a3c6bae84f33c071177e33d3",
+    "install/follow_sim/share/follow_sim/models/follower/model.sdf": "ed0bfacd5b083a45aac12a450afb20f263ce2a4ba3dc1ccfe49f2ba46d66b15c",
+    "install/follow_sim/share/follow_sim/models/target/model.config": "447429055c61d2f71bceb2d061593460b274f92afa9832f307aceb54f56fcf96",
+    "install/follow_sim/share/follow_sim/models/target/model.sdf": "7f905c0e474780813b3c7e9297a0bf0722ef40ba97bca0f62150a5ac094561d5"
+  },
+  "system_files": {
+    "opt/ros/jazzy/lib/ros_gz_bridge/parameter_bridge": "07d1dbe085ad81fd766a054dd041711f43b96d169d6ae8c712f52c876ed79cf0"
+  }
+}

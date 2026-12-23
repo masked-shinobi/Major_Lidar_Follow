@@ -1,0 +1,28 @@
+{
+  "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+  "admission_sha256": "0833751a0f5ab7fb29e9a76e918f2ca2f473c7d035defe6eb41fb5f322902e56",
+  "split": "core",
+  "categories": {
+    "empty": 5,
+    "single": 5,
+    "multiple": 5,
+    "dynamic": 5,
+    "varied": 5,
+    "occlusion": 5
+  },
+  "nominal_rejects_considered": 32,
+  "physical_rejects": 0,
+  "accepted_repeats": 60,
+  "command_pairs_checked": 9000,
+  "minimum_m": {
+    "nominal_gap_m": 0.16121823376265898,
+    "target_gap_m": 0.17870078614156915,
+    "observer_gap_m": 0.8
+  },
+  "positive_control_owners": [
+    "follower",
+    "target"
+  ],
+  "positive_control_step": 35,
+  "routes_sha256": "292f2a59412ed74795337b5caf48b04ea0277990caa636ca51f5b29f4c84fd6f"
+}

@@ -1,0 +1,51 @@
+{
+  "f": [
+    2.0,
+    5.0,
+    0.0
+  ],
+  "t": [
+    4.0,
+    5.0,
+    0.0
+  ],
+  "objects": [
+    {
+      "xy": [
+        4.788530009425237,
+        3.38610782648553
+      ],
+      "radius": 0.36,
+      "moving": true,
+      "velocity": [
+        0.0,
+        0.17266781357368338
+      ]
+    },
+    {
+      "xy": [
+        8.185113739556806,
+        7.646426048858582
+      ],
+      "radius": 0.36,
+      "moving": true,
+      "velocity": [
+        0.0,
+        -0.1174967211972541
+      ]
+    }
+  ],
+  "sensors": {
+    "f_contact": false,
+    "t_contact": false
+  },
+  "gaps": {
+    "follower/boundary": 1.8,
+    "follower/target": 1.55,
+    "follower/object0": 2.6618857151048005,
+    "follower/object1": 6.167496027745511,
+    "target/boundary": 3.75,
+    "target/object0": 1.1862259110410984,
+    "target/object1": 4.341640924492041
+  }
+}

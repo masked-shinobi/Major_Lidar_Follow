@@ -1,0 +1,7 @@
+{
+  "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+  "case": "core-dynamic-206203003",
+  "case_sha256": "6350269ce32d5f341cb76ca39f74c76977dbaf15a8fc00aa52db7f16a0e27539",
+  "repeat": 2,
+  "role": "target_only"
+}

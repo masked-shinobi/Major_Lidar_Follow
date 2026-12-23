@@ -1,0 +1,37 @@
+{
+  "f": [
+    2.0,
+    5.0,
+    0.0
+  ],
+  "t": [
+    4.0,
+    5.0,
+    0.0
+  ],
+  "objects": [
+    {
+      "xy": [
+        6.6697604792302,
+        6.200255932020662
+      ],
+      "radius": 0.4,
+      "moving": false,
+      "velocity": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "sensors": {
+    "f_contact": false,
+    "t_contact": false
+  },
+  "gaps": {
+    "follower/boundary": 1.8,
+    "follower/target": 1.55,
+    "follower/object0": 4.221543034727684,
+    "target/boundary": 3.75,
+    "target/object0": 2.277154816337915
+  }
+}

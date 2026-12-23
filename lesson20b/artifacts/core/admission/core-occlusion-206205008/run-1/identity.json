@@ -1,0 +1,7 @@
+{
+  "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+  "case": "core-occlusion-206205008",
+  "case_sha256": "44ca93b833669d014493d75ba2822434954999bf88cd04bc6c4116ceaa1ee152",
+  "repeat": 1,
+  "role": "target_only"
+}

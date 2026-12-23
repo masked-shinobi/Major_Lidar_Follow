@@ -1,0 +1,97 @@
+[lesson20a 1798038382.927] started pid=14378 partition=lesson20a_de6fc02d0bc241589c389bee038ceb6d gz
+[lesson20a 1798038382.934] started pid=14379 partition=lesson20a_de6fc02d0bc241589c389bee038ceb6d /opt/ros/jazzy/lib/ros_gz_bridge/parameter_bridge
+[WARN] [1798038383.016007479] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1798038383.019573390] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.15.0[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/mnt/d/MAJOR PROJECT/lesson20b/artifacts/core/gazebo/core-multiple-206202005/C5/worlds/trial.sdf[0m[1;32m].[0m
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="follower"]/link[@name="base_link"]/sensor[@name="scan"]/gz_frame_id:/home/baska/major_robot_ws/install/follow_sim/share/follow_sim/models/follower/model.sdf:L15]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/arena/create_multiple[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/arena/create_multiple/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/arena/remove[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/arena/remove/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/arena/set_pose[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/arena/set_pose/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/arena/set_pose_vector[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/arena/set_pose_vector/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/arena/light_config[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/arena/light_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/arena/set_physics[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/arena/set_physics/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/arena/set_spherical_coordinates[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/arena/set_spherical_coordinates/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/arena/enable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/arena/enable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/arena/disable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/arena/disable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/arena/visual_config[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/arena/visual_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/arena/wheel_slip[0m[1;32m] (async)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/arena/wheel_slip/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mDiffDrive subscribing to twist messages on [[0m[1;32m/follower/cmd_vel[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry on [[0m[1;32m/follower/odom[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry with covariance on [[0m[1;32m/model/follower/odometry_with_covariance[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing Pose_V (TF) on [[0m[1;32m/follower/tf[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mDiffDrive subscribing to twist messages on [[0m[1;32m/target/cmd_vel[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry on [[0m[1;32m/target/odom[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry with covariance on [[0m[1;32m/model/target/odometry_with_covariance[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [INFO] [1798038384.054462438] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/follower/telemetry (std_msgs/msg/String) -> /dashboard/follower (gz.msgs.StringMsg)] (Lazy 0)
+[INFO] [1798038384.060018754] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/arena/selection (gz.msgs.StringMsg) -> /arena/selection (std_msgs/msg/String)] (Lazy 0)
+[INFO] [1798038384.064555975] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/evaluation/contacts (std_msgs/msg/String) -> /dashboard/contact (gz.msgs.StringMsg)] (Lazy 0)
+[INFO] [1798038384.069109013] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/target/input (gz.msgs.Int32) -> /target/keypress (std_msgs/msg/Int32)] (Lazy 0)
+[INFO] [1798038384.071817981] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[INFO] [1798038384.076095600] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/follower/scan (gz.msgs.LaserScan) -> /follower/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[INFO] [1798038384.084720843] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/follower/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[INFO] [1798038384.089875068] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/arena/model/follower/link/base_link/sensor/bumper/contact (gz.msgs.Contacts) -> /follower/contacts (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[INFO] [1798038384.094972564] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/target/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[INFO] [1798038384.099626176] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/arena/model/target/link/base_link/sensor/bumper/contact (gz.msgs.Contacts) -> /target/contacts (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[INFO] [1798038384.102715444] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/follower/odom (gz.msgs.Odometry) -> /follower/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1798038384.107567311] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/follower/cmd_vel (geometry_msgs/msg/Twist) -> /follower/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[INFO] [1798038384.112068084] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/target/odom (gz.msgs.Odometry) -> /target/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1798038384.116999683] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/target/cmd_vel (geometry_msgs/msg/Twist) -> /target/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[INFO] [1798038384.121864091] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/disk0/odom (gz.msgs.Odometry) -> /disk0/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1798038384.125610744] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/disk0/cmd_vel (geometry_msgs/msg/Twist) -> /disk0/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[INFO] [1798038384.129082590] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/disk1/odom (gz.msgs.Odometry) -> /disk1/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1798038384.133659388] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/disk1/cmd_vel (geometry_msgs/msg/Twist) -> /disk1/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[INFO] [1798038384.136797336] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/follower/odometry (gz.msgs.Odometry) -> /wheel (nav_msgs/msg/Odometry)] (Lazy 0)
+[0m[1;32mOdometryPublisher publishing Pose_V (TF) on [[0m[1;32m/target/tf[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mVelocityControl subscribing to twist messages on [[0m[1;32m/disk0/cmd_vel[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry on [[0m[1;32m/disk0/odom[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry with covariance on [[0m[1;32m/model/disk0/odometry_with_covariance[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing Pose_V (TF) on [[0m[1;32m/disk0/tf[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mVelocityControl subscribing to twist messages on [[0m[1;32m/disk1/cmd_vel[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry on [[0m[1;32m/disk1/odom[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry with covariance on [[0m[1;32m/model/disk1/odometry_with_covariance[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mOdometryPublisher publishing Pose_V (TF) on [[0m[1;32m/disk1/tf[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/arena[0m[1;32m/control], [[0m[1;32m/world/arena[0m[1;32m/control/state] and [[0m[1;32m/world/arena[0m[1;32m/playback/control][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/arena[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mWorld [[0m[1;32marena[0m[1;32m] initialized with [[0m[1;32mphysics[0m[1;32m] physics profile.[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/arena[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mContact system publishing on [0m[1;32mworld/arena/model/follower/link/base_link/sensor/bumper/contact[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mContact system publishing on [0m[1;32mworld/arena/model/target/link/base_link/sensor/bumper/contact[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing scene information on [[0m[1;32m/world/arena[0m[1;32m/[0m[1;32mscene/info[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing graph information on [[0m[1;32m/world/arena[0m[1;32m/[0m[1;32mscene/graph[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing full state on [[0m[1;32m/world/arena[0m[1;32m/[0m[1;32mstate[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing full state (async) on [[0m[1;32m/world/arena[0m[1;32m/[0m[1;32mstate_async[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPublishing scene information on [[0m[1;32m/world/arena/scene/info[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPublishing entity deletions on [[0m[1;32m/world/arena/scene/deletion[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPublishing state changes on [[0m[1;32m/world/arena/state[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPublishing pose messages on [[0m[1;32m/wo[lesson20a 1798038385.235] control ready after 0.102s clock=0
+[1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[INFO] [1798038392.144182437] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[lesson20a 1798038392.160] command readiness clock=0.2 rounds=1 missing=[] echo={'follower': (0.0, 0.0, 0.0), 'target': (0.0, 0.0, 0.0)} processes=[(14378, None), (14379, None)]
+[INFO] [1798038407.029846157] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+rld/arena[0m[1;32m/[0m[1;32mpose/info[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mPublishing dynamic pose messages on [[0m[1;32m/world/arena[0m[1;32m/[0m[1;32mdynamic_pose/info[0m[1;32m][0m[1;32m[0m
+[lesson20a 1798038407.519] closed processes=[(14378, 0), (14379, 0)]

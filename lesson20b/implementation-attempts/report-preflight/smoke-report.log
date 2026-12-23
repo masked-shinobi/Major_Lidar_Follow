@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/mnt/d/MAJOR PROJECT/lesson20b/benchmark.py", line 415, in <module>
+    main()
+  File "/mnt/d/MAJOR PROJECT/lesson20b/benchmark.py", line 401, in main
+    report(args.split, version)
+  File "/mnt/d/MAJOR PROJECT/lesson20b/analysis.py", line 119, in report
+    row, extras = episode_metrics(folder, result, rows)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/MAJOR PROJECT/lesson20b/metrics.py", line 118, in episode_metrics
+    obtained = np.asarray([motion(a, b, owner) for a, b in zip(recording, rows)])
+                           ^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/MAJOR PROJECT/lesson20b/metrics.py", line 71, in motion
+    x, y, yaw = a[owner]
+                ~^^^^^^^
+KeyError: 'follower'

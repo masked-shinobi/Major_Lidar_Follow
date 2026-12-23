@@ -1,0 +1,44 @@
+{
+  "empty": [
+    "core-empty-206200000",
+    "core-empty-206200001",
+    "core-empty-206200002",
+    "core-empty-206200003",
+    "core-empty-206200004"
+  ],
+  "single": [
+    "core-single-206201000",
+    "core-single-206201001",
+    "core-single-206201002",
+    "core-single-206201003",
+    "core-single-206201004"
+  ],
+  "multiple": [
+    "core-multiple-206202001",
+    "core-multiple-206202002",
+    "core-multiple-206202004",
+    "core-multiple-206202005",
+    "core-multiple-206202006"
+  ],
+  "dynamic": [
+    "core-dynamic-206203003",
+    "core-dynamic-206203004",
+    "core-dynamic-206203007",
+    "core-dynamic-206203013",
+    "core-dynamic-206203030"
+  ],
+  "varied": [
+    "core-varied-206204000",
+    "core-varied-206204001",
+    "core-varied-206204002",
+    "core-varied-206204003",
+    "core-varied-206204004"
+  ],
+  "occlusion": [
+    "core-occlusion-206205002",
+    "core-occlusion-206205004",
+    "core-occlusion-206205005",
+    "core-occlusion-206205007",
+    "core-occlusion-206205008"
+  ]
+}

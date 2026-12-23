@@ -1,0 +1,740 @@
+{
+  "decisions": [
+    {
+      "id": "core-empty-206200000",
+      "seed": 206200000,
+      "parameters_sha256": "a28985bd9d547986512ec131b33ff2d1813f52ce998b9608f5b5ae2201d5748c",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "d057aab867325a0c851944347a7ec8e2ac4f5bc2b53ffc040196ac0a2b3526d3"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "91dbd60e86a77c3e8a8f7575d5139a7323741e292756ade191f9222786cabfbf"
+        }
+      ]
+    },
+    {
+      "id": "core-empty-206200001",
+      "seed": 206200001,
+      "parameters_sha256": "720d0660bbc878b149fbfeb1bf7d5ef0953135dec41efef612ac27b505e6ecd8",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "b036a94476dd036a753020283773bf6f1a22073093d30a9d0e2465890ff42a5a"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "ba94ff97e74c4bebf593fd4a01d8a797b66cd72c666ad29861421b37a2540ca5"
+        }
+      ]
+    },
+    {
+      "id": "core-empty-206200002",
+      "seed": 206200002,
+      "parameters_sha256": "a297bc63afb15b2f1eef226a6fde0881e145d508773d9461b357d62abd5e316e",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "bf232d295e1ccc85c40b54f22e87254a8656eaeb590101c7f0469438d3cbb649"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "67d20da428fea444bad22ca9848a9f5ab66978deda9adc367ea8fcc84d827561"
+        }
+      ]
+    },
+    {
+      "id": "core-empty-206200003",
+      "seed": 206200003,
+      "parameters_sha256": "e9db885ea2175550e7ae9c45ed0fd3cdb7223c47344dee73c6dc2e95a8465571",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "483a40d58599bbb553c49c1f269d29c9622fb57071849adccbaa38ab5fd68b42"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "f864914f25a80b075a02f43ed6037518472768fd194d49825d85a4dc70b4bf63"
+        }
+      ]
+    },
+    {
+      "id": "core-empty-206200004",
+      "seed": 206200004,
+      "parameters_sha256": "2d41f4c4564afbeee1e49b72b37ef0838d19ad10e0c348d514f2ecbbb291200f",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "86fab84eafcacecd4d09289c930fe09da4d7cdb25497e6df466c3be63c61a9a9"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "75080c0dd46801b783a67e9ed5318109e9fb9f8d22834086736f48b6a4d86906"
+        }
+      ]
+    },
+    {
+      "id": "core-single-206201000",
+      "seed": 206201000,
+      "parameters_sha256": "ada87a4f66f12d6c33b3f3ef5eef6aef6588408bc5519a03f07a416b47402c92",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "95c2abc893c64494175e8613a7fbfc658720e13991cf2a9b083f797db660dfdf"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "467e0ddca4f14f831e9c5d1b0ac3f39cd1342c1dab5b5737de80010f9249baae"
+        }
+      ]
+    },
+    {
+      "id": "core-single-206201001",
+      "seed": 206201001,
+      "parameters_sha256": "071e457d9671faebcf872d647d6a87448d6a613019bf68afe336dcb1a4d817f3",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "5c27c4251d50067e34f823a9f4e168de4c293ad5696de7dcf44bc37f19c503ae"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "1fced5aa6dd5ae4df79d57777f554bcc70f621e68241ab8f5a55d31b8e4b849e"
+        }
+      ]
+    },
+    {
+      "id": "core-single-206201002",
+      "seed": 206201002,
+      "parameters_sha256": "8557dae5c182d027030137c52eadf543ccb152cacba080be4fe03f583df79b50",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "d58ec5788b5d19015826c8d6379279a868994bccc00c59745b9fb69a46390c20"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "9a7b1818e7d80fbc4456dc9b6e6d481b5f44ddec5a2cff89448f58198e4d4ea0"
+        }
+      ]
+    },
+    {
+      "id": "core-single-206201003",
+      "seed": 206201003,
+      "parameters_sha256": "c656c1054da7bcaf7769a924bbdf989dd8b06548f887585e20b43b80b2358b27",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "fe9fa3ac9c0f27c07d31bb5fb4001746ca833fb23f988d27e889d447d48b8a2c"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "1ecc0565e53f005c5a0eb6784c38f2ff641ccf8f400c63bb838572b399716d80"
+        }
+      ]
+    },
+    {
+      "id": "core-single-206201004",
+      "seed": 206201004,
+      "parameters_sha256": "09afa5e4d4d84ea07624bc184dc1739476a7bbc03e0dc85d5699c2d7813c6e66",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "ca10709edbbddeaf7ab3a41fe2e63f4c883bbf839b813b63d7aacbdf4f9e28a9"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "0b10aa6b67e8120872469c34a2fc1ab7bdf44164c57e5bf995013b9079e23d4a"
+        }
+      ]
+    },
+    {
+      "id": "core-multiple-206202000",
+      "seed": 206202000,
+      "parameters_sha256": "0dfa5f1cbe847e8ea266bed52418134412067650fe7abff61cc6d6caee19eb77",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-multiple-206202001",
+      "seed": 206202001,
+      "parameters_sha256": "0fedc0d2b291438472dd71f8182c37fd621d513b17c30fd5ca676d5e3152c9bb",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "fa6ccfc736821ac825f9f780b66d633f0e8c04eb831fc3df37e2a2b167083cc6"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "5572912ed57761c72a396fa8c298a71c367eb23c4a0ee4eea24d9ce5fdda5907"
+        }
+      ]
+    },
+    {
+      "id": "core-multiple-206202002",
+      "seed": 206202002,
+      "parameters_sha256": "b9b1fde4fa1c26d24274e131435484881febf4cfdf52dbd53552e09284cd796b",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "c72cf19ff62591fa90d73174e9d6083d1d570ba012eb413d338b6c4a6561a25a"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "aea7f6a3b194cde06538514c24303d6c33784552c7951da95537ed0be66ce356"
+        }
+      ]
+    },
+    {
+      "id": "core-multiple-206202003",
+      "seed": 206202003,
+      "parameters_sha256": "e1b3e162bf1de249c795bbebf626aa8e6861199948d4628be51d38429cd93c3b",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-multiple-206202004",
+      "seed": 206202004,
+      "parameters_sha256": "8bd9bd0219c0c52d579b047ce5eecc1bba971bd59481f78a80152d14430bd982",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "a2e363c0e189fdaa250b26b1c21e1798fbe8151da51d22cb3b032f8217dbb49f"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "9414c25f4726ff6a8506df25eb103879a0a307518c280a0d46cb290f915be3bb"
+        }
+      ]
+    },
+    {
+      "id": "core-multiple-206202005",
+      "seed": 206202005,
+      "parameters_sha256": "648da6008745f7512b6cd138a9d9c24589bc5c9ef8347bf0d1f5b46168cc7eb2",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "18cc4413f5485e8e80574048e375edefb271bd167512531a0f93c819005abe60"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "41a3d38ff5c808a6308670e2e55b92e49ef5e3dfd64b24032b20f94591e7c673"
+        }
+      ]
+    },
+    {
+      "id": "core-multiple-206202006",
+      "seed": 206202006,
+      "parameters_sha256": "6115a0fdaafba098149de9122dc471367ba9dcad066ffebefb8cbcb079938e76",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "46518393423c8f4ecc48fcc6b7cc63664a5f1d9af0d520eecbc8b0271241ff5a"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "70634ef5f086e4dabfa182afba83516b1ba2e28341e34b909c88466d66a211c7"
+        }
+      ]
+    },
+    {
+      "id": "core-dynamic-206203000",
+      "seed": 206203000,
+      "parameters_sha256": "93e6fbc00244e47ca65b6145cce558606e1b302cb5d20656a32aa44f91b22aae",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203001",
+      "seed": 206203001,
+      "parameters_sha256": "a4c4c3bffbca8147f7816ef764a81c6e6cbf795db13bcd4a43aa101af32c77ea",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203002",
+      "seed": 206203002,
+      "parameters_sha256": "fa26bc021cfd163152d650360a98e7521eee35f4b549e25eab2ab2752b598e96",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203003",
+      "seed": 206203003,
+      "parameters_sha256": "bfc22a1c0ae417ae52aedb0526dd9b4cb90cb399d0d069a3e25a71eddf2893e1",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "865906cd74bd765583c87c7a0243833dd9b121f39f36121d57c7f7f30ac5e984"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "9086d8a9b9446ecc0e0529e0e25ff73d41b1ba0f89f1dee50ac3637ee59f69a9"
+        }
+      ]
+    },
+    {
+      "id": "core-dynamic-206203004",
+      "seed": 206203004,
+      "parameters_sha256": "b31f04451f611b73bc6ec4792abbb98f2f2836490db55816dcdb2412b9cf1f9c",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "479d480f31a7f394c9d8e0352f86df6f479f4e59205bcbdedd76b25d1b67c483"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "a3bae4fbd7ff55046f2b8426838eb15e6e764c23ca1a1f006d9b3cf0f2d7471c"
+        }
+      ]
+    },
+    {
+      "id": "core-dynamic-206203005",
+      "seed": 206203005,
+      "parameters_sha256": "c4957912fd7987dced58e6756fe1ace407e964c71fffa01b2708948aa745e6f2",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203006",
+      "seed": 206203006,
+      "parameters_sha256": "9c25adec6b6ab3d0255514d7f5ad313cdda30102a123494ad6ae680663295147",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203007",
+      "seed": 206203007,
+      "parameters_sha256": "654001ac64d4fbf830867e052608ef40fa1e5ea01b7a1bb6cdc5a0de379d86f8",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "bebc7d8e14ec6ef2254547e3c5c5a2fed980e9f2e91d116f244f217c7a665506"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "0f1e020a151c15671fc3a019fca95b1256c35ee787c4bacefdb8b7f48ffee44c"
+        }
+      ]
+    },
+    {
+      "id": "core-dynamic-206203008",
+      "seed": 206203008,
+      "parameters_sha256": "4ead037082f9d70c1558629c65b2c13e71bea00a48b11613a0b0baf1c370a45a",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203009",
+      "seed": 206203009,
+      "parameters_sha256": "cab83f790f6e10b15362727afb6a90a2be1a1a687207a92549f0dad20680f10e",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203010",
+      "seed": 206203010,
+      "parameters_sha256": "e47e7e25523c74e5cd00ef14d55a0a32e84587e76300eb4d363a4ba4d6584395",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203011",
+      "seed": 206203011,
+      "parameters_sha256": "0f10fbfef8f506ef0421d654e5dc47ebf4f69f8f063bb75af8c683bad1fe323d",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203012",
+      "seed": 206203012,
+      "parameters_sha256": "568951079c2cb930e0490837a9a0d98f7a8ac82555c9a2820b65a1704e75659d",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203013",
+      "seed": 206203013,
+      "parameters_sha256": "db66f0fe50803f1d6d7ad000e190fa54aefdb85815e36c3f8a3ca9c4ab607d5d",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "5ab9d9154cd5b05124f421fc9135c7ec87974e878f548edda8b6c951ad900d9d"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "3646c2597d93ad8a5f14936aa54c60ddc4bc3b813cd25bb10d4832578a580301"
+        }
+      ]
+    },
+    {
+      "id": "core-dynamic-206203014",
+      "seed": 206203014,
+      "parameters_sha256": "dbf21e597af000be0ff3d8ec262018ba98424b0e8b6f3c88d645857953bbc60c",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203015",
+      "seed": 206203015,
+      "parameters_sha256": "13996582683f5d4319e46cda6a5d70a56765cdec07922bb569a928f1a5f64239",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203016",
+      "seed": 206203016,
+      "parameters_sha256": "198a81cd65308a5739979e09e2d1c6b9f71e5f6cd47d087096e9053e6e7fa3b2",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203017",
+      "seed": 206203017,
+      "parameters_sha256": "b8b83c9d493d4ed7a8d6e7a1472611fb0cec37d48af6634898b5a8090346a59b",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203018",
+      "seed": 206203018,
+      "parameters_sha256": "69efeb66ef740913ea9ce18e888ea533e7d1f3fa195d2364f7b0f5b96514de32",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203019",
+      "seed": 206203019,
+      "parameters_sha256": "2357befb1e2c6c964c4edc034a7f6f569c493d92289d31fcb1df936131e2a22b",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203020",
+      "seed": 206203020,
+      "parameters_sha256": "95e5e8643c0928398cd0f095f314f29df64d4648a1e7357b010a6ab6b0032908",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203021",
+      "seed": 206203021,
+      "parameters_sha256": "afd526bd9a3c9365c554dd50d68f1ed853b35766abb5c760d15cea36d6c4b4db",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203022",
+      "seed": 206203022,
+      "parameters_sha256": "bdfe8c7cef9977b76748848c0be281db1d2241d34b0fe0178b9a485056c08660",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203023",
+      "seed": 206203023,
+      "parameters_sha256": "2baf67592ddc88a03884cf6ffd34ea326527534d30d11c3e86f895d828e2f8e9",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203024",
+      "seed": 206203024,
+      "parameters_sha256": "9eed3433277c7b2e56f45f060f5a83a6055d7b97240277bbc870d74b3b3dee6d",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203025",
+      "seed": 206203025,
+      "parameters_sha256": "f402428ff4acef9addc83a0a568838e0f10008a186731a81eaf467866cbd0966",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203026",
+      "seed": 206203026,
+      "parameters_sha256": "eae1d0c1dfc4e720c43bb6f4b8262f01c8985ff44eb95870311eadb0bd235131",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203027",
+      "seed": 206203027,
+      "parameters_sha256": "353711db38beb41bdb7bd74ef190a33d66bdf97678616b06639119f86899ab7c",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203028",
+      "seed": 206203028,
+      "parameters_sha256": "ef2570d93cd5a8beb7beeaa6f054a838c30eee5fd56392be380198453c749a4c",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203029",
+      "seed": 206203029,
+      "parameters_sha256": "4c13d9411119f5aef05fb37ad09fdda60e24c2b33f8f4a2342643a4e56217d1c",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-dynamic-206203030",
+      "seed": 206203030,
+      "parameters_sha256": "6616825ada149f2921c8aef18dcab8348be577f1288b90e0772c0f06cbcb1c83",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "ded510483eb0e7054e0e914a2f2ef5f4e0d47f15120d8c2fbfc9c136d0aa98e9"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "c76401dabdd18966b9e6d0ca504f5e46c7a60d72e9f216f828c00f10ffd720e7"
+        }
+      ]
+    },
+    {
+      "id": "core-varied-206204000",
+      "seed": 206204000,
+      "parameters_sha256": "b1737ef8d09cf71f74de6a2fa8bd278b305cd764f7d0e270f42d591ade4e0f6b",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "f2013d61667998abce1a626588f11c827815dfb828ce98bdb92d0f72757e588b"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "22b9644ca35b21efd1c38670da91f94e90b51df50ba77b26128d2867d3f91631"
+        }
+      ]
+    },
+    {
+      "id": "core-varied-206204001",
+      "seed": 206204001,
+      "parameters_sha256": "0b43cad74390af51150ec5a742a67003c9ebc1e1dc8840d7703819e00c7e28df",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "f422221ddea3a567326ec47e2d7af6d2c090f0a888eb1a7b1aafe4afb973172b"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "17a3f823806a5740bea2685fe4dd40d6d89858980e3244cc1b3ab751a0681f5b"
+        }
+      ]
+    },
+    {
+      "id": "core-varied-206204002",
+      "seed": 206204002,
+      "parameters_sha256": "84f711d2f169400fecff919c154899cd9e47749d9e34aa5f8d392da7e77281cb",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "1ffc729a845950a865e777b8bddee7260aef659e89d3d0c5d4c9cb71682363f4"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "ea230a62ccce92fde4dd66ee803e70cdbd01bc91ee997e0d30cd7f03ccee334b"
+        }
+      ]
+    },
+    {
+      "id": "core-varied-206204003",
+      "seed": 206204003,
+      "parameters_sha256": "3883949c81123ade988b57363b5166ee19e7632a1cf54751c2eced5a28ec1c55",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "82091127d2a226b2e5f011238db922f2bdeb94189e8d1ada39e938a2ba21347f"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "5c5d07c8f7f65f7a41129530e11b8fbea44f4d623da5b0cac4c6ebbb2cb7028e"
+        }
+      ]
+    },
+    {
+      "id": "core-varied-206204004",
+      "seed": 206204004,
+      "parameters_sha256": "bb404ef21b49a0ff6437a602ea2443563525118f36cfc450a47d7ca99daafd25",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "cd1da1c599e736657cbedf9bb31ddc54cfd54012ae810f4bf349672946567486"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "d7c6746fa260ff97eda633e8cad2afe1fd8c7029b5e5430d4b73fe37a55c6bd4"
+        }
+      ]
+    },
+    {
+      "id": "core-occlusion-206205000",
+      "seed": 206205000,
+      "parameters_sha256": "090f57914cef2ef5fa205430bc811531c78d35384ac7e44ae11846c7b6cce4ca",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-occlusion-206205001",
+      "seed": 206205001,
+      "parameters_sha256": "496e77d21ee4b57c89c5a6cb55ae0248ca0d436d6aa74ef26f499b4b8bd6cd0d",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-occlusion-206205002",
+      "seed": 206205002,
+      "parameters_sha256": "5782d502d6c012b56c71e884a7fa56dd5bd9d024bd574256296cc8bd8bd36e91",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "092b19c5c916f39a0652ed2be427d0de90816cd13b63f741121b0190ce354d50"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "8c34b0ecf2f9316b8bd5dfc5457599339a388e441431316777e48ec93f00bb1a"
+        }
+      ]
+    },
+    {
+      "id": "core-occlusion-206205003",
+      "seed": 206205003,
+      "parameters_sha256": "3ab0ae3d86841fd98606e75359056c8fbef5ee26af91713b47c717fb47af8bee",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-occlusion-206205004",
+      "seed": 206205004,
+      "parameters_sha256": "426fb168d73d83150bcb1ef0d6f1dc695335c113ed003e68c8a848103586e323",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "e22e14c99113e36db0ba7c267d267204a6f4a42a93cc3a119d5d90a13b83d7dd"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "4c0aee28d93e6e5c31710dec5437d21459a952743186d931fe5821f7a66c3871"
+        }
+      ]
+    },
+    {
+      "id": "core-occlusion-206205005",
+      "seed": 206205005,
+      "parameters_sha256": "7c9046af4642aab26423439ff2003dec608095da2e81108e0116a6bf95582bb9",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "029760e819ebda646fbc414cfb5295f091801a0d45b4c026f7c5b18676fe8833"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "97ac2f9cb255dbb2f84dda4ef81c3c1403b8973a05de1031cfcc8aa36c618b74"
+        }
+      ]
+    },
+    {
+      "id": "core-occlusion-206205006",
+      "seed": 206205006,
+      "parameters_sha256": "2b6879b56869d2e5747f8dc419b91bb30e6979300ecf8d4845923a8e6c0245e7",
+      "accepted": false,
+      "reason": "target swept clearance <= 0.15 m"
+    },
+    {
+      "id": "core-occlusion-206205007",
+      "seed": 206205007,
+      "parameters_sha256": "c59c1263dae66e579c10130cee6aaf92f68a9f907156e23734cd0e06ac6afbc4",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "9c728eb583a09ff4fa57460bfeddcb932f6447a07c39c292b3a8deab67cddc1b"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "38016f04d88d70f65ddcec6df9ee4d46aaca82484e6a467403fd6ff8b621b777"
+        }
+      ]
+    },
+    {
+      "id": "core-occlusion-206205008",
+      "seed": 206205008,
+      "parameters_sha256": "eaa4a5436533f39e5f4e88bafdda5cdd45bca5da097b38efa4c8e0bffd6578b9",
+      "accepted": true,
+      "runs": [
+        {
+          "reason": "horizon",
+          "sha256": "059cad156cb1a47556ef3ca9bc6bef37c23c5a72bce3a730c7c61d4875337c56"
+        },
+        {
+          "reason": "horizon",
+          "sha256": "013715e6b42f276d608748cb8722f674a822209c0013cabe69315c4332c8d026"
+        }
+      ]
+    }
+  ],
+  "accepted": [
+    "core-empty-206200000",
+    "core-empty-206200001",
+    "core-empty-206200002",
+    "core-empty-206200003",
+    "core-empty-206200004",
+    "core-single-206201000",
+    "core-single-206201001",
+    "core-single-206201002",
+    "core-single-206201003",
+    "core-single-206201004",
+    "core-multiple-206202001",
+    "core-multiple-206202002",
+    "core-multiple-206202004",
+    "core-multiple-206202005",
+    "core-multiple-206202006",
+    "core-dynamic-206203003",
+    "core-dynamic-206203004",
+    "core-dynamic-206203007",
+    "core-dynamic-206203013",
+    "core-dynamic-206203030",
+    "core-varied-206204000",
+    "core-varied-206204001",
+    "core-varied-206204002",
+    "core-varied-206204003",
+    "core-varied-206204004",
+    "core-occlusion-206205002",
+    "core-occlusion-206205004",
+    "core-occlusion-206205005",
+    "core-occlusion-206205007",
+    "core-occlusion-206205008"
+  ]
+}

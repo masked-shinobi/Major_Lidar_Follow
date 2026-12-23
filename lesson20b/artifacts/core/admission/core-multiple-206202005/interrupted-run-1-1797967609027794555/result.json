@@ -1,0 +1,37 @@
+{
+  "reason": "error",
+  "steps": 0,
+  "accepted": false,
+  "initial_clearances_m": {
+    "follower/boundary": 0.8,
+    "follower/target": 4.55,
+    "follower/object0": 2.601985801577998,
+    "follower/object1": 6.541013937901478,
+    "follower/object2": 6.759856149927496,
+    "target/boundary": 3.75,
+    "target/object0": 1.2334772650661487,
+    "target/object1": 1.4991361421546792,
+    "target/object2": 3.237582306201971
+  },
+  "initial_native_contacts": [],
+  "target_gap_m": 1.2334772650661487,
+  "observer_gap_m": 0.8,
+  "exception": "Traceback (most recent call last):\n  File \"/mnt/d/MAJOR PROJECT/lesson20b/benchmark.py\", line 141, in trial\n    f, t, scan, current = env.advance(None, .45 if probe else 0., 0., command)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/d/MAJOR PROJECT/lesson20b/benchmark.py\", line 56, in advance\n    f, t, scan, data = super().advance(policy, v, w, command)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/d/MAJOR PROJECT/lesson19e/backends.py\", line 305, in advance\n    self.wait(lambda: self.echo == sent, \"missing or different command echo\", 1)\n  File \"/mnt/d/MAJOR PROJECT/lesson19e/backends.py\", line 132, in wait\n    raise TimeoutError(\nTimeoutError: missing or different command echo, clock=0.1, scans=0, odom=[('follower', 0), ('target', 0)]\n",
+  "elapsed_s": 5.095837660999678,
+  "identity": {
+    "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+    "case": "core-multiple-206202005",
+    "case_sha256": "1cf90f45f4b3e4a9208d3929821e9b77b97e7329007412b7e34aac07c0844cb0",
+    "repeat": 1,
+    "role": "target_only"
+  },
+  "artifacts": {
+    "backend.json": "8d28122e5056631fb16cf653cc5e04baad5b81d1685df261e5229a736d6f2cab",
+    "config/trial.json": "8926400927d381ab39d689f8b3492280145c1be5763b59ca7890f2c02f7961e0",
+    "config/trial.yaml": "e6806d3080e81adbf5175bea923482d5368b2397c83ddfb35397b8d5a3c4ac00",
+    "identity.json": "5c36b32427e6f8210f2663fd11a76ac439c287caf04744f39e749a475b019fb7",
+    "server.log": "2e021cff1849502822c72ff21c18335b9c8bc95d4b4aa1e126024058a526df99",
+    "trace.jsonl": "2d74ef798f93e88ae93910bbc2df5372338e3b485ee07a297fe90c65c563c5b7",
+    "worlds/trial.sdf": "a71a32dc263e9875e8b3ef8b30a8c1094d12d57b986c9bc504e5c0637d78e9ea"
+  }
+}

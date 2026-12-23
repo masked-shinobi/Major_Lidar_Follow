@@ -1,0 +1,7 @@
+{
+  "version": "63f4077d980867302569e0526d75ed86b15d90d7a05aa16fda577e3b06579785",
+  "case": "probe-empty-206400000",
+  "case_sha256": "f9c00b1bf36501defaa67e3067297e30b9c509e19f1cbd941595ceddf4854a32",
+  "repeat": 1,
+  "role": "bumper_positive_control"
+}

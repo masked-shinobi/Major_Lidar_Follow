@@ -1,0 +1,86 @@
+{
+  "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+  "outcomes": [
+    {
+      "simulator": "ir",
+      "case": "smoke-dynamic-206300000",
+      "configuration": "C4",
+      "safe": 1,
+      "ticks": 150,
+      "max_abs_difference": 0.0,
+      "receipt_sha256": "935407fc3469ffd5c7ef43bdcc1f1f0f68b6c19109840d61598e898c0935e4fa"
+    },
+    {
+      "simulator": "ir",
+      "case": "smoke-dynamic-206300000",
+      "configuration": "H4-101",
+      "safe": 1,
+      "ticks": 150,
+      "max_abs_difference": 0.0,
+      "receipt_sha256": "bddb43672253e7d35e9e8605a9efe704f5843e39546aa2a1f3e85bfed65a947d"
+    },
+    {
+      "simulator": "ir",
+      "case": "smoke-dynamic-206300000",
+      "configuration": "H4-102",
+      "safe": 1,
+      "ticks": 150,
+      "max_abs_difference": 0.0,
+      "receipt_sha256": "5554c46b1c8b24c0bed76a751759870f5c622508e223b15f84592e7a5143f7ce"
+    },
+    {
+      "simulator": "ir",
+      "case": "smoke-dynamic-206300000",
+      "configuration": "H4-103",
+      "safe": 1,
+      "ticks": 150,
+      "max_abs_difference": 0.0,
+      "receipt_sha256": "a98bac0007dda202b2e135d4a0810456964724308ad30c3f75fb7783bf984223"
+    },
+    {
+      "simulator": "ir",
+      "case": "smoke-dynamic-206300000",
+      "configuration": "C5",
+      "safe": 1,
+      "ticks": 150,
+      "max_abs_difference": 0.0,
+      "receipt_sha256": "d6d2670b19b6e39a9809c999b46957cec0ba873d4085d291436956130700af22"
+    },
+    {
+      "simulator": "ir",
+      "case": "smoke-dynamic-206300000",
+      "configuration": "H5-101",
+      "safe": 1,
+      "ticks": 150,
+      "max_abs_difference": 0.0,
+      "receipt_sha256": "7c240dd7a1c64f4ab7676c61f19d8ba72fc7e5410b94b8b9b7823bbed36021a0"
+    },
+    {
+      "simulator": "ir",
+      "case": "smoke-dynamic-206300000",
+      "configuration": "SS-101",
+      "safe": 1,
+      "ticks": 150,
+      "max_abs_difference": 0.0,
+      "receipt_sha256": "15fc313140ebd9a50d6a85b3f86adc3c67e1ab7467f36c1c4088abf4b36b456d"
+    },
+    {
+      "simulator": "gazebo",
+      "case": "smoke-dynamic-206300000",
+      "configuration": "C4",
+      "safe": 1,
+      "ticks": 150,
+      "max_abs_difference": 0.0,
+      "receipt_sha256": "3305541f7d3760b9c0d641d98c0bbff9e0c5749b32941d4d032159a91077e8b2"
+    },
+    {
+      "simulator": "gazebo",
+      "case": "smoke-dynamic-206300000",
+      "configuration": "H4-101",
+      "safe": 1,
+      "ticks": 150,
+      "max_abs_difference": 0.0,
+      "receipt_sha256": "dbd100475e07e05e19d638e095126c4de46bd9a8f291e34f0d0ed4835011f09f"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+  "records": {
+    "lesson20b/artifacts/smoke/ir/smoke-dynamic-206300000/C4": "935407fc3469ffd5c7ef43bdcc1f1f0f68b6c19109840d61598e898c0935e4fa",
+    "lesson20b/artifacts/smoke/ir/smoke-dynamic-206300000/H4-101": "bddb43672253e7d35e9e8605a9efe704f5843e39546aa2a1f3e85bfed65a947d",
+    "lesson20b/artifacts/smoke/ir/smoke-dynamic-206300000/H4-102": "5554c46b1c8b24c0bed76a751759870f5c622508e223b15f84592e7a5143f7ce",
+    "lesson20b/artifacts/smoke/ir/smoke-dynamic-206300000/H4-103": "a98bac0007dda202b2e135d4a0810456964724308ad30c3f75fb7783bf984223",
+    "lesson20b/artifacts/smoke/ir/smoke-dynamic-206300000/C5": "d6d2670b19b6e39a9809c999b46957cec0ba873d4085d291436956130700af22",
+    "lesson20b/artifacts/smoke/ir/smoke-dynamic-206300000/H5-101": "7c240dd7a1c64f4ab7676c61f19d8ba72fc7e5410b94b8b9b7823bbed36021a0",
+    "lesson20b/artifacts/smoke/ir/smoke-dynamic-206300000/SS-101": "15fc313140ebd9a50d6a85b3f86adc3c67e1ab7467f36c1c4088abf4b36b456d",
+    "lesson20b/artifacts/smoke/gazebo/smoke-dynamic-206300000/C4": "3305541f7d3760b9c0d641d98c0bbff9e0c5749b32941d4d032159a91077e8b2",
+    "lesson20b/artifacts/smoke/gazebo/smoke-dynamic-206300000/H4-101": "dbd100475e07e05e19d638e095126c4de46bd9a8f291e34f0d0ed4835011f09f"
+  },
+  "split": "smoke",
+  "reporting_files": {
+    "lesson20b/metrics.py": "db427bf634a7fec61f223a2d418f81728703a546aebb29fec072bd403a717ea3",
+    "lesson20b/analysis.py": "34ab2eab7bec81944b6d1f59c96f984481d68a49eb14c0c4bfb692091192ec9e",
+    "lesson20b/publication.py": "3d1b5232a48fbf9fc3d4cb09f30f6f44a35df26aafba99d1afe70320810197e4",
+    "lesson20b/evidence.py": "9f179e5385be8220929e22aae0bc2c5c0eeb237d92de4b2488079c68da17d546",
+    "lesson20b/evidence_matrix.csv": "b7b7437d0992050533becf5d4fac2e43f51425c8ce02c74fc342ede458b659a2"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "tested_registered_cases": 218,
+  "unique_historical_full_scenarios": 1352,
+  "distinct_older_command_schedules": 308,
+  "archived_manifests": {
+    "results/metrics/dynamic_environment_evaluation_20261219_213222_7a499ec0/scenario_manifest.json": {
+      "sha256": "b5489f32ebf4cf1735890d93436b39cf2331254b610bf4d38c465e023df6a5e1",
+      "materialized": 120
+    },
+    "results/metrics/dynamic_predictive_safety_filter_20261219_215952_f060d0bd/diagnostic/scenario_manifest.json": {
+      "sha256": "e9a8293d30fa001a6200ef13707bc6121edf8732a1e787fca7e2fae04d6e60cd",
+      "materialized": 22
+    },
+    "results/metrics/dynamic_predictive_safety_filter_20261219_220357_23e7b917/diagnostic/scenario_manifest.json": {
+      "sha256": "e9a8293d30fa001a6200ef13707bc6121edf8732a1e787fca7e2fae04d6e60cd",
+      "materialized": 22
+    },
+    "results/metrics/dynamic_predictive_safety_filter_20261219_220357_23e7b917/held_out/scenario_manifest.json": {
+      "sha256": "f9194d7a97a92f891186292dec589b2f3f9fc9a8c7458ae1af196b4b37697b0b",
+      "materialized": 120
+    },
+    "results/metrics/generalization_20261219_204827_d2ef3d5d/scenario_manifest.json": {
+      "sha256": "ae269955b4a05e6cafc9ac03fa60e9265e52692aa0107d731245296aca56be48",
+      "materialized": 90
+    },
+    "results/metrics/predictive_safety_filter_20261219_211456_d2f3e20a/held_out/scenario_manifest.json": {
+      "sha256": "f7eaf01074302e843901e894d3453c93437b98c27f33a25c2210cfbe5b656919",
+      "materialized": 90
+    },
+    "results/metrics/target_occlusion_20261220_154057_fd6bf4a8/scenario_manifest.json": {
+      "sha256": "5d11ea7fc789134129ba848fe5ab8cb781b765a1038cfd5e50a190eed4e6124a",
+      "materialized": 120
+    },
+    "results/metrics/target_occlusion_ablation_20261220_200347_2829c235/scenario_manifest.json": {
+      "sha256": "c3f69028d7564cc1ac47d568b068dd42b726aa63806959055bca565437044f9b",
+      "materialized": 120
+    },
+    "results/metrics/target_occlusion_ablation_smoke_20261220_195655_4f6b746f/scenario_manifest.json": {
+      "sha256": "c49b70fdf9c4c42fdabc9963c032719d14ec6ab9ea9c7f945c3c45cffdc3d3b8",
+      "materialized": 8
+    },
+    "results/metrics/target_occlusion_ablation_smoke_20261220_195726_524518ae/scenario_manifest.json": {
+      "sha256": "c49b70fdf9c4c42fdabc9963c032719d14ec6ab9ea9c7f945c3c45cffdc3d3b8",
+      "materialized": 8
+    },
+    "results/metrics/target_occlusion_ablation_smoke_20261220_195953_2c2eaaf5/scenario_manifest.json": {
+      "sha256": "c49b70fdf9c4c42fdabc9963c032719d14ec6ab9ea9c7f945c3c45cffdc3d3b8",
+      "materialized": 8
+    },
+    "results/metrics/target_occlusion_multiseed_49e900b49b3d/scenario_manifest.json": {
+      "sha256": "9ff0ec898d077485711a32b3488ebf210a6459e79bd567804f93e3ffb221141b",
+      "materialized": 60
+    },
+    "results/metrics/target_occlusion_multiseed_c5614e042e62/scenario_manifest.json": {
+      "sha256": "9ff0ec898d077485711a32b3488ebf210a6459e79bd567804f93e3ffb221141b",
+      "materialized": 60
+    },
+    "results/metrics/target_occlusion_multiseed_smoke_232829b1586c/scenario_manifest.json": {
+      "sha256": "8c7bfd591ae5e3e17668409edccd98efecc0e7d17aea7f881ad54e62f915037f",
+      "materialized": 6
+    },
+    "results/metrics/target_occlusion_multiseed_smoke_65b11269f14f/scenario_manifest.json": {
+      "sha256": "8c7bfd591ae5e3e17668409edccd98efecc0e7d17aea7f881ad54e62f915037f",
+      "materialized": 6
+    },
+    "results/metrics/target_occlusion_refinement_20261220_180121_0e918e50/scenario_manifest.json": {
+      "sha256": "ceaf96a485d807dbfbe099736570de238013052f822a841161dee1158c3c6d17",
+      "materialized": 120
+    },
+    "results/metrics/target_occlusion_refinement_smoke_20261220_160154_03d17b12/scenario_manifest.json": {
+      "sha256": "e359f5e970b862825dd6ea5ac2be45327c163d5e5156bed6d2f38ec6de4338df",
+      "materialized": 3
+    },
+    "results/metrics/target_occlusion_robust_20261220_191558_157cc877/scenario_manifest.json": {
+      "sha256": "6dddd1e17c3fb2fb0b1c2aee6c2b07a86ea8cca0dec356757d763b1d27a5ee15",
+      "materialized": 120
+    },
+    "results/metrics/target_occlusion_robust_smoke_20261220_190243_a07e573f/scenario_manifest.json": {
+      "sha256": "f4dabadf001e4e138a72ef3f57507af7bdc2f0d31ba0eab9c7f7ba44cb559977",
+      "materialized": 6
+    },
+    "results/metrics/target_occlusion_robust_smoke_20261220_190541_c913d5d3/scenario_manifest.json": {
+      "sha256": "f4dabadf001e4e138a72ef3f57507af7bdc2f0d31ba0eab9c7f7ba44cb559977",
+      "materialized": 6
+    },
+    "results/metrics/target_occlusion_safety_20261220_183704_14cad7b4/scenario_manifest.json": {
+      "sha256": "c2bc4449663ba6865b2474c6e75ab5e2db960eb6249d666ba40713bf370c38e7",
+      "materialized": 120
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_182724_9092ee6c/scenario_manifest.json": {
+      "sha256": "1b7dc9205e045fd78877457fca093d8632a61ad3a8093ffd129ed9d5bf4e016b",
+      "materialized": 6
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_182927_3e5e8b99/scenario_manifest.json": {
+      "sha256": "a60ce6fb3ecc204b5e82752c170bee30f008c538857b12b7ea5c265886e4f80a",
+      "materialized": 6
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_183249_0a5dd88d/scenario_manifest.json": {
+      "sha256": "a60ce6fb3ecc204b5e82752c170bee30f008c538857b12b7ea5c265886e4f80a",
+      "materialized": 6
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_183344_b0c8269d/scenario_manifest.json": {
+      "sha256": "a60ce6fb3ecc204b5e82752c170bee30f008c538857b12b7ea5c265886e4f80a",
+      "materialized": 6
+    },
+    "results/metrics/target_occlusion_smoke_20261220_153456_b614ef8e/scenario_manifest.json": {
+      "sha256": "f7fa50538f5d924bf1f1ee782867c4cd9ec205e8f63f3bcb57d67285e37c6a1b",
+      "materialized": 3
+    },
+    "results/metrics/target_occlusion_smoke_20261220_153903_f26f417b/scenario_manifest.json": {
+      "sha256": "193c09692871ec0942d929a94853945bb3f6e2d2ce69d239077e3ff7fc57a672",
+      "materialized": 3
+    },
+    "results/metrics/target_occlusion_ablation_20261220_200347_2829c235/registered.json": {
+      "sha256": "b5ac58bc9d65ad4d76927d100c676f4830b584d211ccf7b11ec8f2f1939c8756",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_ablation_smoke_20261220_195655_4f6b746f/registered.json": {
+      "sha256": "b7b74fca7249fd8233fa3c54ee834362c2056019b80a39192a25e3013c785e6a",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_ablation_smoke_20261220_195726_524518ae/registered.json": {
+      "sha256": "42bc6fa6b3af119a36dcc73b5c069d649b4b3dda0da7c6d36bbfc47b94f04a3b",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_ablation_smoke_20261220_195953_2c2eaaf5/registered.json": {
+      "sha256": "1b91dcf95c5bc402086ca5b73a59d938f57b1c1f978aa74b6ed5439cf91d5a7d",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_refinement_20261220_180121_0e918e50/registered.json": {
+      "sha256": "b10bf3b813a81f35ce83bccf7c3ae11dfb1fb832423baa9b2e81b1f0c2ddfbaa",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_refinement_smoke_20261220_160154_03d17b12/registered.json": {
+      "sha256": "a7ee049b0b71237de831f096776009d4ae2efdf23b5536df5ebe1b542b7a2f55",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_robust_20261220_191558_157cc877/registered.json": {
+      "sha256": "3422d7091e0b65a980d8e0677fd03ad45633fabf6dc87c589532bd7897b7c0d1",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_robust_smoke_20261220_190243_a07e573f/registered.json": {
+      "sha256": "04df3e85f0c9c35434ee498357d8833fad94464ab806de42c0e09640cd3c039c",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_robust_smoke_20261220_190541_c913d5d3/registered.json": {
+      "sha256": "8c9e5d5939bb49f2ab0f74b5dfdb7995a7caa4f56e96f5d25f09368aa8d33fa8",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_safety_20261220_183704_14cad7b4/registered.json": {
+      "sha256": "5e98bc80290229df3300e468badbb4a2f40decabf69633ac197daf31b5902bc6",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_182724_9092ee6c/registered.json": {
+      "sha256": "3503f13762d2c083e1c57b7d057ae17c6057542b23ea2492810484469131f6db",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_182927_3e5e8b99/registered.json": {
+      "sha256": "acdb64b3527198cc7b15dbfc24cc95b0d8de3a1f7a3540de1aea972acb9d47c3",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_183249_0a5dd88d/registered.json": {
+      "sha256": "306891816d3bd4e843fd971925342aa92f5287653c8d139e2af3090e0a18dc89",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_183344_b0c8269d/registered.json": {
+      "sha256": "324c5b72f0b4774f9e287912adb7c421c17d3d8d976716d6743148c081f0f9e8",
+      "materialized": 0
+    },
+    "results/metrics/target_occlusion_robust_20261220_191558_157cc877/historical_manifest.json": {
+      "sha256": "b4a2aa161e433f7647d2b7c680c4546d38f0abb6658744f6d1267e76c5ca54c3",
+      "materialized": 17
+    },
+    "results/metrics/target_occlusion_robust_smoke_20261220_190243_a07e573f/historical_manifest.json": {
+      "sha256": "b4a2aa161e433f7647d2b7c680c4546d38f0abb6658744f6d1267e76c5ca54c3",
+      "materialized": 17
+    },
+    "results/metrics/target_occlusion_robust_smoke_20261220_190541_c913d5d3/historical_manifest.json": {
+      "sha256": "b4a2aa161e433f7647d2b7c680c4546d38f0abb6658744f6d1267e76c5ca54c3",
+      "materialized": 17
+    },
+    "results/metrics/target_occlusion_safety_20261220_183704_14cad7b4/historical_manifest.json": {
+      "sha256": "697ab31a1c050e10772b7361c0e06a2a4282e18c46917bf8896173ab1f85c094",
+      "materialized": 12
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_182724_9092ee6c/historical_manifest.json": {
+      "sha256": "697ab31a1c050e10772b7361c0e06a2a4282e18c46917bf8896173ab1f85c094",
+      "materialized": 12
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_182927_3e5e8b99/historical_manifest.json": {
+      "sha256": "697ab31a1c050e10772b7361c0e06a2a4282e18c46917bf8896173ab1f85c094",
+      "materialized": 12
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_183249_0a5dd88d/historical_manifest.json": {
+      "sha256": "697ab31a1c050e10772b7361c0e06a2a4282e18c46917bf8896173ab1f85c094",
+      "materialized": 12
+    },
+    "results/metrics/target_occlusion_safety_smoke_20261220_183344_b0c8269d/historical_manifest.json": {
+      "sha256": "697ab31a1c050e10772b7361c0e06a2a4282e18c46917bf8896173ab1f85c094",
+      "materialized": 12
+    }
+  },
+  "scenario_matches": [],
+  "command_matches": []
+}

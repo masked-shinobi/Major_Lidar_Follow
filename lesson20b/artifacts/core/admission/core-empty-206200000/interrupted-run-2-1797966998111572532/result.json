@@ -1,0 +1,31 @@
+{
+  "reason": "error",
+  "steps": 0,
+  "accepted": false,
+  "initial_clearances_m": {
+    "follower/boundary": 0.8,
+    "follower/target": 4.55,
+    "target/boundary": 3.75
+  },
+  "initial_native_contacts": [],
+  "target_gap_m": 3.75,
+  "observer_gap_m": 0.8,
+  "exception": "Traceback (most recent call last):\n  File \"/mnt/d/MAJOR PROJECT/lesson20b/benchmark.py\", line 141, in trial\n    f, t, scan, current = env.advance(None, .45 if probe else 0., 0., command)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/d/MAJOR PROJECT/lesson20b/benchmark.py\", line 56, in advance\n    f, t, scan, data = super().advance(policy, v, w, command)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/d/MAJOR PROJECT/lesson19e/backends.py\", line 305, in advance\n    self.wait(lambda: self.echo == sent, \"missing or different command echo\", 1)\n  File \"/mnt/d/MAJOR PROJECT/lesson19e/backends.py\", line 132, in wait\n    raise TimeoutError(\nTimeoutError: missing or different command echo, clock=0.1, scans=0, odom=[('follower', 0), ('target', 0)]\n",
+  "elapsed_s": 4.567694085999392,
+  "identity": {
+    "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+    "case": "core-empty-206200000",
+    "case_sha256": "8671f7e58c1afc42e98f028508404e6ab638b2788f1b8d9e7e7ab33d47c250ae",
+    "repeat": 2,
+    "role": "target_only"
+  },
+  "artifacts": {
+    "backend.json": "15180afebcc53c82d4ba6ea31ee05f8131a50d7407c9e4d925004419ace47a94",
+    "config/trial.json": "a02955b184ee432a11e631052e89b6fc62d8cb743f6d1c62ebbc8d426441c991",
+    "config/trial.yaml": "e6806d3080e81adbf5175bea923482d5368b2397c83ddfb35397b8d5a3c4ac00",
+    "identity.json": "b3cbf18706db734b4b382f8a15324838c1baf58a9081250c7ee0924024fbd2ff",
+    "server.log": "7b014ccf6e792ccc37de7404f8b468b62368b792df9f46740605a9b298231f8c",
+    "trace.jsonl": "a7163d71dd8548c1279e025258d49a6f0bc05465f05de3a5cbe3d49523b5eb02",
+    "worlds/trial.sdf": "f72b4fc2ca98835b0153c5d45d7875113a193657ddce2098b588c52cd4707708"
+  }
+}

@@ -1,0 +1,3 @@
+case,configuration,matched_ticks,follower_cross_simulator_mae_v_m_s,follower_cross_simulator_mae_w_rad_s,target_cross_simulator_mae_v_m_s,target_cross_simulator_mae_w_rad_s
+smoke-dynamic-206300000,C4,150,0.09188025699585317,0.25900037667588277,0.0003317096104787942,0.011872209558627035
+smoke-dynamic-206300000,H4-101,150,0.05006896347935572,0.2599375114440167,0.0003317096104787942,0.011872209558627035

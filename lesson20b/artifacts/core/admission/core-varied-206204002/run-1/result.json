@@ -1,0 +1,31 @@
+{
+  "reason": "horizon",
+  "steps": 150,
+  "accepted": true,
+  "initial_clearances_m": {
+    "follower/boundary": 0.8,
+    "follower/target": 4.55,
+    "target/boundary": 3.75
+  },
+  "initial_native_contacts": [],
+  "target_gap_m": 2.9008275659579743,
+  "observer_gap_m": 0.8,
+  "target_travel_m": 3.6656697756250485,
+  "elapsed_s": 26.416217093999876,
+  "identity": {
+    "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+    "case": "core-varied-206204002",
+    "case_sha256": "b169066d34be96f96c2ae6479f71e6f17bf0de209a49b1cc7669fd7fbed9957c",
+    "repeat": 1,
+    "role": "target_only"
+  },
+  "artifacts": {
+    "backend.json": "f08af7f099b52260ebcf958a96d71127cb83247e666dce6c75356defeee0aee4",
+    "config/trial.json": "7cd48ee6f749e219ce1ee96e15489fb4a8bda49377bbe02230825f1c6a9e57f7",
+    "config/trial.yaml": "e6806d3080e81adbf5175bea923482d5368b2397c83ddfb35397b8d5a3c4ac00",
+    "identity.json": "9cb9496790c164f1adcecc8af01da7156f36cd46a4696807a0721cdce1b13ee3",
+    "server.log": "c29729a7fac5c6074350ec3fcadac5633bbf7c361b6437ff6733a651ff28aad3",
+    "trace.jsonl": "57b7be51ae424db3c4e4c04cd28b337fd1444ea163acf4773bcf7d1a8db604a9",
+    "worlds/trial.sdf": "f72b4fc2ca98835b0153c5d45d7875113a193657ddce2098b588c52cd4707708"
+  }
+}

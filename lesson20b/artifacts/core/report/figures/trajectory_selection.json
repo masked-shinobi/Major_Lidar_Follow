@@ -1,0 +1,30 @@
+{
+  "ir:Median safe H4-101": {
+    "case": "core-multiple-206202004",
+    "configuration": "H4-101",
+    "reason": "horizon",
+    "steps": 150,
+    "artifact": "lesson20b/artifacts/core/ir/core-multiple-206202004/H4-101"
+  },
+  "ir:Lowest tracking \u00b7 no terminal failures": {
+    "case": "core-empty-206200003",
+    "configuration": "H4-101",
+    "reason": "horizon",
+    "steps": 150,
+    "artifact": "lesson20b/artifacts/core/ir/core-empty-206200003/H4-101"
+  },
+  "gazebo:Median safe H4-101": {
+    "case": "core-multiple-206202001",
+    "configuration": "H4-101",
+    "reason": "horizon",
+    "steps": 150,
+    "artifact": "lesson20b/artifacts/core/gazebo/core-multiple-206202001/H4-101"
+  },
+  "gazebo:First terminal failure": {
+    "case": "core-dynamic-206203030",
+    "configuration": "H4-102",
+    "reason": "native_contact",
+    "steps": 90,
+    "artifact": "lesson20b/artifacts/core/gazebo/core-dynamic-206203030/H4-102"
+  }
+}

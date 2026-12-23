@@ -1,0 +1,53 @@
+{
+  "f": [
+    2.0,
+    5.0,
+    7.262870844395638e-18
+  ],
+  "t": [
+    4.0,
+    5.0,
+    -7.151475342290852e-19
+  ],
+  "objects": [
+    {
+      "xy": [
+        6.6697604792302,
+        6.200255932020662
+      ],
+      "radius": 0.4,
+      "moving": false,
+      "velocity": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "sensors": {
+    "clock": 0.5,
+    "scan_time": 0.5,
+    "delay": 0.0,
+    "skew": 0.0,
+    "contacts": [],
+    "f_contact": false,
+    "t_contact": false,
+    "odom_counts": {
+      "follower": 25,
+      "target": 25
+    },
+    "scan_count": 6,
+    "wheel": [
+      -3.554397220385782e-19,
+      -1.097940712454407e-36,
+      5.1816064738445264e-18
+    ],
+    "wheel_stamp": 0.5
+  },
+  "gaps": {
+    "follower/boundary": 1.8,
+    "follower/target": 1.55,
+    "follower/object0": 4.221543034727684,
+    "target/boundary": 3.75,
+    "target/object0": 2.277154816337915
+  }
+}

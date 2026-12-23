@@ -1,0 +1,25 @@
+{
+  "reason": "horizon",
+  "steps": 150,
+  "active_s": 0.7165106969999897,
+  "elapsed_s": 0.7855693060000135,
+  "recovery": [],
+  "identity": {
+    "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+    "admission_sha256": "0833751a0f5ab7fb29e9a76e918f2ca2f473c7d035defe6eb41fb5f322902e56",
+    "case": "core-multiple-206202002",
+    "case_sha256": "b97ebdabeed5dca3b052548ed9e71b004963d844fe28e65eca83f5f6505a2da6",
+    "category": "multiple",
+    "simulator": "ir",
+    "configuration": "SS-101",
+    "controller": "hybrid_selective_21",
+    "actor_seed": 51000101,
+    "checkpoint_sha256": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747"
+  },
+  "artifacts": {
+    "identity.json": "ec77a1756883d189db988db3abee4684974a6855a77cdf0f05edba2f4a5e64c8",
+    "initial.json": "7d6b9ce7e34d6453b3bef45ab6c0d0d056c97c3fe5d73b87e8dda57b15f218da",
+    "trace.jsonl": "59ec7e6651e4b1438fc14093cfaf3ba79978f76a21075e43cf75def5d0c04aca",
+    "world.yaml": "27a73d3e802152d6debc1598baf2805a65b572e0ed32c3c8d467fe28dae040e9"
+  }
+}

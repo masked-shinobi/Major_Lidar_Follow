@@ -1,0 +1,12 @@
+{
+  "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+  "admission_sha256": "0833751a0f5ab7fb29e9a76e918f2ca2f473c7d035defe6eb41fb5f322902e56",
+  "case": "core-empty-206200000",
+  "case_sha256": "8671f7e58c1afc42e98f028508404e6ab638b2788f1b8d9e7e7ab33d47c250ae",
+  "category": "empty",
+  "simulator": "gazebo",
+  "configuration": "H4-101",
+  "controller": "hybrid_v4",
+  "actor_seed": 51000101,
+  "checkpoint_sha256": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747"
+}

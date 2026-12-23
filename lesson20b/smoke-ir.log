@@ -1,0 +1,21 @@
+2026-12-22 19:13 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 19:13 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+ir smoke-dynamic-206300000 C4 horizon 150
+2026-12-22 19:13 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 19:13 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+ir smoke-dynamic-206300000 H4-101 horizon 150
+2026-12-22 19:13 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 19:13 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+ir smoke-dynamic-206300000 H4-102 horizon 150
+2026-12-22 19:13 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 19:13 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+ir smoke-dynamic-206300000 H4-103 horizon 150
+2026-12-22 19:13 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 19:13 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+ir smoke-dynamic-206300000 C5 horizon 150
+2026-12-22 19:13 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 19:13 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+ir smoke-dynamic-206300000 H5-101 horizon 150
+2026-12-22 19:13 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 19:13 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+ir smoke-dynamic-206300000 SS-101 horizon 150

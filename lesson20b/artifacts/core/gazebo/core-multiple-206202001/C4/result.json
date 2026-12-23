@@ -1,0 +1,29 @@
+{
+  "reason": "horizon",
+  "steps": 150,
+  "active_s": 21.536029393000263,
+  "elapsed_s": 24.973019919999842,
+  "recovery": [],
+  "identity": {
+    "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+    "admission_sha256": "0833751a0f5ab7fb29e9a76e918f2ca2f473c7d035defe6eb41fb5f322902e56",
+    "case": "core-multiple-206202001",
+    "case_sha256": "620e15055bfb0ceee3319342f28760afe20c7109fc5ead33886f0fc03dfddb19",
+    "category": "multiple",
+    "simulator": "gazebo",
+    "configuration": "C4",
+    "controller": "classical_v4",
+    "actor_seed": null,
+    "checkpoint_sha256": null
+  },
+  "artifacts": {
+    "backend.json": "b3ebd5a45b4a269428dc5cc0b1e5783d347b2b2b3bcb2f8797ab13566d35b84f",
+    "config/trial.json": "b3fda23ff742fbcddc5d006bda079c27834a12bd1663a1c5328216a2d34e4077",
+    "config/trial.yaml": "e6806d3080e81adbf5175bea923482d5368b2397c83ddfb35397b8d5a3c4ac00",
+    "identity.json": "9fb6f4c692f005c52468578ca50886a390b96c8a1bdb3fee4437db5b31112b80",
+    "initial.json": "7bd5ea7a67e18a870c678e1026f2af87caed6d7f5dfabc5edc45107fb6ef777b",
+    "server.log": "653bede3045b927f15380993860d1fd4f31b570dfb5f2859615e500b264740cd",
+    "trace.jsonl": "9df7f9abfe74966296fb33b245ab5509f68c53b3cd913a0c00739fc11a274974",
+    "worlds/trial.sdf": "d762e91aca3f53fe481c25015f7827e2bc6fa237de625df79c8c7c04f2e1b5e3"
+  }
+}

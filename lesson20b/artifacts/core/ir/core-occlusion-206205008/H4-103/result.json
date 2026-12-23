@@ -1,0 +1,41 @@
+{
+  "reason": "horizon",
+  "steps": 150,
+  "active_s": 0.6598176599999306,
+  "elapsed_s": 0.7349890000000414,
+  "recovery": [
+    {
+      "loss": 60,
+      "first_visible": 87,
+      "reacquired": 89,
+      "stable": 113,
+      "hidden_ticks": 27,
+      "end": 113,
+      "lost_s": 2.9000000000000004,
+      "visibility_s": 2.7,
+      "reacquire_s": 2.9000000000000004,
+      "stable_s": 2.4000000000000004,
+      "censored": false,
+      "stable_censored": false,
+      "censor_reason": ""
+    }
+  ],
+  "identity": {
+    "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+    "admission_sha256": "0833751a0f5ab7fb29e9a76e918f2ca2f473c7d035defe6eb41fb5f322902e56",
+    "case": "core-occlusion-206205008",
+    "case_sha256": "44ca93b833669d014493d75ba2822434954999bf88cd04bc6c4116ceaa1ee152",
+    "category": "occlusion",
+    "simulator": "ir",
+    "configuration": "H4-103",
+    "controller": "hybrid_v4",
+    "actor_seed": 51000103,
+    "checkpoint_sha256": "078d5d9970aa77b2ef8cd3010e29368bb2e0f2565f835420ecbd58f738605b43"
+  },
+  "artifacts": {
+    "identity.json": "febab8c521166f7e8bf0540c239f919df03a10c8ef8ee9b548c58a22d1dcf348",
+    "initial.json": "0e0d3f037f1dea27f889b7e507af7efebaf11527dd8c87dcb05512ead87671e4",
+    "trace.jsonl": "7833b4eefb8bda5c6b324ce108c60c4c2b0f3cbbc2c5215fac7b4a0edb98dde3",
+    "world.yaml": "4e1d8df8795e1a1926e7d4b81b191048c4d72fd26cfe907e8ad7d3dfef79912c"
+  }
+}

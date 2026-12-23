@@ -1,0 +1,12 @@
+{
+  "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+  "admission_sha256": "0833751a0f5ab7fb29e9a76e918f2ca2f473c7d035defe6eb41fb5f322902e56",
+  "case": "core-occlusion-206205002",
+  "case_sha256": "1eee1cdb39cc6fa7441c17032ee413883b8124872277ae67178cb65fd2dc7b22",
+  "category": "occlusion",
+  "simulator": "gazebo",
+  "configuration": "H4-103",
+  "controller": "hybrid_v4",
+  "actor_seed": 51000103,
+  "checkpoint_sha256": "078d5d9970aa77b2ef8cd3010e29368bb2e0f2565f835420ecbd58f738605b43"
+}

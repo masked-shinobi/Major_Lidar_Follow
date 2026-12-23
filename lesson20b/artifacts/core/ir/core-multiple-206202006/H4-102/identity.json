@@ -1,0 +1,12 @@
+{
+  "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+  "admission_sha256": "0833751a0f5ab7fb29e9a76e918f2ca2f473c7d035defe6eb41fb5f322902e56",
+  "case": "core-multiple-206202006",
+  "case_sha256": "b1b8c0cbd155ab3bce3dfbe75f0cdbdaaafd77150b0819d58a8684c06a4f0629",
+  "category": "multiple",
+  "simulator": "ir",
+  "configuration": "H4-102",
+  "controller": "hybrid_v4",
+  "actor_seed": 51000102,
+  "checkpoint_sha256": "2404d728e887e133d4c0dab99bcabceb0be745712b4e30650ea518f49d073e33"
+}

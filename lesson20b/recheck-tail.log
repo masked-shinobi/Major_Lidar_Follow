@@ -1,0 +1,30 @@
+........................F.                                               [100%]
+=================================== FAILURES ===================================
+___________________________ test_frozen_smoke_report ___________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-baska/pytest-2/test_frozen_smoke_report0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x71c04d1d6090>
+
+    def test_frozen_smoke_report(tmp_path, monkeypatch):
+        monkeypatch.setattr(ev, "ROOT", tmp_path)
+        start = ev.perf_counter()
+>       folder, policy, initial = ev.setup(True)
+                                  ^^^^^^^^^^^^^^
+
+tests/test_target_occlusion.py:157: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/environments/target_occlusion_eval.py:57: in setup
+    initial = integrity()
+              ^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def integrity():
+        lock = json.loads((PREVIOUS / "frozen_filter.json").read_text())
+        if lock != json.loads(json.dumps(prior.lock())):
+>           raise ValueError("Lesson 15A lock changed")
+E           ValueError: Lesson 15A lock changed
+
+src/environments/target_occlusion_eval.py:40: ValueError
+=========================== short test summary info ============================
+FAILED tests/test_target_occlusion.py::test_frozen_smoke_report - ValueError:...
+1 failed, 25 passed in 54.58s

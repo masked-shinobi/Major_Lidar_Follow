@@ -1,0 +1,97 @@
+{
+  "reason": "positive_control",
+  "steps": 35,
+  "accepted": true,
+  "initial_clearances_m": {
+    "follower/boundary": 1.8,
+    "follower/target": 1.55,
+    "target/boundary": 3.75
+  },
+  "initial_native_contacts": [],
+  "target_gap_m": 3.75,
+  "observer_gap_m": -0.0008356664463388119,
+  "owners": [
+    "follower",
+    "target"
+  ],
+  "contacts": [
+    [
+      "target",
+      3.59,
+      [
+        [
+          "target::base_link::body",
+          "follower::base_link::body"
+        ]
+      ]
+    ],
+    [
+      "follower",
+      3.59,
+      [
+        [
+          "follower::base_link::body",
+          "target::base_link::body"
+        ]
+      ]
+    ],
+    [
+      "follower",
+      3.595,
+      [
+        [
+          "follower::base_link::body",
+          "target::base_link::body"
+        ]
+      ]
+    ],
+    [
+      "target",
+      3.595,
+      [
+        [
+          "target::base_link::body",
+          "follower::base_link::body"
+        ]
+      ]
+    ],
+    [
+      "follower",
+      3.6,
+      [
+        [
+          "follower::base_link::body",
+          "target::base_link::body"
+        ]
+      ]
+    ],
+    [
+      "target",
+      3.6,
+      [
+        [
+          "target::base_link::body",
+          "follower::base_link::body"
+        ]
+      ]
+    ]
+  ],
+  "target_travel_m": 0.0033139905326260433,
+  "elapsed_s": 8.33621249099997,
+  "identity": {
+    "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+    "case": "probe-empty-206400000",
+    "case_sha256": "f9c00b1bf36501defaa67e3067297e30b9c509e19f1cbd941595ceddf4854a32",
+    "repeat": 1,
+    "role": "bumper_positive_control"
+  },
+  "artifacts": {
+    "backend.json": "dd266c181105491f24dcc571499a666598d2d4197fde72130587c91dc13edafd",
+    "config/trial.json": "edde38cddedcecb5fae83a842487f9e1b52c9cee591bed1c91783f48b0f01a8f",
+    "config/trial.yaml": "e6806d3080e81adbf5175bea923482d5368b2397c83ddfb35397b8d5a3c4ac00",
+    "identity.json": "bb25d63d4b19c215c39da93311a17e25ee89c1a2452d5ba454a231929b80c667",
+    "server.log": "96768ef00c58b749cf48e4d671cda6db990c4218673676c2d345bed860c9a12a",
+    "trace.jsonl": "e27e540965e1f2428f7d61b54d10e0fd6891d7c53ace9550a5ba5c33852c9e32",
+    "worlds/trial.sdf": "dc2a1998e77de783285a149316f275f3463461356fec9a0a69a18e3e68b9e0a4"
+  }
+}

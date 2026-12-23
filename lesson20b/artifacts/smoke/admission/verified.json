@@ -1,0 +1,23 @@
+{
+  "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+  "admission_sha256": "184ef6b5112af70842f3807bb66a5416ab6ff35af1d88600d399ab887f6a8349",
+  "split": "smoke",
+  "categories": {
+    "dynamic": 1
+  },
+  "nominal_rejects_considered": 0,
+  "physical_rejects": 0,
+  "accepted_repeats": 2,
+  "command_pairs_checked": 300,
+  "minimum_m": {
+    "nominal_gap_m": 0.6350862555752351,
+    "target_gap_m": 0.6381251656831785,
+    "observer_gap_m": 0.8
+  },
+  "positive_control_owners": [
+    "follower",
+    "target"
+  ],
+  "positive_control_step": 35,
+  "routes_sha256": "111e1ecf204bb96e45fee3c17fb926f235c6167331adc55e1bc382c42afa93d7"
+}

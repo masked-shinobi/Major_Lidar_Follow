@@ -1,0 +1,30 @@
+{
+  "reason": "error",
+  "steps": 0,
+  "exception": "Traceback (most recent call last):\n  File \"/mnt/d/MAJOR PROJECT/lesson20b/benchmark.py\", line 325, in evaluate\n    f, t, raw, current = env.advance(policy, v, w, command)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/d/MAJOR PROJECT/lesson20b/benchmark.py\", line 56, in advance\n    f, t, scan, data = super().advance(policy, v, w, command)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/d/MAJOR PROJECT/lesson19e/backends.py\", line 305, in advance\n    self.wait(lambda: self.echo == sent, \"missing or different command echo\", 1)\n  File \"/mnt/d/MAJOR PROJECT/lesson19e/backends.py\", line 132, in wait\n    raise TimeoutError(\nTimeoutError: missing or different command echo, clock=0.2, scans=0, odom=[('follower', 0), ('target', 0)]\n",
+  "active_s": 1.0171971199999916,
+  "elapsed_s": 4.571404611000162,
+  "recovery": [],
+  "identity": {
+    "version": "f54fe240e71337723583b2d10229155f6d05cc144801411b04cf416282971783",
+    "admission_sha256": "0833751a0f5ab7fb29e9a76e918f2ca2f473c7d035defe6eb41fb5f322902e56",
+    "case": "core-single-206201001",
+    "case_sha256": "a39f2628e20996eaa2d7e2377b95bd50ca447164d72ff4a569beecdcdeccf7df",
+    "category": "single",
+    "simulator": "gazebo",
+    "configuration": "C5",
+    "controller": "classical_v5",
+    "actor_seed": null,
+    "checkpoint_sha256": null
+  },
+  "artifacts": {
+    "backend.json": "cc0eeb4a7bd237acb985791e500c2df9d53b6cdecb124bec60942c9a48604b1e",
+    "config/trial.json": "e714b70d552fe455254b2775870f899137785ea2743d178e26c4177e7fb702b7",
+    "config/trial.yaml": "e6806d3080e81adbf5175bea923482d5368b2397c83ddfb35397b8d5a3c4ac00",
+    "identity.json": "26411b96342b55df09b60e58529e4edf325b77d28029a07093be0e41d5a3d128",
+    "initial.json": "89420ae4a3190effc5bd94d9803ae89472dc158cbaa800840531f13952a9c30e",
+    "server.log": "cad9dc873e1b329f20770d515bf25ce5cc5a096462f908f5f23750dde31961e0",
+    "trace.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "worlds/trial.sdf": "3dfdbc2bd616a61db6cfb73d5c98270e535c395eb59f7f50e842a6b4cb7d5433"
+  }
+}
