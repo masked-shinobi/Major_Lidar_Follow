@@ -1,0 +1,4398 @@
+[
+  {
+    "file": "dynamic-0_classical_v4_Gazebo/episode.json",
+    "scenario": "dynamic-0",
+    "mode": "classical_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 21.781355142000393,
+    "steps": 150,
+    "elapsed": 25.203356081000038,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 98,
+        "first_visible": 131,
+        "reacquired": 133,
+        "stable": null,
+        "hidden_ticks": 33,
+        "end": 150,
+        "lost_s": 3.5,
+        "visibility_s": 3.3000000000000003,
+        "reacquire_s": 3.5,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-0_classical_v4_IR/episode.json",
+    "scenario": "dynamic-0",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4887829339995733,
+    "steps": 70,
+    "elapsed": 0.5166683799998282,
+    "skipped": 80,
+    "events": []
+  },
+  {
+    "file": "dynamic-0_classical_v5_Gazebo/episode.json",
+    "scenario": "dynamic-0",
+    "mode": "classical_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 23.00665679599979,
+    "steps": 150,
+    "elapsed": 26.510303600000043,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 98,
+        "first_visible": 131,
+        "reacquired": 133,
+        "stable": null,
+        "hidden_ticks": 33,
+        "end": 150,
+        "lost_s": 3.5,
+        "visibility_s": 3.3000000000000003,
+        "reacquire_s": 3.5,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-0_classical_v5_IR/episode.json",
+    "scenario": "dynamic-0",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4877748439998868,
+    "steps": 70,
+    "elapsed": 0.5235079240001141,
+    "skipped": 80,
+    "events": []
+  },
+  {
+    "file": "dynamic-0_hybrid_v4_Gazebo/episode.json",
+    "scenario": "dynamic-0",
+    "mode": "hybrid_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 23.244260519999898,
+    "steps": 150,
+    "elapsed": 26.918055945000106,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 98,
+        "first_visible": 130,
+        "reacquired": 132,
+        "stable": null,
+        "hidden_ticks": 32,
+        "end": 150,
+        "lost_s": 3.4000000000000004,
+        "visibility_s": 3.2,
+        "reacquire_s": 3.4000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-0_hybrid_v4_IR/episode.json",
+    "scenario": "dynamic-0",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.9987355510002089,
+    "steps": 70,
+    "elapsed": 1.0339214769996943,
+    "skipped": 80,
+    "events": []
+  },
+  {
+    "file": "dynamic-0_hybrid_v5_Gazebo/episode.json",
+    "scenario": "dynamic-0",
+    "mode": "hybrid_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 23.075472122000065,
+    "steps": 150,
+    "elapsed": 26.48060280999971,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 98,
+        "first_visible": 130,
+        "reacquired": 132,
+        "stable": null,
+        "hidden_ticks": 32,
+        "end": 150,
+        "lost_s": 3.4000000000000004,
+        "visibility_s": 3.2,
+        "reacquire_s": 3.4000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-0_hybrid_v5_IR/episode.json",
+    "scenario": "dynamic-0",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.6499003150001954,
+    "steps": 70,
+    "elapsed": 0.6808457769998313,
+    "skipped": 80,
+    "events": []
+  },
+  {
+    "file": "dynamic-1_classical_v4_Gazebo/episode.json",
+    "scenario": "dynamic-1",
+    "mode": "classical_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 22.402640878000057,
+    "steps": 150,
+    "elapsed": 26.027741396000238,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 109,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 42,
+        "end": 150,
+        "lost_s": 4.1000000000000005,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-1_classical_v4_IR/episode.json",
+    "scenario": "dynamic-1",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.5792340850002802,
+    "steps": 73,
+    "elapsed": 0.6290523989996473,
+    "skipped": 77,
+    "events": []
+  },
+  {
+    "file": "dynamic-1_classical_v5_Gazebo/episode.json",
+    "scenario": "dynamic-1",
+    "mode": "classical_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 22.90498734799985,
+    "steps": 150,
+    "elapsed": 27.208676881999963,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 109,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 42,
+        "end": 150,
+        "lost_s": 4.1000000000000005,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-1_classical_v5_IR/episode.json",
+    "scenario": "dynamic-1",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.5781718519997412,
+    "steps": 73,
+    "elapsed": 0.6182874739997715,
+    "skipped": 77,
+    "events": []
+  },
+  {
+    "file": "dynamic-1_hybrid_v4_Gazebo/episode.json",
+    "scenario": "dynamic-1",
+    "mode": "hybrid_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 24.177053136999803,
+    "steps": 150,
+    "elapsed": 27.821144602999993,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 93,
+        "first_visible": 127,
+        "reacquired": 129,
+        "stable": null,
+        "hidden_ticks": 34,
+        "end": 150,
+        "lost_s": 3.6,
+        "visibility_s": 3.4000000000000004,
+        "reacquire_s": 3.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-1_hybrid_v4_IR/episode.json",
+    "scenario": "dynamic-1",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.5677388500002962,
+    "steps": 73,
+    "elapsed": 0.6091541359996882,
+    "skipped": 77,
+    "events": []
+  },
+  {
+    "file": "dynamic-1_hybrid_v5_Gazebo/episode.json",
+    "scenario": "dynamic-1",
+    "mode": "hybrid_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 26.38443751700015,
+    "steps": 150,
+    "elapsed": 29.992356849000316,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 97,
+        "first_visible": 131,
+        "reacquired": 133,
+        "stable": null,
+        "hidden_ticks": 34,
+        "end": 150,
+        "lost_s": 3.6,
+        "visibility_s": 3.4000000000000004,
+        "reacquire_s": 3.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-1_hybrid_v5_IR/episode.json",
+    "scenario": "dynamic-1",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.8552213880002455,
+    "steps": 73,
+    "elapsed": 0.8871548899996924,
+    "skipped": 77,
+    "events": []
+  },
+  {
+    "file": "dynamic-2_classical_v4_IR/episode.json",
+    "scenario": "dynamic-2",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.5427978190000431,
+    "steps": 77,
+    "elapsed": 0.5719265510001605,
+    "skipped": 73,
+    "events": []
+  },
+  {
+    "file": "dynamic-2_classical_v5_IR/episode.json",
+    "scenario": "dynamic-2",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.9562218320002103,
+    "steps": 77,
+    "elapsed": 2.0101656159999948,
+    "skipped": 73,
+    "events": []
+  },
+  {
+    "file": "dynamic-2_hybrid_v4_Gazebo/episode.json",
+    "scenario": "dynamic-2",
+    "mode": "hybrid_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 22.190697022000222,
+    "steps": 150,
+    "elapsed": 25.999313642999823,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 97,
+        "first_visible": 129,
+        "reacquired": 131,
+        "stable": null,
+        "hidden_ticks": 32,
+        "end": 150,
+        "lost_s": 3.4000000000000004,
+        "visibility_s": 3.2,
+        "reacquire_s": 3.4000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-2_hybrid_v4_IR/episode.json",
+    "scenario": "dynamic-2",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.9915193980000367,
+    "steps": 77,
+    "elapsed": 1.0260191659999691,
+    "skipped": 73,
+    "events": []
+  },
+  {
+    "file": "dynamic-2_hybrid_v5_Gazebo/episode.json",
+    "scenario": "dynamic-2",
+    "mode": "hybrid_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        3.0952865259120643e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -5.329940275528391e-19
+      ],
+      "diagnostics": {
+        "clock": 0.2,
+        "scan_time": 0.2,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 10,
+          "target": 10,
+          "disk0": 10,
+          "disk1": 10
+        },
+        "scan_count": 3,
+        "wheel": [
+          -1.0454561622048326e-19,
+          -2.0594388699309747e-37,
+          2.2965425492371433e-18
+        ],
+        "wheel_stamp": 0.2
+      }
+    },
+    "active_s": 21.372243712,
+    "steps": 150,
+    "elapsed": 25.100251222000225,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 97,
+        "first_visible": 130,
+        "reacquired": 132,
+        "stable": null,
+        "hidden_ticks": 33,
+        "end": 150,
+        "lost_s": 3.5,
+        "visibility_s": 3.3000000000000003,
+        "reacquire_s": 3.5,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-2_hybrid_v5_IR/episode.json",
+    "scenario": "dynamic-2",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.9319127240000853,
+    "steps": 77,
+    "elapsed": 0.9753970779997871,
+    "skipped": 73,
+    "events": []
+  },
+  {
+    "file": "dynamic-3_classical_v4_Gazebo/episode.json",
+    "scenario": "dynamic-3",
+    "mode": "classical_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 23.410097595000025,
+    "steps": 150,
+    "elapsed": 26.863125242000024,
+    "skipped": 0,
+    "events": []
+  },
+  {
+    "file": "dynamic-3_classical_v4_IR/episode.json",
+    "scenario": "dynamic-3",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.5504047820004416,
+    "steps": 81,
+    "elapsed": 0.5829038570000193,
+    "skipped": 69,
+    "events": []
+  },
+  {
+    "file": "dynamic-3_classical_v5_Gazebo/episode.json",
+    "scenario": "dynamic-3",
+    "mode": "classical_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 23.091078367000136,
+    "steps": 150,
+    "elapsed": 27.26799806100007,
+    "skipped": 0,
+    "events": []
+  },
+  {
+    "file": "dynamic-3_classical_v5_IR/episode.json",
+    "scenario": "dynamic-3",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.9609177110000928,
+    "steps": 81,
+    "elapsed": 1.9969165319998865,
+    "skipped": 69,
+    "events": []
+  },
+  {
+    "file": "dynamic-3_hybrid_v4_Gazebo/episode.json",
+    "scenario": "dynamic-3",
+    "mode": "hybrid_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 30.431293592000202,
+    "steps": 150,
+    "elapsed": 38.39480220299993,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 94,
+        "first_visible": 124,
+        "reacquired": 126,
+        "stable": null,
+        "hidden_ticks": 30,
+        "end": 150,
+        "lost_s": 3.2,
+        "visibility_s": 3.0,
+        "reacquire_s": 3.2,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-3_hybrid_v4_IR/episode.json",
+    "scenario": "dynamic-3",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.7956491479999386,
+    "steps": 81,
+    "elapsed": 1.8348363929999323,
+    "skipped": 69,
+    "events": []
+  },
+  {
+    "file": "dynamic-3_hybrid_v5_Gazebo/episode.json",
+    "scenario": "dynamic-3",
+    "mode": "hybrid_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 25.96791935100009,
+    "steps": 150,
+    "elapsed": 29.73041731400008,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 94,
+        "first_visible": 125,
+        "reacquired": 127,
+        "stable": null,
+        "hidden_ticks": 31,
+        "end": 150,
+        "lost_s": 3.3000000000000003,
+        "visibility_s": 3.1,
+        "reacquire_s": 3.3000000000000003,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-3_hybrid_v5_IR/episode.json",
+    "scenario": "dynamic-3",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.995337230000132,
+    "steps": 81,
+    "elapsed": 2.025568111999746,
+    "skipped": 69,
+    "events": []
+  },
+  {
+    "file": "dynamic-4_classical_v4_Gazebo/episode.json",
+    "scenario": "dynamic-4",
+    "mode": "classical_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 24.77983057700021,
+    "steps": 150,
+    "elapsed": 28.628626085000178,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 92,
+        "first_visible": 125,
+        "reacquired": 127,
+        "stable": null,
+        "hidden_ticks": 33,
+        "end": 147,
+        "lost_s": 3.5,
+        "visibility_s": 3.3000000000000003,
+        "reacquire_s": 3.5,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "new_loss"
+      },
+      {
+        "loss": 147,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 4,
+        "end": 150,
+        "lost_s": 0.30000000000000004,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-4_classical_v4_IR/episode.json",
+    "scenario": "dynamic-4",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.8952142120001554,
+    "steps": 87,
+    "elapsed": 1.9272989220003183,
+    "skipped": 63,
+    "events": []
+  },
+  {
+    "file": "dynamic-4_classical_v5_Gazebo/episode.json",
+    "scenario": "dynamic-4",
+    "mode": "classical_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 22.48524096400024,
+    "steps": 150,
+    "elapsed": 26.020737444000133,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 92,
+        "first_visible": 125,
+        "reacquired": 127,
+        "stable": null,
+        "hidden_ticks": 33,
+        "end": 144,
+        "lost_s": 3.5,
+        "visibility_s": 3.3000000000000003,
+        "reacquire_s": 3.5,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "new_loss"
+      },
+      {
+        "loss": 144,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 7,
+        "end": 150,
+        "lost_s": 0.6000000000000001,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-4_classical_v5_IR/episode.json",
+    "scenario": "dynamic-4",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.8867090650001046,
+    "steps": 87,
+    "elapsed": 0.921020960000078,
+    "skipped": 63,
+    "events": []
+  },
+  {
+    "file": "dynamic-4_hybrid_v4_Gazebo/episode.json",
+    "scenario": "dynamic-4",
+    "mode": "hybrid_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 26.093286159999934,
+    "steps": 150,
+    "elapsed": 33.7073810779998,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 90,
+        "first_visible": 123,
+        "reacquired": 125,
+        "stable": null,
+        "hidden_ticks": 33,
+        "end": 148,
+        "lost_s": 3.5,
+        "visibility_s": 3.3000000000000003,
+        "reacquire_s": 3.5,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "new_loss"
+      },
+      {
+        "loss": 148,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 3,
+        "end": 150,
+        "lost_s": 0.2,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-4_hybrid_v4_IR/episode.json",
+    "scenario": "dynamic-4",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.6768330859999878,
+    "steps": 87,
+    "elapsed": 0.7205188670000098,
+    "skipped": 63,
+    "events": []
+  },
+  {
+    "file": "dynamic-4_hybrid_v5_Gazebo/episode.json",
+    "scenario": "dynamic-4",
+    "mode": "hybrid_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5,
+          "disk0": 5,
+          "disk1": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 21.82981012099981,
+    "steps": 150,
+    "elapsed": 25.801920351999797,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 90,
+        "first_visible": 122,
+        "reacquired": 124,
+        "stable": null,
+        "hidden_ticks": 32,
+        "end": 139,
+        "lost_s": 3.4000000000000004,
+        "visibility_s": 3.2,
+        "reacquire_s": 3.4000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "new_loss"
+      },
+      {
+        "loss": 139,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 12,
+        "end": 150,
+        "lost_s": 1.1,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "dynamic-4_hybrid_v5_IR/episode.json",
+    "scenario": "dynamic-4",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 2.5508779570000115,
+    "steps": 87,
+    "elapsed": 2.5946876740003972,
+    "skipped": 63,
+    "events": []
+  },
+  {
+    "file": "multiple-0_classical_v4_IR/episode.json",
+    "scenario": "multiple-0",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.37686970400000064,
+    "steps": 39,
+    "elapsed": 0.4090523290001329,
+    "skipped": 111,
+    "events": []
+  },
+  {
+    "file": "multiple-0_classical_v5_IR/episode.json",
+    "scenario": "multiple-0",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.35339834900014466,
+    "steps": 39,
+    "elapsed": 0.3822918050000226,
+    "skipped": 111,
+    "events": []
+  },
+  {
+    "file": "multiple-0_hybrid_v4_IR/episode.json",
+    "scenario": "multiple-0",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3582594039999094,
+    "steps": 39,
+    "elapsed": 0.3997223840001425,
+    "skipped": 111,
+    "events": []
+  },
+  {
+    "file": "multiple-0_hybrid_v5_IR/episode.json",
+    "scenario": "multiple-0",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.6952674159997514,
+    "steps": 39,
+    "elapsed": 0.7261033350000616,
+    "skipped": 111,
+    "events": []
+  },
+  {
+    "file": "multiple-1_classical_v4_IR/episode.json",
+    "scenario": "multiple-1",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.28169122300005256,
+    "steps": 38,
+    "elapsed": 0.32242576799990275,
+    "skipped": 112,
+    "events": []
+  },
+  {
+    "file": "multiple-1_classical_v5_IR/episode.json",
+    "scenario": "multiple-1",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.2404900789997555,
+    "steps": 38,
+    "elapsed": 0.2745629480000389,
+    "skipped": 112,
+    "events": []
+  },
+  {
+    "file": "multiple-1_hybrid_v4_IR/episode.json",
+    "scenario": "multiple-1",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.32073993299991344,
+    "steps": 38,
+    "elapsed": 0.34859101800020653,
+    "skipped": 112,
+    "events": []
+  },
+  {
+    "file": "multiple-1_hybrid_v5_IR/episode.json",
+    "scenario": "multiple-1",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.44935648899991065,
+    "steps": 38,
+    "elapsed": 0.4837607489998845,
+    "skipped": 112,
+    "events": []
+  },
+  {
+    "file": "multiple-2_classical_v4_IR/episode.json",
+    "scenario": "multiple-2",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.28311043600024277,
+    "steps": 38,
+    "elapsed": 0.3140843539999878,
+    "skipped": 112,
+    "events": []
+  },
+  {
+    "file": "multiple-2_classical_v5_IR/episode.json",
+    "scenario": "multiple-2",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.2536430909999581,
+    "steps": 38,
+    "elapsed": 0.2923471819999577,
+    "skipped": 112,
+    "events": []
+  },
+  {
+    "file": "multiple-2_hybrid_v4_IR/episode.json",
+    "scenario": "multiple-2",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.31585955400032617,
+    "steps": 38,
+    "elapsed": 0.3537714139997661,
+    "skipped": 112,
+    "events": []
+  },
+  {
+    "file": "multiple-2_hybrid_v5_IR/episode.json",
+    "scenario": "multiple-2",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.6107228010000654,
+    "steps": 38,
+    "elapsed": 0.6630640620001031,
+    "skipped": 112,
+    "events": []
+  },
+  {
+    "file": "multiple-3_classical_v4_IR/episode.json",
+    "scenario": "multiple-3",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.8929493240002557,
+    "steps": 40,
+    "elapsed": 0.9491079019999233,
+    "skipped": 110,
+    "events": []
+  },
+  {
+    "file": "multiple-3_classical_v5_IR/episode.json",
+    "scenario": "multiple-3",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.32617979099995864,
+    "steps": 40,
+    "elapsed": 0.37161464300015723,
+    "skipped": 110,
+    "events": []
+  },
+  {
+    "file": "multiple-3_hybrid_v4_IR/episode.json",
+    "scenario": "multiple-3",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3162969790000716,
+    "steps": 40,
+    "elapsed": 0.3624881800001276,
+    "skipped": 110,
+    "events": []
+  },
+  {
+    "file": "multiple-3_hybrid_v5_IR/episode.json",
+    "scenario": "multiple-3",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3436645669999052,
+    "steps": 40,
+    "elapsed": 0.37928337299990744,
+    "skipped": 110,
+    "events": []
+  },
+  {
+    "file": "multiple-4_classical_v4_IR/episode.json",
+    "scenario": "multiple-4",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.2862393380000867,
+    "steps": 42,
+    "elapsed": 0.3247219680001763,
+    "skipped": 108,
+    "events": []
+  },
+  {
+    "file": "multiple-4_classical_v5_IR/episode.json",
+    "scenario": "multiple-4",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3065004529998987,
+    "steps": 42,
+    "elapsed": 0.34436715399988316,
+    "skipped": 108,
+    "events": []
+  },
+  {
+    "file": "multiple-4_hybrid_v4_IR/episode.json",
+    "scenario": "multiple-4",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.39105717699976594,
+    "steps": 42,
+    "elapsed": 0.4243452089999664,
+    "skipped": 108,
+    "events": []
+  },
+  {
+    "file": "multiple-4_hybrid_v5_IR/episode.json",
+    "scenario": "multiple-4",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.6190056499999628,
+    "steps": 42,
+    "elapsed": 0.6586140469999009,
+    "skipped": 108,
+    "events": []
+  },
+  {
+    "file": "occlusion-0_classical_v4_Gazebo/episode.json",
+    "scenario": "occlusion-0",
+    "mode": "classical_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 23.709325197999533,
+    "steps": 150,
+    "elapsed": 27.555628029999752,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 32,
+        "first_visible": 52,
+        "reacquired": 54,
+        "stable": null,
+        "hidden_ticks": 20,
+        "end": 150,
+        "lost_s": 2.2,
+        "visibility_s": 2.0,
+        "reacquire_s": 2.2,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-0_classical_v4_IR/episode.json",
+    "scenario": "occlusion-0",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.3002059629998257,
+    "steps": 150,
+    "elapsed": 1.3330708829998912,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 32,
+        "first_visible": 52,
+        "reacquired": 54,
+        "stable": null,
+        "hidden_ticks": 20,
+        "end": 150,
+        "lost_s": 2.2,
+        "visibility_s": 2.0,
+        "reacquire_s": 2.2,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-0_classical_v5_Gazebo/episode.json",
+    "scenario": "occlusion-0",
+    "mode": "classical_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 22.302971775000515,
+    "steps": 150,
+    "elapsed": 25.781098163000024,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 32,
+        "first_visible": 52,
+        "reacquired": 54,
+        "stable": null,
+        "hidden_ticks": 20,
+        "end": 150,
+        "lost_s": 2.2,
+        "visibility_s": 2.0,
+        "reacquire_s": 2.2,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-0_classical_v5_IR/episode.json",
+    "scenario": "occlusion-0",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.685428267000134,
+    "steps": 150,
+    "elapsed": 1.7219474910007193,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 32,
+        "first_visible": 52,
+        "reacquired": 54,
+        "stable": null,
+        "hidden_ticks": 20,
+        "end": 150,
+        "lost_s": 2.2,
+        "visibility_s": 2.0,
+        "reacquire_s": 2.2,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-1_classical_v4_Gazebo/episode.json",
+    "scenario": "occlusion-1",
+    "mode": "classical_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 24.285859759999767,
+    "steps": 150,
+    "elapsed": 27.917995460000384,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 36,
+        "first_visible": 57,
+        "reacquired": 59,
+        "stable": null,
+        "hidden_ticks": 21,
+        "end": 150,
+        "lost_s": 2.3000000000000003,
+        "visibility_s": 2.1,
+        "reacquire_s": 2.3000000000000003,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-1_classical_v4_IR/episode.json",
+    "scenario": "occlusion-1",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.0889502939999147,
+    "steps": 150,
+    "elapsed": 1.1260468830005266,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 36,
+        "first_visible": 57,
+        "reacquired": 59,
+        "stable": null,
+        "hidden_ticks": 21,
+        "end": 150,
+        "lost_s": 2.3000000000000003,
+        "visibility_s": 2.1,
+        "reacquire_s": 2.3000000000000003,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-1_classical_v5_Gazebo/episode.json",
+    "scenario": "occlusion-1",
+    "mode": "classical_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        3.0952865259120643e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -5.329940275528391e-19
+      ],
+      "diagnostics": {
+        "clock": 0.2,
+        "scan_time": 0.2,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 10,
+          "target": 10
+        },
+        "scan_count": 3,
+        "wheel": [
+          -1.0454561622048326e-19,
+          -2.0594388699309747e-37,
+          2.2965425492371433e-18
+        ],
+        "wheel_stamp": 0.2
+      }
+    },
+    "active_s": 22.166305023999485,
+    "steps": 150,
+    "elapsed": 25.809422294999422,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 36,
+        "first_visible": 57,
+        "reacquired": 59,
+        "stable": null,
+        "hidden_ticks": 21,
+        "end": 150,
+        "lost_s": 2.3000000000000003,
+        "visibility_s": 2.1,
+        "reacquire_s": 2.3000000000000003,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-1_classical_v5_IR/episode.json",
+    "scenario": "occlusion-1",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.3887036269998134,
+    "steps": 150,
+    "elapsed": 1.4420766670000376,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 36,
+        "first_visible": 57,
+        "reacquired": 59,
+        "stable": null,
+        "hidden_ticks": 21,
+        "end": 150,
+        "lost_s": 2.3000000000000003,
+        "visibility_s": 2.1,
+        "reacquire_s": 2.3000000000000003,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-1_hybrid_v4_Gazebo/episode.json",
+    "scenario": "occlusion-1",
+    "mode": "hybrid_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 21.91210700800002,
+    "steps": 150,
+    "elapsed": 25.36259813200013,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 36,
+        "first_visible": 57,
+        "reacquired": 59,
+        "stable": 95,
+        "hidden_ticks": 21,
+        "end": 95,
+        "lost_s": 2.3000000000000003,
+        "visibility_s": 2.1,
+        "reacquire_s": 2.3000000000000003,
+        "stable_s": 3.6,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ]
+  },
+  {
+    "file": "occlusion-2_classical_v4_Gazebo/episode.json",
+    "scenario": "occlusion-2",
+    "mode": "classical_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 22.32553068099969,
+    "steps": 150,
+    "elapsed": 25.834579819999817,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 40,
+        "first_visible": 62,
+        "reacquired": 64,
+        "stable": null,
+        "hidden_ticks": 22,
+        "end": 150,
+        "lost_s": 2.4000000000000004,
+        "visibility_s": 2.2,
+        "reacquire_s": 2.4000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-2_classical_v4_IR/episode.json",
+    "scenario": "occlusion-2",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3343868640004075,
+    "steps": 53,
+    "elapsed": 0.37565409599937993,
+    "skipped": 97,
+    "events": [
+      {
+        "loss": 40,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 14,
+        "end": 53,
+        "lost_s": 1.3,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "contact"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-2_classical_v5_IR/episode.json",
+    "scenario": "occlusion-2",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.5921903349999411,
+    "steps": 53,
+    "elapsed": 0.6210798510001041,
+    "skipped": 97,
+    "events": [
+      {
+        "loss": 40,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 14,
+        "end": 53,
+        "lost_s": 1.3,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "contact"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-2_hybrid_v4_IR/episode.json",
+    "scenario": "occlusion-2",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4084933500007537,
+    "steps": 53,
+    "elapsed": 0.44032350100042095,
+    "skipped": 97,
+    "events": [
+      {
+        "loss": 40,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 14,
+        "end": 53,
+        "lost_s": 1.3,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "contact"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-2_hybrid_v5_IR/episode.json",
+    "scenario": "occlusion-2",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.38389683900004457,
+    "steps": 53,
+    "elapsed": 0.4189091839998582,
+    "skipped": 97,
+    "events": [
+      {
+        "loss": 40,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 14,
+        "end": 53,
+        "lost_s": 1.3,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "contact"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-3_classical_v4_Gazebo/episode.json",
+    "scenario": "occlusion-3",
+    "mode": "classical_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 21.8538950129996,
+    "steps": 150,
+    "elapsed": 25.28741406900008,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 44,
+        "first_visible": 67,
+        "reacquired": 69,
+        "stable": null,
+        "hidden_ticks": 23,
+        "end": 150,
+        "lost_s": 2.5,
+        "visibility_s": 2.3000000000000003,
+        "reacquire_s": 2.5,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-3_classical_v4_IR/episode.json",
+    "scenario": "occlusion-3",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.35623510499954136,
+    "steps": 49,
+    "elapsed": 0.3908703280003465,
+    "skipped": 101,
+    "events": [
+      {
+        "loss": 44,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 6,
+        "end": 49,
+        "lost_s": 0.5,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "contact"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-3_classical_v5_Gazebo/episode.json",
+    "scenario": "occlusion-3",
+    "mode": "classical_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 22.528971186999115,
+    "steps": 150,
+    "elapsed": 26.004325597999923,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 44,
+        "first_visible": 67,
+        "reacquired": 69,
+        "stable": null,
+        "hidden_ticks": 23,
+        "end": 150,
+        "lost_s": 2.5,
+        "visibility_s": 2.3000000000000003,
+        "reacquire_s": 2.5,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-3_classical_v5_IR/episode.json",
+    "scenario": "occlusion-3",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.32674415900055465,
+    "steps": 49,
+    "elapsed": 0.36814649400002963,
+    "skipped": 101,
+    "events": [
+      {
+        "loss": 44,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 6,
+        "end": 49,
+        "lost_s": 0.5,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "contact"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-3_hybrid_v4_Gazebo/episode.json",
+    "scenario": "occlusion-3",
+    "mode": "hybrid_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        3.0952865259120643e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -5.329940275528391e-19
+      ],
+      "diagnostics": {
+        "clock": 0.2,
+        "scan_time": 0.2,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 10,
+          "target": 10
+        },
+        "scan_count": 3,
+        "wheel": [
+          -1.0454561622048326e-19,
+          -2.0594388699309747e-37,
+          2.2965425492371433e-18
+        ],
+        "wheel_stamp": 0.2
+      }
+    },
+    "active_s": 21.739019288000236,
+    "steps": 150,
+    "elapsed": 25.35179756100024,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 44,
+        "first_visible": 67,
+        "reacquired": 69,
+        "stable": null,
+        "hidden_ticks": 23,
+        "end": 150,
+        "lost_s": 2.5,
+        "visibility_s": 2.3000000000000003,
+        "reacquire_s": 2.5,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-3_hybrid_v4_IR/episode.json",
+    "scenario": "occlusion-3",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.8295294890003788,
+    "steps": 49,
+    "elapsed": 0.8575970499996401,
+    "skipped": 101,
+    "events": [
+      {
+        "loss": 44,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 6,
+        "end": 49,
+        "lost_s": 0.5,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "contact"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-3_hybrid_v5_IR/episode.json",
+    "scenario": "occlusion-3",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3678530099996351,
+    "steps": 49,
+    "elapsed": 0.39787256799991155,
+    "skipped": 101,
+    "events": [
+      {
+        "loss": 44,
+        "first_visible": null,
+        "reacquired": null,
+        "stable": null,
+        "hidden_ticks": 6,
+        "end": 49,
+        "lost_s": 0.5,
+        "visibility_s": null,
+        "reacquire_s": null,
+        "stable_s": null,
+        "censored": true,
+        "stable_censored": false,
+        "censor_reason": "contact"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-4_classical_v4_Gazebo/episode.json",
+    "scenario": "occlusion-4",
+    "mode": "classical_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 22.724845063999965,
+    "steps": 150,
+    "elapsed": 26.1365032169997,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 48,
+        "first_visible": 72,
+        "reacquired": 74,
+        "stable": null,
+        "hidden_ticks": 24,
+        "end": 150,
+        "lost_s": 2.6,
+        "visibility_s": 2.4000000000000004,
+        "reacquire_s": 2.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-4_classical_v4_IR/episode.json",
+    "scenario": "occlusion-4",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.2953598200001579,
+    "steps": 47,
+    "elapsed": 0.3224750139997923,
+    "skipped": 103,
+    "events": []
+  },
+  {
+    "file": "occlusion-4_classical_v5_Gazebo/episode.json",
+    "scenario": "occlusion-4",
+    "mode": "classical_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 22.576601980000305,
+    "steps": 150,
+    "elapsed": 26.335155565000605,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 48,
+        "first_visible": 72,
+        "reacquired": 74,
+        "stable": null,
+        "hidden_ticks": 24,
+        "end": 150,
+        "lost_s": 2.6,
+        "visibility_s": 2.4000000000000004,
+        "reacquire_s": 2.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-4_classical_v5_IR/episode.json",
+    "scenario": "occlusion-4",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3400662009998996,
+    "steps": 47,
+    "elapsed": 0.3713798669996322,
+    "skipped": 103,
+    "events": []
+  },
+  {
+    "file": "occlusion-4_hybrid_v4_Gazebo/episode.json",
+    "scenario": "occlusion-4",
+    "mode": "hybrid_v4",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 21.07834335000007,
+    "steps": 150,
+    "elapsed": 24.45271965200027,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 48,
+        "first_visible": 72,
+        "reacquired": 74,
+        "stable": null,
+        "hidden_ticks": 24,
+        "end": 150,
+        "lost_s": 2.6,
+        "visibility_s": 2.4000000000000004,
+        "reacquire_s": 2.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-4_hybrid_v4_IR/episode.json",
+    "scenario": "occlusion-4",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4650858149998385,
+    "steps": 47,
+    "elapsed": 0.5042585329993017,
+    "skipped": 103,
+    "events": []
+  },
+  {
+    "file": "occlusion-4_hybrid_v5_Gazebo/episode.json",
+    "scenario": "occlusion-4",
+    "mode": "hybrid_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 21.259563841999807,
+    "steps": 150,
+    "elapsed": 24.46498245299972,
+    "skipped": 0,
+    "events": [
+      {
+        "loss": 48,
+        "first_visible": 72,
+        "reacquired": 74,
+        "stable": null,
+        "hidden_ticks": 24,
+        "end": 150,
+        "lost_s": 2.6,
+        "visibility_s": 2.4000000000000004,
+        "reacquire_s": 2.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ]
+  },
+  {
+    "file": "occlusion-4_hybrid_v5_IR/episode.json",
+    "scenario": "occlusion-4",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3934449399994264,
+    "steps": 47,
+    "elapsed": 0.42431227500037494,
+    "skipped": 103,
+    "events": []
+  },
+  {
+    "file": "single-0_classical_v4_IR/episode.json",
+    "scenario": "single-0",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.30283737599984306,
+    "steps": 44,
+    "elapsed": 0.33890556799997285,
+    "skipped": 106,
+    "events": []
+  },
+  {
+    "file": "single-0_classical_v5_IR/episode.json",
+    "scenario": "single-0",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4348021069999959,
+    "steps": 44,
+    "elapsed": 0.4716339730002801,
+    "skipped": 106,
+    "events": []
+  },
+  {
+    "file": "single-0_hybrid_v4_IR/episode.json",
+    "scenario": "single-0",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.43133167299993147,
+    "steps": 44,
+    "elapsed": 0.48305272099969443,
+    "skipped": 106,
+    "events": []
+  },
+  {
+    "file": "single-0_hybrid_v5_IR/episode.json",
+    "scenario": "single-0",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3460782880001716,
+    "steps": 44,
+    "elapsed": 0.3793970290003017,
+    "skipped": 106,
+    "events": []
+  },
+  {
+    "file": "single-1_classical_v4_IR/episode.json",
+    "scenario": "single-1",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3089883960001316,
+    "steps": 47,
+    "elapsed": 0.3407837709996784,
+    "skipped": 103,
+    "events": []
+  },
+  {
+    "file": "single-1_classical_v5_IR/episode.json",
+    "scenario": "single-1",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3391930620000494,
+    "steps": 47,
+    "elapsed": 0.3906532480000351,
+    "skipped": 103,
+    "events": []
+  },
+  {
+    "file": "single-1_hybrid_v4_IR/episode.json",
+    "scenario": "single-1",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.348261950000051,
+    "steps": 47,
+    "elapsed": 0.3895012579996546,
+    "skipped": 103,
+    "events": []
+  },
+  {
+    "file": "single-1_hybrid_v5_Gazebo/episode.json",
+    "scenario": "single-1",
+    "mode": "hybrid_v5",
+    "sim": "Gazebo",
+    "reason": "horizon",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        1.2845154355451226e-18
+      ],
+      "t": [
+        4.0,
+        5.0,
+        -1.511071372045031e-19
+      ],
+      "diagnostics": {
+        "clock": 0.1,
+        "scan_time": 0.1,
+        "delay": 0.0,
+        "skew": 0.0,
+        "contacts": [],
+        "f_contact": false,
+        "t_contact": false,
+        "odom_counts": {
+          "follower": 5,
+          "target": 5
+        },
+        "scan_count": 2,
+        "wheel": [
+          -1.1440832131808892e-22,
+          -3.9692838141904756e-38,
+          9.393077872431525e-19
+        ],
+        "wheel_stamp": 0.1
+      }
+    },
+    "active_s": 21.560735327000202,
+    "steps": 150,
+    "elapsed": 25.07161986200026,
+    "skipped": 0,
+    "events": []
+  },
+  {
+    "file": "single-1_hybrid_v5_IR/episode.json",
+    "scenario": "single-1",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 1.2206288749998748,
+    "steps": 47,
+    "elapsed": 1.2560994420000497,
+    "skipped": 103,
+    "events": []
+  },
+  {
+    "file": "single-2_classical_v4_IR/episode.json",
+    "scenario": "single-2",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4498659519999819,
+    "steps": 50,
+    "elapsed": 0.5014981150002313,
+    "skipped": 100,
+    "events": []
+  },
+  {
+    "file": "single-2_classical_v5_IR/episode.json",
+    "scenario": "single-2",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3767518330000712,
+    "steps": 50,
+    "elapsed": 0.4003099649999058,
+    "skipped": 100,
+    "events": []
+  },
+  {
+    "file": "single-2_hybrid_v4_IR/episode.json",
+    "scenario": "single-2",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.5834379339999032,
+    "steps": 50,
+    "elapsed": 0.6208000930000708,
+    "skipped": 100,
+    "events": []
+  },
+  {
+    "file": "single-2_hybrid_v5_IR/episode.json",
+    "scenario": "single-2",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4673834239997632,
+    "steps": 50,
+    "elapsed": 0.5087961099998211,
+    "skipped": 100,
+    "events": []
+  },
+  {
+    "file": "single-3_classical_v4_IR/episode.json",
+    "scenario": "single-3",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3081009100001211,
+    "steps": 52,
+    "elapsed": 0.3432476709999719,
+    "skipped": 98,
+    "events": []
+  },
+  {
+    "file": "single-3_classical_v5_IR/episode.json",
+    "scenario": "single-3",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.47268119399996067,
+    "steps": 52,
+    "elapsed": 0.5107419730002221,
+    "skipped": 98,
+    "events": []
+  },
+  {
+    "file": "single-3_hybrid_v4_IR/episode.json",
+    "scenario": "single-3",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4208021960002952,
+    "steps": 52,
+    "elapsed": 0.4562945379998382,
+    "skipped": 98,
+    "events": []
+  },
+  {
+    "file": "single-3_hybrid_v5_IR/episode.json",
+    "scenario": "single-3",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4004804940000213,
+    "steps": 52,
+    "elapsed": 0.4395887099999527,
+    "skipped": 98,
+    "events": []
+  },
+  {
+    "file": "single-4_classical_v4_IR/episode.json",
+    "scenario": "single-4",
+    "mode": "classical_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.5604576870000528,
+    "steps": 53,
+    "elapsed": 0.5897358800002621,
+    "skipped": 97,
+    "events": []
+  },
+  {
+    "file": "single-4_classical_v5_IR/episode.json",
+    "scenario": "single-4",
+    "mode": "classical_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": null,
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.3300655840002946,
+    "steps": 53,
+    "elapsed": 0.36330081100004463,
+    "skipped": 97,
+    "events": []
+  },
+  {
+    "file": "single-4_hybrid_v4_IR/episode.json",
+    "scenario": "single-4",
+    "mode": "hybrid_v4",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.4229928330000803,
+    "steps": 53,
+    "elapsed": 0.45543504500028575,
+    "skipped": 97,
+    "events": []
+  },
+  {
+    "file": "single-4_hybrid_v5_IR/episode.json",
+    "scenario": "single-4",
+    "mode": "hybrid_v5",
+    "sim": "IR",
+    "reason": "contact",
+    "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747",
+    "initial": {
+      "f": [
+        2.0,
+        5.0,
+        0.0
+      ],
+      "t": [
+        4.0,
+        5.0,
+        0.0
+      ],
+      "diagnostics": {
+        "f_contact": false,
+        "t_contact": false
+      }
+    },
+    "active_s": 0.40800095599979613,
+    "steps": 53,
+    "elapsed": 0.4414031459996295,
+    "skipped": 97,
+    "events": []
+  }
+]

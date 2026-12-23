@@ -1,0 +1,1 @@
+{"scenario": "multiple-1", "mode": "classical_v5", "sim": "IR", "reason": "contact", "model": null, "initial": {"f": [2.0, 5.0, 0.0], "t": [4.0, 5.0, 0.0], "diagnostics": {"f_contact": false, "t_contact": false}}, "active_s": 0.2404900789997555, "steps": 38, "elapsed": 0.2745629480000389, "skipped": 112, "events": []}

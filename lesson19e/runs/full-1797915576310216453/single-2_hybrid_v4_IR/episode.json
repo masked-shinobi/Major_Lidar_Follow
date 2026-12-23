@@ -1,0 +1,1 @@
+{"scenario": "single-2", "mode": "hybrid_v4", "sim": "IR", "reason": "contact", "model": "cd44bd4c90e8587bfaa885bd302fe6ca383f5acf3701c8eba7fbc2c23e70d747", "initial": {"f": [2.0, 5.0, 0.0], "t": [4.0, 5.0, 0.0], "diagnostics": {"f_contact": false, "t_contact": false}}, "active_s": 0.5834379339999032, "steps": 50, "elapsed": 0.6208000930000708, "skipped": 100, "events": []}

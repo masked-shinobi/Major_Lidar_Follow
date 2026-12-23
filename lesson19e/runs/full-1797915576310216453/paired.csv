@@ -1,0 +1,609 @@
+comparison,metric,n,delta,lower,upper,finding
+Gazebo minus IR classical_v4,steps,30,57.333333333333336,40.09916666666667,74.60166666666663,higher
+Gazebo minus IR classical_v4,skipped,30,-57.333333333333336,-74.03333333333333,-40.266666666666666,lower
+Gazebo minus IR classical_v4,elapsed,30,25.560352772133342,24.946289863674167,26.224148887340885,higher
+Gazebo minus IR classical_v4,safe,30,0.6,0.4,0.7666666666666667,higher
+Gazebo minus IR classical_v4,following_pct,30,14.644444444444446,5.444444444444445,24.511666666666663,higher
+Gazebo minus IR classical_v4,failed,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR classical_v4,mae_m,30,-0.0530795281871588,-0.10800582757630599,0.003947359204100507,inconclusive
+Gazebo minus IR classical_v4,collision,30,-0.6,-0.7666666666666667,-0.43333333333333335,lower
+Gazebo minus IR classical_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR classical_v4,target_contact,30,-0.6,-0.7666666666666667,-0.4,lower
+Gazebo minus IR classical_v4,clearance_m,30,-0.19995365653443256,-0.2861002156914369,-0.11773372236691083,lower
+Gazebo minus IR classical_v4,boundary,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR classical_v4,losses,30,0.16666666666666666,0.03333333333333333,0.3333333333333333,higher
+Gazebo minus IR classical_v4,unconfirmed,30,0.0,-0.13333333333333333,0.13333333333333333,inconclusive
+Gazebo minus IR classical_v4,unstable,30,0.16666666666666666,0.03333333333333333,0.3,higher
+Gazebo minus IR classical_v4,reacquire_s,2,0.0,0.0,0.0,inconclusive
+Gazebo minus IR classical_v4,stable_s,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,interventions,30,13.533333333333333,7.266666666666667,20.666666666666668,higher
+Gazebo minus IR classical_v4,unresolved,30,1.8333333333333333,0.0,5.333333333333333,inconclusive
+Gazebo minus IR classical_v4,delta_v,30,0.013150536937936252,0.0068864761262704514,0.019886785254153154,higher
+Gazebo minus IR classical_v4,delta_w,30,0.10004570441309943,0.049786040278280715,0.16028659168037476,higher
+Gazebo minus IR classical_v4,inference_ms,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,controller_ms,30,0.5846776646475658,0.2722511087606039,0.9336005365542398,higher
+Gazebo minus IR classical_v4,rtf,30,-12.006491344558311,-13.321486297677794,-10.649426628416332,lower
+Gazebo minus IR classical_v4,cpu_pct,30,85.5982984073867,74.37593804806167,97.56614803759079,higher
+Gazebo minus IR classical_v4,peak_rss_MiB,30,695.5821614583333,694.7889192708334,697.0763118489583,higher
+Gazebo minus IR classical_v4,forward_error_m,30,0.0014563559009539366,0.0007937536461132637,0.002254747179369454,higher
+Gazebo minus IR classical_v4,lateral_m,30,0.00029046252908418435,0.0001337743364547669,0.0005392977362665111,higher
+Gazebo minus IR classical_v4,yaw_error_rad,30,0.009574472788763895,0.005722893270532513,0.014247500966903522,higher
+Gazebo minus IR classical_v4,echo_ms,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,wheel_samples,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,wheel_mae_m,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,max_delay_s,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,delayed,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,max_skew_s,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,max_dt_error_s,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,missing_odom,0,,,,insufficient pairs
+Gazebo minus IR classical_v4,missing_scan,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,steps,30,57.333333333333336,39.6325,74.20083333333332,higher
+Gazebo minus IR classical_v5,skipped,30,-57.333333333333336,-74.26666666666667,-39.56666666666667,lower
+Gazebo minus IR classical_v5,elapsed,30,25.18044181469999,24.63587648318757,25.818713025513244,higher
+Gazebo minus IR classical_v5,safe,30,0.6,0.43333333333333335,0.7666666666666667,higher
+Gazebo minus IR classical_v5,following_pct,30,14.88888888888889,5.933333333333334,24.978888888888868,higher
+Gazebo minus IR classical_v5,failed,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR classical_v5,mae_m,30,-0.031148416332369297,-0.09279867760015373,0.031596216715908426,inconclusive
+Gazebo minus IR classical_v5,collision,30,-0.6,-0.7666666666666667,-0.43333333333333335,lower
+Gazebo minus IR classical_v5,follower_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR classical_v5,target_contact,30,-0.6,-0.7666666666666667,-0.43333333333333335,lower
+Gazebo minus IR classical_v5,clearance_m,30,-0.19607536585649019,-0.2825345540873167,-0.11924022005116128,lower
+Gazebo minus IR classical_v5,boundary,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR classical_v5,losses,30,0.16666666666666666,0.03333333333333333,0.3333333333333333,higher
+Gazebo minus IR classical_v5,unconfirmed,30,0.0,-0.13333333333333333,0.13333333333333333,inconclusive
+Gazebo minus IR classical_v5,unstable,30,0.13333333333333333,0.03333333333333333,0.26666666666666666,higher
+Gazebo minus IR classical_v5,reacquire_s,2,0.0,0.0,0.0,inconclusive
+Gazebo minus IR classical_v5,stable_s,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,interventions,30,16.0,8.833333333333334,23.767499999999988,higher
+Gazebo minus IR classical_v5,unresolved,30,1.8,0.0,5.266666666666667,inconclusive
+Gazebo minus IR classical_v5,delta_v,30,0.012627854089587047,0.005768424982646593,0.02065179577983026,higher
+Gazebo minus IR classical_v5,delta_w,30,0.0945414524726256,0.0455603635030931,0.14874780510695143,higher
+Gazebo minus IR classical_v5,inference_ms,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,controller_ms,30,0.46428870493003155,0.2283797796472208,0.7626340637976766,higher
+Gazebo minus IR classical_v5,rtf,30,-11.82803997432421,-13.152209115759463,-10.387810089315971,lower
+Gazebo minus IR classical_v5,cpu_pct,30,84.79025351951464,72.74367807190971,98.00858495707571,higher
+Gazebo minus IR classical_v5,peak_rss_MiB,30,694.8526041666667,694.7591048177084,694.9559895833333,higher
+Gazebo minus IR classical_v5,forward_error_m,30,0.0012817682682325522,0.0007333261913136604,0.0019368723334756129,higher
+Gazebo minus IR classical_v5,lateral_m,30,0.000282163221762691,0.00013085322683530106,0.0005183587029317471,higher
+Gazebo minus IR classical_v5,yaw_error_rad,30,0.009579955132394258,0.005872961306356833,0.014045607207511147,higher
+Gazebo minus IR classical_v5,echo_ms,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,wheel_samples,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,wheel_mae_m,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,max_delay_s,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,delayed,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,max_skew_s,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,max_dt_error_s,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,missing_odom,0,,,,insufficient pairs
+Gazebo minus IR classical_v5,missing_scan,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v4,steps,30,57.333333333333336,40.399166666666666,74.5683333333333,higher
+Gazebo minus IR hybrid_v4,skipped,30,-57.333333333333336,-73.96666666666667,-39.995833333333394,lower
+Gazebo minus IR hybrid_v4,elapsed,30,26.049843090033406,25.166570589997576,27.138162242386766,higher
+Gazebo minus IR hybrid_v4,safe,30,0.6,0.43333333333333335,0.7666666666666667,higher
+Gazebo minus IR hybrid_v4,following_pct,30,17.91111111111111,7.688333333333332,28.77833333333333,higher
+Gazebo minus IR hybrid_v4,failed,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR hybrid_v4,mae_m,30,-0.034131519856474384,-0.09459302356198167,0.026417971896313036,inconclusive
+Gazebo minus IR hybrid_v4,collision,30,-0.6,-0.7666666666666667,-0.43333333333333335,lower
+Gazebo minus IR hybrid_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR hybrid_v4,target_contact,30,-0.6,-0.7666666666666667,-0.43333333333333335,lower
+Gazebo minus IR hybrid_v4,clearance_m,30,-0.1657725003250408,-0.22988254594471458,-0.10729327580148562,lower
+Gazebo minus IR hybrid_v4,boundary,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR hybrid_v4,losses,30,0.23333333333333334,0.06666666666666667,0.43333333333333335,higher
+Gazebo minus IR hybrid_v4,unconfirmed,30,-0.03333333333333333,-0.13333333333333333,0.06666666666666667,inconclusive
+Gazebo minus IR hybrid_v4,unstable,30,0.23333333333333334,0.1,0.4,higher
+Gazebo minus IR hybrid_v4,reacquire_s,2,0.0,0.0,0.0,inconclusive
+Gazebo minus IR hybrid_v4,stable_s,2,-0.55,-1.0,-0.10000000000000009,lower
+Gazebo minus IR hybrid_v4,interventions,30,9.966666666666667,5.566666666666666,14.600833333333322,higher
+Gazebo minus IR hybrid_v4,unresolved,30,0.03333333333333333,0.0,0.1,inconclusive
+Gazebo minus IR hybrid_v4,delta_v,30,0.010105388687534637,0.005738518407486648,0.014890444036489096,higher
+Gazebo minus IR hybrid_v4,delta_w,30,0.08292800613129053,0.056065160123204,0.11046489046760617,higher
+Gazebo minus IR hybrid_v4,inference_ms,30,0.16621864493136346,0.08643930113349649,0.25613300744212447,higher
+Gazebo minus IR hybrid_v4,controller_ms,30,0.524569829225246,0.2539773227339503,0.837244328553629,higher
+Gazebo minus IR hybrid_v4,rtf,30,-9.989760050327726,-10.868081788580248,-9.09299994112347,lower
+Gazebo minus IR hybrid_v4,cpu_pct,30,81.31281289960734,71.83103894464787,91.36907373317253,higher
+Gazebo minus IR hybrid_v4,peak_rss_MiB,30,694.738671875,694.5462174479167,694.8796907552083,higher
+Gazebo minus IR hybrid_v4,forward_error_m,30,0.0011603933648705734,0.0007674376977657754,0.001619698482401235,higher
+Gazebo minus IR hybrid_v4,lateral_m,30,0.00026798935977808666,0.00016373676491762964,0.0004302611798626382,higher
+Gazebo minus IR hybrid_v4,yaw_error_rad,30,0.008183134089952759,0.005372764127072241,0.011707553961105462,higher
+Gazebo minus IR hybrid_v4,echo_ms,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v4,wheel_samples,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v4,wheel_mae_m,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v4,max_delay_s,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v4,delayed,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v4,max_skew_s,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v4,max_dt_error_s,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v4,missing_odom,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v4,missing_scan,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v5,steps,30,57.333333333333336,40.0325,74.6,higher
+Gazebo minus IR hybrid_v5,skipped,30,-57.333333333333336,-73.86749999999999,-39.665833333333346,lower
+Gazebo minus IR hybrid_v5,elapsed,30,24.842992224766665,24.415533676643317,25.332892133946757,higher
+Gazebo minus IR hybrid_v5,safe,30,0.6,0.43333333333333335,0.7666666666666667,higher
+Gazebo minus IR hybrid_v5,following_pct,30,17.288888888888888,7.1772222222222215,28.111666666666654,higher
+Gazebo minus IR hybrid_v5,failed,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR hybrid_v5,mae_m,30,-0.016263719140885487,-0.0809057877153869,0.05270804762736926,inconclusive
+Gazebo minus IR hybrid_v5,collision,30,-0.6,-0.7666666666666667,-0.43333333333333335,lower
+Gazebo minus IR hybrid_v5,follower_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR hybrid_v5,target_contact,30,-0.6,-0.7666666666666667,-0.43333333333333335,lower
+Gazebo minus IR hybrid_v5,clearance_m,30,-0.17474913824934943,-0.24157706616975225,-0.11182966225140913,lower
+Gazebo minus IR hybrid_v5,boundary,30,0.0,0.0,0.0,inconclusive
+Gazebo minus IR hybrid_v5,losses,30,0.23333333333333334,0.06666666666666667,0.43333333333333335,higher
+Gazebo minus IR hybrid_v5,unconfirmed,30,-0.03333333333333333,-0.13333333333333333,0.06666666666666667,inconclusive
+Gazebo minus IR hybrid_v5,unstable,30,0.2,0.06666666666666667,0.36666666666666664,higher
+Gazebo minus IR hybrid_v5,reacquire_s,2,0.0,0.0,0.0,inconclusive
+Gazebo minus IR hybrid_v5,stable_s,2,0.0,0.0,0.0,inconclusive
+Gazebo minus IR hybrid_v5,interventions,30,15.066666666666666,8.299166666666668,22.334166666666654,higher
+Gazebo minus IR hybrid_v5,unresolved,30,0.03333333333333333,0.0,0.1,inconclusive
+Gazebo minus IR hybrid_v5,delta_v,30,0.008086072742034173,0.004353887143801912,0.012088065692834892,higher
+Gazebo minus IR hybrid_v5,delta_w,30,0.07262563346216003,0.0455346611086499,0.10049749565643105,higher
+Gazebo minus IR hybrid_v5,inference_ms,30,0.1733914461029267,0.09412075726874215,0.24025258965988022,higher
+Gazebo minus IR hybrid_v5,controller_ms,30,0.4688101175149433,0.1835720656860422,0.7416747386909054,higher
+Gazebo minus IR hybrid_v5,rtf,30,-9.131823952758886,-10.257206395453405,-7.981937496606452,lower
+Gazebo minus IR hybrid_v5,cpu_pct,30,92.579084912848,81.15710538921951,105.0717381360961,higher
+Gazebo minus IR hybrid_v5,peak_rss_MiB,30,694.8372395833334,694.7615852864584,694.9187532552083,higher
+Gazebo minus IR hybrid_v5,forward_error_m,30,0.0010580592144061314,0.0006878213395243063,0.001558916495118511,higher
+Gazebo minus IR hybrid_v5,lateral_m,30,0.00026448236784252653,0.00017872351731030626,0.00038983298714834956,higher
+Gazebo minus IR hybrid_v5,yaw_error_rad,30,0.00673565687574212,0.005101427438489648,0.008776265153698637,higher
+Gazebo minus IR hybrid_v5,echo_ms,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v5,wheel_samples,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v5,wheel_mae_m,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v5,max_delay_s,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v5,delayed,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v5,max_skew_s,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v5,max_dt_error_s,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v5,missing_odom,0,,,,insufficient pairs
+Gazebo minus IR hybrid_v5,missing_scan,0,,,,insufficient pairs
+Gazebo hybrid_v4 minus classical_v4,steps,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,skipped,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,elapsed,30,0.6687770158333706,-0.43747183073906376,1.8741200488049325,inconclusive
+Gazebo hybrid_v4 minus classical_v4,safe,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,following_pct,30,22.91111111111111,15.066666666666666,31.867222222222214,higher
+Gazebo hybrid_v4 minus classical_v4,failed,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,mae_m,30,-0.02939438327356333,-0.050703209681201594,-0.005426750327802767,lower
+Gazebo hybrid_v4 minus classical_v4,collision,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,target_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,clearance_m,30,-0.011129466607445805,-0.04283646435358129,0.027968932802339724,inconclusive
+Gazebo hybrid_v4 minus classical_v4,boundary,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,losses,30,0.06666666666666667,0.0,0.16666666666666666,inconclusive
+Gazebo hybrid_v4 minus classical_v4,unconfirmed,30,-0.03333333333333333,-0.1,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,unstable,30,0.0,-0.16666666666666666,0.16666666666666666,inconclusive
+Gazebo hybrid_v4 minus classical_v4,reacquire_s,7,-0.014285714285714235,-0.042857142857142705,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,stable_s,0,,,,insufficient pairs
+Gazebo hybrid_v4 minus classical_v4,interventions,30,2.2666666666666666,-2.3,5.834166666666654,inconclusive
+Gazebo hybrid_v4 minus classical_v4,unresolved,30,-1.8,-5.3,0.03333333333333333,inconclusive
+Gazebo hybrid_v4 minus classical_v4,delta_v,30,0.0003437893936682435,-0.005015554387551136,0.004798755046490213,inconclusive
+Gazebo hybrid_v4 minus classical_v4,delta_w,30,0.014116844493270933,-0.03367607587019131,0.05501120576288466,inconclusive
+Gazebo hybrid_v4 minus classical_v4,inference_ms,0,,,,insufficient pairs
+Gazebo hybrid_v4 minus classical_v4,controller_ms,30,1.1146195151051568,0.7436275317052075,1.4882635901225942,higher
+Gazebo hybrid_v4 minus classical_v4,rtf,30,-0.014479212112911378,-0.03401105142822817,0.005257424462328522,inconclusive
+Gazebo hybrid_v4 minus classical_v4,cpu_pct,30,-0.173872090317226,-15.00898623135691,13.474137149585092,inconclusive
+Gazebo hybrid_v4 minus classical_v4,peak_rss_MiB,30,2.8723958333333335,0.22682291666666668,8.009378255208334,higher
+Gazebo hybrid_v4 minus classical_v4,forward_error_m,30,-0.0002959625360833601,-0.0009519347636398686,0.00018132253389396719,inconclusive
+Gazebo hybrid_v4 minus classical_v4,lateral_m,30,-2.2473169306094775e-05,-0.000272253067816796,0.00019710588102885037,inconclusive
+Gazebo hybrid_v4 minus classical_v4,yaw_error_rad,30,-0.0013913386988111387,-0.004945711722560358,0.0019617058198769773,inconclusive
+Gazebo hybrid_v4 minus classical_v4,echo_ms,30,-0.06836935577985051,-0.7346778036277947,0.500212205534759,inconclusive
+Gazebo hybrid_v4 minus classical_v4,wheel_samples,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,wheel_mae_m,30,0.01213452698918854,-0.029299282255115938,0.07472344642817468,inconclusive
+Gazebo hybrid_v4 minus classical_v4,max_delay_s,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,delayed,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,max_skew_s,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,max_dt_error_s,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,missing_odom,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v4 minus classical_v4,missing_scan,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,steps,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,skipped,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,elapsed,30,0.17928669793330604,-0.06952861098915908,0.462456617575721,inconclusive
+IR hybrid_v4 minus classical_v4,safe,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,following_pct,30,19.644444444444446,11.643888888888888,28.73388888888888,higher
+IR hybrid_v4 minus classical_v4,failed,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,mae_m,30,-0.04834239160424776,-0.05446034180616293,-0.04260276521384608,lower
+IR hybrid_v4 minus classical_v4,collision,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,target_contact,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,clearance_m,30,-0.04531062281683762,-0.06539292419071518,-0.02315277484424923,lower
+IR hybrid_v4 minus classical_v4,boundary,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,losses,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,unconfirmed,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,unstable,30,-0.06666666666666667,-0.16666666666666666,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,reacquire_s,2,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,stable_s,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,interventions,30,5.833333333333333,5.2,6.566666666666666,higher
+IR hybrid_v4 minus classical_v4,unresolved,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v4 minus classical_v4,delta_v,30,0.0033889376440698602,0.0012578467970843369,0.004953557394739575,higher
+IR hybrid_v4 minus classical_v4,delta_w,30,0.03123454277507982,0.009157621086817447,0.05486620029592901,higher
+IR hybrid_v4 minus classical_v4,inference_ms,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,controller_ms,30,1.1747273505274767,0.9459820297431144,1.4026239354339396,higher
+IR hybrid_v4 minus classical_v4,rtf,30,-2.031210506343499,-3.569777383236701,-0.39408344577811555,lower
+IR hybrid_v4 minus classical_v4,cpu_pct,30,4.111613417462139,-2.488395232431435,10.35164397883259,inconclusive
+IR hybrid_v4 minus classical_v4,peak_rss_MiB,30,3.7158854166666666,0.32408203125,10.411744791666667,higher
+IR hybrid_v4 minus classical_v4,forward_error_m,30,2.651998337533821e-18,-3.799458709160299e-18,9.577473148290864e-18,inconclusive
+IR hybrid_v4 minus classical_v4,lateral_m,30,2.927088686494243e-18,-7.008184687094314e-18,1.2969669043184258e-17,inconclusive
+IR hybrid_v4 minus classical_v4,yaw_error_rad,30,-1.322667266202672e-18,-6.663013842157089e-18,3.724527543899486e-18,inconclusive
+IR hybrid_v4 minus classical_v4,echo_ms,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,wheel_samples,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,wheel_mae_m,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,max_delay_s,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,delayed,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,max_skew_s,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,max_dt_error_s,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,missing_odom,0,,,,insufficient pairs
+IR hybrid_v4 minus classical_v4,missing_scan,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,steps,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,skipped,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,elapsed,30,0.48949031790006453,-0.6175275977416902,1.662912303629184,inconclusive
+interaction hybrid_v4 minus classical_v4,safe,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,following_pct,30,3.2666666666666666,-0.35555555555555646,7.733333333333333,inconclusive
+interaction hybrid_v4 minus classical_v4,failed,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,mae_m,30,0.018948008330684427,-0.0019173276749163753,0.04280182451172839,inconclusive
+interaction hybrid_v4 minus classical_v4,collision,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,target_contact,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,clearance_m,30,0.03418115620939181,-0.0004463034407153716,0.07652733026598374,inconclusive
+interaction hybrid_v4 minus classical_v4,boundary,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,losses,30,0.06666666666666667,0.0,0.16666666666666666,inconclusive
+interaction hybrid_v4 minus classical_v4,unconfirmed,30,-0.03333333333333333,-0.1,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,unstable,30,0.06666666666666667,-0.06666666666666667,0.2,inconclusive
+interaction hybrid_v4 minus classical_v4,reacquire_s,2,0.0,0.0,0.0,inconclusive
+interaction hybrid_v4 minus classical_v4,stable_s,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,interventions,30,-3.566666666666667,-8.266666666666667,0.2,inconclusive
+interaction hybrid_v4 minus classical_v4,unresolved,30,-1.8,-5.266666666666667,0.03333333333333333,inconclusive
+interaction hybrid_v4 minus classical_v4,delta_v,30,-0.0030451482504016162,-0.008180761145485826,0.0012482182415635896,inconclusive
+interaction hybrid_v4 minus classical_v4,delta_w,30,-0.017117698281808886,-0.06338868536770326,0.020989485556996666,inconclusive
+interaction hybrid_v4 minus classical_v4,inference_ms,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,controller_ms,30,-0.060107835422319685,-0.5397626792249216,0.3661092621765228,inconclusive
+interaction hybrid_v4 minus classical_v4,rtf,30,2.0167312942305875,0.4132148672913325,3.6359767817014825,higher
+interaction hybrid_v4 minus classical_v4,cpu_pct,30,-4.285485507779365,-19.76398190995732,10.517430561270142,inconclusive
+interaction hybrid_v4 minus classical_v4,peak_rss_MiB,30,-0.8434895833333333,-2.5130729166666668,0.05677408854166662,inconclusive
+interaction hybrid_v4 minus classical_v4,forward_error_m,30,-0.0002959625360833628,-0.0009033926768050322,0.00020428537945955678,inconclusive
+interaction hybrid_v4 minus classical_v4,lateral_m,30,-2.2473169306097696e-05,-0.0002811058659496886,0.00019146657586530705,inconclusive
+interaction hybrid_v4 minus classical_v4,yaw_error_rad,30,-0.0013913386988111376,-0.004974513913024045,0.0019449153650242389,inconclusive
+interaction hybrid_v4 minus classical_v4,echo_ms,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,wheel_samples,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,wheel_mae_m,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,max_delay_s,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,delayed,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,max_skew_s,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,max_dt_error_s,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,missing_odom,0,,,,insufficient pairs
+interaction hybrid_v4 minus classical_v4,missing_scan,0,,,,insufficient pairs
+Gazebo hybrid_v5 minus classical_v5,steps,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,skipped,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,elapsed,30,-0.1698969068333857,-1.0315392776117378,0.5947141455781816,inconclusive
+Gazebo hybrid_v5 minus classical_v5,safe,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,following_pct,30,21.622222222222224,14.110555555555553,30.199999999999996,higher
+Gazebo hybrid_v5 minus classical_v5,failed,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,mae_m,30,-0.033013128057719505,-0.05703378580550015,-0.0062885888723791,lower
+Gazebo hybrid_v5 minus classical_v5,collision,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,follower_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,target_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,clearance_m,30,-0.021289243871458453,-0.05397633169011253,0.017894067921666285,inconclusive
+Gazebo hybrid_v5 minus classical_v5,boundary,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,losses,30,0.06666666666666667,0.0,0.16666666666666666,inconclusive
+Gazebo hybrid_v5 minus classical_v5,unconfirmed,30,-0.03333333333333333,-0.1,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,unstable,30,0.0,-0.16666666666666666,0.16666666666666666,inconclusive
+Gazebo hybrid_v5 minus classical_v5,reacquire_s,7,-0.02857142857142847,-0.07142857142857117,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,stable_s,1,-1.9000000000000004,,,insufficient pairs
+Gazebo hybrid_v5 minus classical_v5,interventions,30,4.966666666666667,2.533333333333333,7.4,higher
+Gazebo hybrid_v5 minus classical_v5,unresolved,30,-1.7666666666666666,-5.234166666666667,0.06666666666666667,inconclusive
+Gazebo hybrid_v5 minus classical_v5,delta_v,30,-0.0012161789582526596,-0.00803849838806442,0.004060385876211952,inconclusive
+Gazebo hybrid_v5 minus classical_v5,delta_w,30,0.009940677378513015,-0.031750068586695775,0.04541977997612563,inconclusive
+Gazebo hybrid_v5 minus classical_v5,inference_ms,0,,,,insufficient pairs
+Gazebo hybrid_v5 minus classical_v5,controller_ms,30,1.1611758831091825,0.7278680687559976,1.5574321545582277,higher
+Gazebo hybrid_v5 minus classical_v5,rtf,30,0.0012143377709126065,-0.016828205611788796,0.02123779029128729,inconclusive
+Gazebo hybrid_v5 minus classical_v5,cpu_pct,30,5.097297665121148,-9.850374042592282,18.52727050882741,inconclusive
+Gazebo hybrid_v5 minus classical_v5,peak_rss_MiB,30,2.929296875,0.20390625,8.26484375,higher
+Gazebo hybrid_v5 minus classical_v5,forward_error_m,30,-0.00022370905382641877,-0.0006199450697442801,0.0001169722815655218,inconclusive
+Gazebo hybrid_v5 minus classical_v5,lateral_m,30,-1.7680853920162398e-05,-0.0001517929243701696,7.008837071465691e-05,inconclusive
+Gazebo hybrid_v5 minus classical_v5,yaw_error_rad,30,-0.00284429825665214,-0.005901347861070298,-0.0002927972190233378,lower
+Gazebo hybrid_v5 minus classical_v5,echo_ms,30,0.08195286667351984,-0.5508986987318445,0.6576331284496212,inconclusive
+Gazebo hybrid_v5 minus classical_v5,wheel_samples,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,wheel_mae_m,30,-0.002781220562395463,-0.016757063521419917,0.010217582612481334,inconclusive
+Gazebo hybrid_v5 minus classical_v5,max_delay_s,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,delayed,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,max_skew_s,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,max_dt_error_s,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,missing_odom,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus classical_v5,missing_scan,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,steps,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,skipped,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,elapsed,30,0.16755268309993882,-0.07901321631755535,0.3887148982715971,inconclusive
+IR hybrid_v5 minus classical_v5,safe,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,following_pct,30,19.222222222222225,11.64388888888889,28.489444444444427,higher
+IR hybrid_v5 minus classical_v5,failed,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,mae_m,30,-0.047897825249203316,-0.05401336984115873,-0.04216593002009733,lower
+IR hybrid_v5 minus classical_v5,collision,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,follower_contact,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,target_contact,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,clearance_m,30,-0.04261547147859916,-0.06506580590862016,-0.01769222590418056,lower
+IR hybrid_v5 minus classical_v5,boundary,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,losses,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,unconfirmed,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,unstable,30,-0.06666666666666667,-0.16666666666666666,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,reacquire_s,2,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,stable_s,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,interventions,30,5.9,5.266666666666667,6.633333333333334,higher
+IR hybrid_v5 minus classical_v5,unresolved,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus classical_v5,delta_v,30,0.0033256023893002127,0.001211210822891028,0.004910663360949169,higher
+IR hybrid_v5 minus classical_v5,delta_w,30,0.03185649638897859,0.010288108767856597,0.055569238969330526,higher
+IR hybrid_v5 minus classical_v5,inference_ms,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,controller_ms,30,1.15665447052427,0.9656653584763546,1.3492738594571112,higher
+IR hybrid_v5 minus classical_v5,rtf,30,-2.6950016837944104,-4.180074158187706,-1.1744655434651223,lower
+IR hybrid_v5 minus classical_v5,cpu_pct,30,-2.6915337282122453,-9.773312908517218,4.558060110842801,inconclusive
+IR hybrid_v5 minus classical_v5,peak_rss_MiB,30,2.9446614583333335,0.285546875,8.209117838541667,higher
+IR hybrid_v5 minus classical_v5,forward_error_m,30,1.891255481658396e-18,-3.995182473192203e-18,8.328160017837219e-18,inconclusive
+IR hybrid_v5 minus classical_v5,lateral_m,30,2.0766867768578398e-18,-7.486848357352288e-18,1.1426317246350908e-17,inconclusive
+IR hybrid_v5 minus classical_v5,yaw_error_rad,30,-1.5027921245347922e-18,-6.629611200892481e-18,3.67249919348704e-18,inconclusive
+IR hybrid_v5 minus classical_v5,echo_ms,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,wheel_samples,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,wheel_mae_m,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,max_delay_s,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,delayed,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,max_skew_s,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,max_dt_error_s,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,missing_odom,0,,,,insufficient pairs
+IR hybrid_v5 minus classical_v5,missing_scan,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,steps,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,skipped,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,elapsed,30,-0.3374495899333245,-1.0957008507957757,0.3551553190732392,inconclusive
+interaction hybrid_v5 minus classical_v5,safe,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,following_pct,30,2.4,-0.8666666666666659,6.177777777777778,inconclusive
+interaction hybrid_v5 minus classical_v5,failed,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,mae_m,30,0.014884697191483815,-0.010728276163622626,0.04326536162674383,inconclusive
+interaction hybrid_v5 minus classical_v5,collision,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,follower_contact,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,target_contact,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,clearance_m,30,0.02132622760714072,-0.009822714271703167,0.061324506506678644,inconclusive
+interaction hybrid_v5 minus classical_v5,boundary,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,losses,30,0.06666666666666667,0.0,0.16666666666666666,inconclusive
+interaction hybrid_v5 minus classical_v5,unconfirmed,30,-0.03333333333333333,-0.1,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,unstable,30,0.06666666666666667,-0.06666666666666667,0.2,inconclusive
+interaction hybrid_v5 minus classical_v5,reacquire_s,2,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus classical_v5,stable_s,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,interventions,30,-0.9333333333333333,-3.433333333333333,1.5666666666666667,inconclusive
+interaction hybrid_v5 minus classical_v5,unresolved,30,-1.7666666666666666,-5.266666666666667,0.06666666666666667,inconclusive
+interaction hybrid_v5 minus classical_v5,delta_v,30,-0.004541781347552872,-0.011018978736934209,0.0005205315539608418,inconclusive
+interaction hybrid_v5 minus classical_v5,delta_w,30,-0.02191581901046557,-0.06118972758988517,0.012612631745008852,inconclusive
+interaction hybrid_v5 minus classical_v5,inference_ms,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,controller_ms,30,0.00452141258491178,-0.45994947891740945,0.3760072661588722,inconclusive
+interaction hybrid_v5 minus classical_v5,rtf,30,2.696216021565323,1.11348737931364,4.220260842865198,higher
+interaction hybrid_v5 minus classical_v5,cpu_pct,30,7.7888313933333935,-10.482778761814938,25.48357635369908,inconclusive
+interaction hybrid_v5 minus classical_v5,peak_rss_MiB,30,-0.015364583333333333,-0.14922200520833334,0.11341145833333334,inconclusive
+interaction hybrid_v5 minus classical_v5,forward_error_m,30,-0.00022370905382642064,-0.0006170019658088635,0.00011456508882210371,inconclusive
+interaction hybrid_v5 minus classical_v5,lateral_m,30,-1.768085392016448e-05,-0.00015435575704957598,7.249501959394795e-05,inconclusive
+interaction hybrid_v5 minus classical_v5,yaw_error_rad,30,-0.0028442982566521382,-0.00595222661509656,-0.0003202784560242145,lower
+interaction hybrid_v5 minus classical_v5,echo_ms,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,wheel_samples,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,wheel_mae_m,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,max_delay_s,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,delayed,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,max_skew_s,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,max_dt_error_s,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,missing_odom,0,,,,insufficient pairs
+interaction hybrid_v5 minus classical_v5,missing_scan,0,,,,insufficient pairs
+Gazebo classical_v5 minus classical_v4,steps,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,skipped,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,elapsed,30,-0.3522224297999855,-0.9803084545032408,0.25474999029164863,inconclusive
+Gazebo classical_v5 minus classical_v4,safe,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,following_pct,30,0.2444444444444445,-0.3555555555555555,0.9111111111111112,inconclusive
+Gazebo classical_v5 minus classical_v4,failed,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,mae_m,30,0.02955029651948252,0.004483910804636911,0.06286596056657398,higher
+Gazebo classical_v5 minus classical_v4,collision,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,target_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,clearance_m,30,0.008127003158881025,0.0015671046301130361,0.015919755138739583,higher
+Gazebo classical_v5 minus classical_v4,boundary,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,losses,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,unconfirmed,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,unstable,30,-0.03333333333333333,-0.1,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,reacquire_s,7,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,stable_s,0,,,,insufficient pairs
+Gazebo classical_v5 minus classical_v4,interventions,30,4.5,1.7666666666666666,7.6,higher
+Gazebo classical_v5 minus classical_v4,unresolved,30,-0.03333333333333333,-0.1,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,delta_v,30,-0.000866954416808542,-0.0034336925527934875,0.0016484227638700207,inconclusive
+Gazebo classical_v5 minus classical_v4,delta_w,30,-0.0025940466640099525,-0.019644269761345083,0.014040494809070271,inconclusive
+Gazebo classical_v5 minus classical_v4,inference_ms,0,,,,insufficient pairs
+Gazebo classical_v5 minus classical_v4,controller_ms,30,0.00029100266278374586,-0.18029255728461052,0.1699997087834188,inconclusive
+Gazebo classical_v5 minus classical_v4,rtf,30,0.0010556292886063931,-0.009852389731989203,0.011778827920014202,inconclusive
+Gazebo classical_v5 minus classical_v4,cpu_pct,30,0.32835933630178904,-10.115564102190673,8.946795842709795,inconclusive
+Gazebo classical_v5 minus classical_v4,peak_rss_MiB,30,0.22903645833333333,0.07122395833333334,0.4089876302083333,higher
+Gazebo classical_v5 minus classical_v4,forward_error_m,30,-0.00017458763272138657,-0.0006203156813927447,0.0002194425291589337,inconclusive
+Gazebo classical_v5 minus classical_v4,lateral_m,30,-8.299307321497983e-06,-6.288734138546232e-05,4.6228844329819025e-05,inconclusive
+Gazebo classical_v5 minus classical_v4,yaw_error_rad,30,5.4823436303614324e-06,-0.002785973908945696,0.0028491149843522558,inconclusive
+Gazebo classical_v5 minus classical_v4,echo_ms,30,-0.1134147880013895,-0.5011697515912223,0.24896551230773414,inconclusive
+Gazebo classical_v5 minus classical_v4,wheel_samples,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,wheel_mae_m,30,-0.006479615960299518,-0.01527232690695434,3.571650629468149e-05,inconclusive
+Gazebo classical_v5 minus classical_v4,max_delay_s,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,delayed,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,max_skew_s,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,max_dt_error_s,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,missing_odom,30,0.0,0.0,0.0,inconclusive
+Gazebo classical_v5 minus classical_v4,missing_scan,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,steps,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,skipped,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,elapsed,30,0.027688527633366298,-0.23436610947422576,0.28048116761342107,inconclusive
+IR classical_v5 minus classical_v4,safe,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,following_pct,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,failed,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,mae_m,30,0.007619184664693009,0.0001630522097919714,0.017630403356165444,higher
+IR classical_v5 minus classical_v4,collision,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,target_contact,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,clearance_m,30,0.0042487124809385875,0.0,0.01073227216844251,inconclusive
+IR classical_v5 minus classical_v4,boundary,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,losses,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,unconfirmed,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,unstable,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,reacquire_s,2,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,stable_s,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,interventions,30,2.033333333333333,0.2,4.333333333333333,higher
+IR classical_v5 minus classical_v4,unresolved,30,0.0,0.0,0.0,inconclusive
+IR classical_v5 minus classical_v4,delta_v,30,-0.000344271568459337,-0.0007662533112081845,-1.5201891628687769e-05,lower
+IR classical_v5 minus classical_v4,delta_w,30,0.002910205276463885,0.0004221520902301441,0.006071379475076456,higher
+IR classical_v5 minus classical_v4,inference_ms,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,controller_ms,30,0.12067996238031796,-0.05708702249927775,0.2931854466657831,inconclusive
+IR classical_v5 minus classical_v4,rtf,30,-0.17739574094549707,-2.046632176211397,1.6535240701587652,inconclusive
+IR classical_v5 minus classical_v4,cpu_pct,30,1.1364042241738792,-6.235543218003312,8.259133186172143,inconclusive
+IR classical_v5 minus classical_v4,peak_rss_MiB,30,0.95859375,0.152734375,2.521767578125,higher
+IR classical_v5 minus classical_v4,forward_error_m,30,-2.153107636039944e-18,-5.172296878698179e-18,1.914941970425509e-19,inconclusive
+IR classical_v5 minus classical_v4,lateral_m,30,-4.622876998023311e-18,-1.0309251771470096e-17,-4.885547748669382e-19,lower
+IR classical_v5 minus classical_v4,yaw_error_rad,30,-1.4648605286393452e-19,-7.911219964719384e-19,2.7215687186881005e-19,inconclusive
+IR classical_v5 minus classical_v4,echo_ms,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,wheel_samples,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,wheel_mae_m,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,max_delay_s,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,delayed,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,max_skew_s,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,max_dt_error_s,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,missing_odom,0,,,,insufficient pairs
+IR classical_v5 minus classical_v4,missing_scan,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,steps,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,skipped,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,elapsed,30,-0.37991095743335185,-1.006677823640125,0.2168078155632643,inconclusive
+interaction classical_v5 minus classical_v4,safe,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,following_pct,30,0.2444444444444445,-0.3555555555555555,0.9555555555555556,inconclusive
+interaction classical_v5 minus classical_v4,failed,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,mae_m,30,0.02193111185478951,0.0007461260614054094,0.05449564048405718,higher
+interaction classical_v5 minus classical_v4,collision,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,target_contact,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,clearance_m,30,0.0038782906779424382,-0.0030137476085285953,0.011956660165576664,inconclusive
+interaction classical_v5 minus classical_v4,boundary,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,losses,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,unconfirmed,30,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,unstable,30,-0.03333333333333333,-0.1,0.0,inconclusive
+interaction classical_v5 minus classical_v4,reacquire_s,2,0.0,0.0,0.0,inconclusive
+interaction classical_v5 minus classical_v4,stable_s,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,interventions,30,2.466666666666667,0.4,5.033333333333333,higher
+interaction classical_v5 minus classical_v4,unresolved,30,-0.03333333333333333,-0.1,0.0,inconclusive
+interaction classical_v5 minus classical_v4,delta_v,30,-0.000522682848349205,-0.002944297196359018,0.0018568689980191617,inconclusive
+interaction classical_v5 minus classical_v4,delta_w,30,-0.005504251940473838,-0.022219989386101167,0.012007150235715155,inconclusive
+interaction classical_v5 minus classical_v4,inference_ms,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,controller_ms,30,-0.12038895971753426,-0.38429166102668966,0.12557963159199725,inconclusive
+interaction classical_v5 minus classical_v4,rtf,30,0.17845137023410343,-1.690504024002052,2.0370627574040365,inconclusive
+interaction classical_v5 minus classical_v4,cpu_pct,30,-0.8080448878720896,-14.45721117848954,12.321828366782832,inconclusive
+interaction classical_v5 minus classical_v4,peak_rss_MiB,30,-0.7295572916666667,-2.24765625,0.08880859374999991,inconclusive
+interaction classical_v5 minus classical_v4,forward_error_m,30,-0.00017458763272138437,-0.0006193459111116043,0.00022078542657016277,inconclusive
+interaction classical_v5 minus classical_v4,lateral_m,30,-8.299307321493362e-06,-6.604484186226525e-05,4.556820254137836e-05,inconclusive
+interaction classical_v5 minus classical_v4,yaw_error_rad,30,5.482343630361664e-06,-0.0027990060984382664,0.002969603482735336,inconclusive
+interaction classical_v5 minus classical_v4,echo_ms,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,wheel_samples,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,wheel_mae_m,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,max_delay_s,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,delayed,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,max_skew_s,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,max_dt_error_s,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,missing_odom,0,,,,insufficient pairs
+interaction classical_v5 minus classical_v4,missing_scan,0,,,,insufficient pairs
+Gazebo hybrid_v5 minus hybrid_v4,steps,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,skipped,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,elapsed,30,-1.1908963524667417,-2.1756790849833716,-0.35864669077830424,lower
+Gazebo hybrid_v5 minus hybrid_v4,safe,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,following_pct,30,-1.0444444444444445,-2.8666666666666667,0.4,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,failed,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,mae_m,30,0.02593155173532635,0.008106778860540642,0.04630946634941403,higher
+Gazebo hybrid_v5 minus hybrid_v4,collision,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,target_contact,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,clearance_m,30,-0.0020327741051316185,-0.015440544678869593,0.010882671810376112,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,boundary,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,losses,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,unconfirmed,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,unstable,30,-0.03333333333333333,-0.1,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,reacquire_s,10,0.010000000000000009,-0.019999999999999928,0.039999999999999994,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,stable_s,3,1.8333333333333337,1.2000000000000006,2.5,higher
+Gazebo hybrid_v5 minus hybrid_v4,interventions,30,7.2,3.7666666666666666,10.933333333333334,higher
+Gazebo hybrid_v5 minus hybrid_v4,unresolved,30,0.0,-0.1,0.1,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,delta_v,30,-0.0024269227687294457,-0.004801225644653512,-0.0004174153654423601,lower
+Gazebo hybrid_v5 minus hybrid_v4,delta_w,30,-0.006770213778767869,-0.01650142866213362,0.0016658422671513894,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,inference_ms,30,-0.021250323883785373,-0.08529571118137139,0.04029616563111421,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,controller_ms,30,0.04684737066680911,-0.1863688583226349,0.2992373615112959,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,rtf,30,0.016749179172430375,0.004412004788990032,0.02952307439792489,higher
+Gazebo hybrid_v5 minus hybrid_v4,cpu_pct,30,5.599529091740163,-4.2017394512181,16.154590824636315,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,peak_rss_MiB,30,0.2859375,0.05429361979166667,0.6306347656249995,higher
+Gazebo hybrid_v5 minus hybrid_v4,forward_error_m,30,-0.00010233415046444524,-0.00047314867447711387,0.00023698168059959894,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,lateral_m,30,-3.5069919355656064e-06,-0.00015926139625342212,0.00013449964663538077,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,yaw_error_rad,30,-0.0014474772142106399,-0.0040596535660232455,0.0003808114976588028,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,echo_ms,30,0.036907434451980844,-0.32434175824546024,0.44793598343485075,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,wheel_samples,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,wheel_mae_m,30,-0.021395363511883522,-0.08063762994720156,0.012770244258830717,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,max_delay_s,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,delayed,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,max_skew_s,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,max_dt_error_s,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,missing_odom,30,0.0,0.0,0.0,inconclusive
+Gazebo hybrid_v5 minus hybrid_v4,missing_scan,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,steps,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,skipped,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,elapsed,30,0.015954512799999064,-0.27746897162004247,0.28023531558914533,inconclusive
+IR hybrid_v5 minus hybrid_v4,safe,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,following_pct,30,-0.4222222222222224,-1.0888888888888892,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,failed,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,mae_m,30,0.008063751019737444,0.0001625643807249962,0.01886042842746363,higher
+IR hybrid_v5 minus hybrid_v4,collision,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,target_contact,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,clearance_m,30,0.006943863819177036,0.0,0.01759236439546088,inconclusive
+IR hybrid_v5 minus hybrid_v4,boundary,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,losses,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,unconfirmed,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,unstable,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,reacquire_s,2,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,stable_s,2,0.9500000000000004,0.8000000000000003,1.1000000000000005,higher
+IR hybrid_v5 minus hybrid_v4,interventions,30,2.1,0.2,4.4,higher
+IR hybrid_v5 minus hybrid_v4,unresolved,30,0.0,0.0,0.0,inconclusive
+IR hybrid_v5 minus hybrid_v4,delta_v,30,-0.00040760682322898403,-0.00085841373777072,-4.3171502824797604e-05,lower
+IR hybrid_v5 minus hybrid_v4,delta_w,30,0.0035321588903626513,0.0007171165639137685,0.0072810866308930175,higher
+IR hybrid_v5 minus hybrid_v4,inference_ms,30,-0.028423125055348632,-0.10548620350910985,0.04854235011511631,inconclusive
+IR hybrid_v5 minus hybrid_v4,controller_ms,30,0.10260708237711186,-0.10831430256354754,0.3130221087610164,inconclusive
+IR hybrid_v5 minus hybrid_v4,rtf,30,-0.8411869183964089,-2.421691070550356,0.7530383721845992,inconclusive
+IR hybrid_v5 minus hybrid_v4,cpu_pct,30,-5.6667429215005045,-13.124808315264369,1.461670557751407,inconclusive
+IR hybrid_v5 minus hybrid_v4,peak_rss_MiB,30,0.18736979166666667,0.109765625,0.31511067708333323,higher
+IR hybrid_v5 minus hybrid_v4,forward_error_m,30,-2.913850491915369e-18,-6.43163932504995e-18,-1.1950317278951398e-19,lower
+IR hybrid_v5 minus hybrid_v4,lateral_m,30,-5.473278907659714e-18,-1.1432326587181597e-17,-1.0325734976052425e-18,lower
+IR hybrid_v5 minus hybrid_v4,yaw_error_rad,30,-3.266109111960547e-19,-1.754025840643799e-18,7.654496526735687e-19,inconclusive
+IR hybrid_v5 minus hybrid_v4,echo_ms,0,,,,insufficient pairs
+IR hybrid_v5 minus hybrid_v4,wheel_samples,0,,,,insufficient pairs
+IR hybrid_v5 minus hybrid_v4,wheel_mae_m,0,,,,insufficient pairs
+IR hybrid_v5 minus hybrid_v4,max_delay_s,0,,,,insufficient pairs
+IR hybrid_v5 minus hybrid_v4,delayed,0,,,,insufficient pairs
+IR hybrid_v5 minus hybrid_v4,max_skew_s,0,,,,insufficient pairs
+IR hybrid_v5 minus hybrid_v4,max_dt_error_s,0,,,,insufficient pairs
+IR hybrid_v5 minus hybrid_v4,missing_odom,0,,,,insufficient pairs
+IR hybrid_v5 minus hybrid_v4,missing_scan,0,,,,insufficient pairs
+interaction hybrid_v5 minus hybrid_v4,steps,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,skipped,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,elapsed,30,-1.206850865266741,-2.2524330018525376,-0.35637550085691494,lower
+interaction hybrid_v5 minus hybrid_v4,safe,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,following_pct,30,-0.6222222222222221,-2.177777777777778,0.5333333333333333,inconclusive
+interaction hybrid_v5 minus hybrid_v4,failed,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,mae_m,30,0.017867800715588904,0.0027233987307086456,0.036189886229360944,higher
+interaction hybrid_v5 minus hybrid_v4,collision,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,follower_contact,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,target_contact,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,clearance_m,30,-0.008976637924308655,-0.01996409602435879,-0.0004990875014474356,lower
+interaction hybrid_v5 minus hybrid_v4,boundary,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,losses,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,unconfirmed,30,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,unstable,30,-0.03333333333333333,-0.1,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,reacquire_s,2,0.0,0.0,0.0,inconclusive
+interaction hybrid_v5 minus hybrid_v4,stable_s,2,0.55,0.10000000000000009,1.0,higher
+interaction hybrid_v5 minus hybrid_v4,interventions,30,5.1,2.1,8.633333333333333,higher
+interaction hybrid_v5 minus hybrid_v4,unresolved,30,0.0,-0.1,0.1,inconclusive
+interaction hybrid_v5 minus hybrid_v4,delta_v,30,-0.002019315945500461,-0.0040983251158941275,-0.00019923520750615869,lower
+interaction hybrid_v5 minus hybrid_v4,delta_w,30,-0.010302372669130522,-0.020975261466067974,-0.0005293339814221166,lower
+interaction hybrid_v5 minus hybrid_v4,inference_ms,30,0.00717280117156327,-0.06642175996188401,0.07878847583864702,inconclusive
+interaction hybrid_v5 minus hybrid_v4,controller_ms,30,-0.055759711710302744,-0.31463345596099224,0.19331656481916748,inconclusive
+interaction hybrid_v5 minus hybrid_v4,rtf,30,0.8579360975688393,-0.6912641850316442,2.4428566279327235,inconclusive
+interaction hybrid_v5 minus hybrid_v4,cpu_pct,30,11.26627201324067,-2.557130471044859,25.98514224072336,inconclusive
+interaction hybrid_v5 minus hybrid_v4,peak_rss_MiB,30,0.09856770833333334,-0.0765625,0.31745117187499994,inconclusive
+interaction hybrid_v5 minus hybrid_v4,forward_error_m,30,-0.0001023341504644423,-0.0004802726709940261,0.00024230970516794404,inconclusive
+interaction hybrid_v5 minus hybrid_v4,lateral_m,30,-3.506991935560135e-06,-0.00016392291524636618,0.00012948883638198868,inconclusive
+interaction hybrid_v5 minus hybrid_v4,yaw_error_rad,30,-0.0014474772142106392,-0.004051146803344125,0.0003803160614799656,inconclusive
+interaction hybrid_v5 minus hybrid_v4,echo_ms,0,,,,insufficient pairs
+interaction hybrid_v5 minus hybrid_v4,wheel_samples,0,,,,insufficient pairs
+interaction hybrid_v5 minus hybrid_v4,wheel_mae_m,0,,,,insufficient pairs
+interaction hybrid_v5 minus hybrid_v4,max_delay_s,0,,,,insufficient pairs
+interaction hybrid_v5 minus hybrid_v4,delayed,0,,,,insufficient pairs
+interaction hybrid_v5 minus hybrid_v4,max_skew_s,0,,,,insufficient pairs
+interaction hybrid_v5 minus hybrid_v4,max_dt_error_s,0,,,,insufficient pairs
+interaction hybrid_v5 minus hybrid_v4,missing_odom,0,,,,insufficient pairs
+interaction hybrid_v5 minus hybrid_v4,missing_scan,0,,,,insufficient pairs

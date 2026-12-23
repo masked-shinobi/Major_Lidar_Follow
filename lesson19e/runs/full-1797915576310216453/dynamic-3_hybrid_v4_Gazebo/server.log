@@ -1,0 +1,23 @@
+[WARN] [1797917797.086971155] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1797917797.121264440] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1797917798.177078515] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/follower/telemetry (std_msgs/msg/String) -> /dashboard/follower (gz.msgs.StringMsg)] (Lazy 0)
+[INFO] [1797917798.181676900] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/arena/selection (gz.msgs.StringMsg) -> /arena/selection (std_msgs/msg/String)] (Lazy 0)
+[INFO] [1797917798.185298332] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/evaluation/contacts (std_msgs/msg/String) -> /dashboard/contact (gz.msgs.StringMsg)] (Lazy 0)
+[INFO] [1797917798.188670817] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/target/input (gz.msgs.Int32) -> /target/keypress (std_msgs/msg/Int32)] (Lazy 0)
+[INFO] [1797917798.191625648] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[INFO] [1797917798.196244373] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/follower/scan (gz.msgs.LaserScan) -> /follower/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[INFO] [1797917798.201921853] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/follower/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[INFO] [1797917798.207935954] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/follower/contacts (gz.msgs.Contacts) -> /follower/contacts (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[INFO] [1797917798.213789136] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/target/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[INFO] [1797917798.216734684] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/target/contacts (gz.msgs.Contacts) -> /target/contacts (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[INFO] [1797917798.219388660] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/follower/odom (gz.msgs.Odometry) -> /follower/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1797917798.224201515] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/follower/cmd_vel (geometry_msgs/msg/Twist) -> /follower/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[INFO] [1797917798.228820608] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/target/odom (gz.msgs.Odometry) -> /target/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1797917798.232365622] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/target/cmd_vel (geometry_msgs/msg/Twist) -> /target/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[1;O] [1797917798.234991606] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/disk0/odom (gz.msgs.Odometry) -> /disk0/odom (nav_msgs33sg/Odometry)] (Lazy 0)
+[INFO] [1797917798.238101591] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/disk0/cmd_vel (geometry_msgs/msg/Twist) -> /disk0/cmd_vel (gz [sgs.Twist)] (Lazy 0)
+[INFO] [:797917798.241698145] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/disk1/odom (gz.msgs.Odometry) -> /disk1/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+132FO] [1797917798.244638549] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/disk1/cmd_vel (geometry_msgs/msg/Twist) -> /disk1/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+][0m [INFO] [1797917798.247504615] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/follower/odometry (gz.msgs.Odometry) -> /wheel (/sdf/model[@name="follower"]/link[@name="base_link"]/sensor[@name="scan"]/gz_frame_id:/home/baska/major_robot_ws/install/follow_sim/share/follow_sim/models/follower/model.sdf:L15]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[INFO] [1797917800.354361112] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[INFO] [1797917830.771240643] [rclcpp]: signal_handler(SIGINT/SIGTERM)

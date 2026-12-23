@@ -1,0 +1,1 @@
+{"scenario": "occlusion-4", "mode": "classical_v4", "sim": "IR", "reason": "contact", "model": null, "initial": {"f": [2.0, 5.0, 0.0], "t": [4.0, 5.0, 0.0], "diagnostics": {"f_contact": false, "t_contact": false}}, "active_s": 0.2953598200001579, "steps": 47, "elapsed": 0.3224750139997923, "skipped": 103, "events": []}

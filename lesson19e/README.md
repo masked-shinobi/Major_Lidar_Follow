@@ -1,8 +1,6 @@
 # Lesson 19E · Paired simulator validation
 
-The published full-run snapshot contains 33 of 240 planned episodes. The smoke runs and their reports are available separately under [runs/](runs/).
-
-Only the smoke protocol and integration checks have run. The 240-episode comparison remains pending.
+The [completed paired simulator run](runs/full-1797915576310216453/REPORT.md) contains 240 of 240 planned episodes. Smoke runs and their reports are available under [runs/](runs/).
 
 ## Run from Ubuntu 24.04 in WSL
 
