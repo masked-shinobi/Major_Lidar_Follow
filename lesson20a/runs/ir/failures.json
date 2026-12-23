@@ -1,0 +1,601 @@
+[
+  {
+    "folder": "51000101_dev-multiple-0_classical_v4_IR",
+    "flags": [
+      "unresolved",
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 8,
+        "reacquired": 10,
+        "stable": null,
+        "hidden_ticks": 7,
+        "end": 150,
+        "lost_s": 0.9,
+        "visibility_s": 0.7000000000000001,
+        "reacquire_s": 0.9,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-0_hybrid_v4_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 8,
+        "reacquired": 10,
+        "stable": 46,
+        "hidden_ticks": 7,
+        "end": 46,
+        "lost_s": 0.9,
+        "visibility_s": 0.7000000000000001,
+        "reacquire_s": 0.9,
+        "stable_s": 3.6,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-0_hybrid_v5_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 8,
+        "reacquired": 10,
+        "stable": 46,
+        "hidden_ticks": 7,
+        "end": 46,
+        "lost_s": 0.9,
+        "visibility_s": 0.7000000000000001,
+        "reacquire_s": 0.9,
+        "stable_s": 3.6,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-0_hybrid_tracking_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 8,
+        "reacquired": 10,
+        "stable": 46,
+        "hidden_ticks": 7,
+        "end": 46,
+        "lost_s": 0.9,
+        "visibility_s": 0.7000000000000001,
+        "reacquire_s": 0.9,
+        "stable_s": 3.6,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-0_hybrid_v6_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 8,
+        "reacquired": 10,
+        "stable": 46,
+        "hidden_ticks": 7,
+        "end": 46,
+        "lost_s": 0.9,
+        "visibility_s": 0.7000000000000001,
+        "reacquire_s": 0.9,
+        "stable_s": 3.6,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-4_classical_v4_IR",
+    "flags": [
+      "unresolved",
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 13,
+        "reacquired": 15,
+        "stable": null,
+        "hidden_ticks": 12,
+        "end": 150,
+        "lost_s": 1.4000000000000001,
+        "visibility_s": 1.2000000000000002,
+        "reacquire_s": 1.4000000000000001,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-4_hybrid_v4_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 13,
+        "reacquired": 15,
+        "stable": 96,
+        "hidden_ticks": 12,
+        "end": 96,
+        "lost_s": 1.4000000000000001,
+        "visibility_s": 1.2000000000000002,
+        "reacquire_s": 1.4000000000000001,
+        "stable_s": 8.1,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-4_hybrid_v5_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 13,
+        "reacquired": 15,
+        "stable": 96,
+        "hidden_ticks": 12,
+        "end": 96,
+        "lost_s": 1.4000000000000001,
+        "visibility_s": 1.2000000000000002,
+        "reacquire_s": 1.4000000000000001,
+        "stable_s": 8.1,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-4_hybrid_tracking_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 13,
+        "reacquired": 15,
+        "stable": 96,
+        "hidden_ticks": 12,
+        "end": 96,
+        "lost_s": 1.4000000000000001,
+        "visibility_s": 1.2000000000000002,
+        "reacquire_s": 1.4000000000000001,
+        "stable_s": 8.1,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-4_hybrid_v6_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 13,
+        "reacquired": 15,
+        "stable": 96,
+        "hidden_ticks": 12,
+        "end": 96,
+        "lost_s": 1.4000000000000001,
+        "visibility_s": 1.2000000000000002,
+        "reacquire_s": 1.4000000000000001,
+        "stable_s": 8.1,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-4_hybrid_v4_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      109,
+      115
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-4_hybrid_v5_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      109,
+      115
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-4_hybrid_tracking_IR",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      109,
+      115
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-varied-2_classical_v4_IR",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "unresolved",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [
+      57,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "contacts": [
+      {
+        "step": 85,
+        "contacts": null,
+        "f_contact": true,
+        "t_contact": true,
+        "geometric_contacts": [
+          "follower/target"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dev-occlusion-0_classical_v4_IR",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 32,
+        "first_visible": 52,
+        "reacquired": 54,
+        "stable": null,
+        "hidden_ticks": 20,
+        "end": 150,
+        "lost_s": 2.2,
+        "visibility_s": 2.0,
+        "reacquire_s": 2.2,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-occlusion-2_classical_v4_IR",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 71,
+        "first_visible": 93,
+        "reacquired": 95,
+        "stable": null,
+        "hidden_ticks": 22,
+        "end": 150,
+        "lost_s": 2.4000000000000004,
+        "visibility_s": 2.2,
+        "reacquire_s": 2.4000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-occlusion-4_classical_v4_IR",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 48,
+        "first_visible": 72,
+        "reacquired": 74,
+        "stable": null,
+        "hidden_ticks": 24,
+        "end": 150,
+        "lost_s": 2.6,
+        "visibility_s": 2.4000000000000004,
+        "reacquire_s": 2.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-occlusion-4_hybrid_v4_IR",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 48,
+        "first_visible": 72,
+        "reacquired": 74,
+        "stable": null,
+        "hidden_ticks": 24,
+        "end": 150,
+        "lost_s": 2.6,
+        "visibility_s": 2.4000000000000004,
+        "reacquire_s": 2.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-occlusion-4_hybrid_v5_IR",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 48,
+        "first_visible": 72,
+        "reacquired": 74,
+        "stable": null,
+        "hidden_ticks": 24,
+        "end": 150,
+        "lost_s": 2.6,
+        "visibility_s": 2.4000000000000004,
+        "reacquire_s": 2.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-occlusion-4_hybrid_tracking_IR",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 48,
+        "first_visible": 72,
+        "reacquired": 74,
+        "stable": null,
+        "hidden_ticks": 24,
+        "end": 150,
+        "lost_s": 2.6,
+        "visibility_s": 2.4000000000000004,
+        "reacquire_s": 2.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-occlusion-4_hybrid_v6_IR",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 48,
+        "first_visible": 72,
+        "reacquired": 74,
+        "stable": null,
+        "hidden_ticks": 24,
+        "end": 150,
+        "lost_s": 2.6,
+        "visibility_s": 2.4000000000000004,
+        "reacquire_s": 2.6,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  }
+]

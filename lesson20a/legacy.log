@@ -1,0 +1,29 @@
+2026-12-22 16:13 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 16:13 | WARNING  | robot_0 collided with robot_1 at state [7.84, 2.42, -2.59]
+2026-12-22 16:13 | WARNING  | robot_1 collided with robot_0 at state [8.03, 2.02, 2.96]
+2026-12-22 16:13 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 8.10 seconds.
+2026-12-22 16:13 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 16:13 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+2026-12-22 16:13 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 16:13 | WARNING  | robot_0 collided with robot_1 at state [7.84, 2.42, -2.59]
+2026-12-22 16:13 | WARNING  | robot_1 collided with robot_0 at state [8.03, 2.02, 2.96]
+2026-12-22 16:13 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 8.10 seconds.
+2026-12-22 16:13 | INFO     | Simulation environment 'stop_resume_017' started. Step time 0.100 s.
+2026-12-22 16:13 | INFO     | Simulation Environment 'stop_resume_017' ended. Total time 15.00 seconds.
+2026-12-22 16:13 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 16:13 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+2026-12-22 16:13 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 16:13 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+2026-12-22 16:13 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 16:13 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+2026-12-22 16:13 | INFO     | Simulation environment 'A_stop_resume_004' started. Step time 0.100 s.
+2026-12-22 16:13 | INFO     | Simulation Environment 'A_stop_resume_004' ended. Total time 15.00 seconds.
+         scenario     mode  steps       gap  contact     reason
+  stop_resume_017  Guarded     81 -0.005833     True  collision
+  stop_resume_017  Reserve    150  0.215288    False time_limit
+  stop_resume_017 Tracking     81 -0.005833     True  collision
+  stop_resume_017 SafetyV6    150  0.215288    False time_limit
+A_stop_resume_004  Guarded    150  0.200563    False time_limit
+A_stop_resume_004  Reserve    150  0.627445    False time_limit
+A_stop_resume_004 Tracking    150  0.200563    False time_limit
+A_stop_resume_004 SafetyV6    150  0.627445    False time_limit

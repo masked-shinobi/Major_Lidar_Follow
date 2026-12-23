@@ -1,0 +1,18 @@
+                          ticks  boost  yields  unresolved
+seed     mode                                             
+42       hybrid_tracking    450     28       0           0
+         hybrid_v4          450      0       0           0
+         hybrid_v5          450      0       0           0
+         hybrid_v6          450      0      15           0
+51000101 hybrid_tracking    450     20       0           0
+         hybrid_v4          450      0       0           0
+         hybrid_v5          450      0       0           0
+         hybrid_v6          450      0      12           0
+51000102 hybrid_tracking    450     36       0           0
+         hybrid_v4          450      0       0           0
+         hybrid_v5          450      0       0           0
+         hybrid_v6          450      0      14           0
+51000103 hybrid_tracking    450     21       0           0
+         hybrid_v4          450      0       0           0
+         hybrid_v5          450      0       0           0
+         hybrid_v6          450      0      15           0

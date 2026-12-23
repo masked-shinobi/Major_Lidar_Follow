@@ -1,0 +1,27 @@
+[
+  {
+    "folder": "51000101_dev-occlusion-2_classical_v4_IR",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 71,
+        "first_visible": 93,
+        "reacquired": 95,
+        "stable": null,
+        "hidden_ticks": 22,
+        "end": 150,
+        "lost_s": 2.4000000000000004,
+        "visibility_s": 2.2,
+        "reacquire_s": 2.4000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  }
+]

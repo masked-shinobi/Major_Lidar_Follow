@@ -1,0 +1,12 @@
+[WARN] [1797955811.940245349] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1797955811.943068297] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+51000101_dynamic-4-F_hybrid_v4_Gazebo 114 contact 22.55
+[WARN] [1797955832.689687569] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1797955832.691862697] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+51000101_dynamic-4-F_hybrid_v5_Gazebo 114 contact 20.65
+Traceback (most recent call last):
+  File "/mnt/d/MAJOR PROJECT/lesson20a/study.py", line 50, in <module>
+    run(sys.argv[1])
+  File "/mnt/d/MAJOR PROJECT/lesson20a/study.py", line 46, in run
+    from analysis20 import summarize
+ModuleNotFoundError: No module named 'analysis20'

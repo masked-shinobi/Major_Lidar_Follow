@@ -1,0 +1,7 @@
+{
+ "modes":["classical_v4","hybrid_v4","hybrid_v5","hybrid_tracking","hybrid_v6"],
+ "primary":51000101,"other":[51000102,51000103,42],
+ "smoke":["dev-empty-4","dev-dynamic-2","dev-occlusion-2"],
+ "gazebo":["dev-dynamic-0","dev-dynamic-4","dev-varied-2","dev-occlusion-2","dev-multiple-4"],
+ "replicates":5000,"bootstrap_seed":2001002
+}

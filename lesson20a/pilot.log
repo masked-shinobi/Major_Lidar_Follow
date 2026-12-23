@@ -1,0 +1,6 @@
+[WARN] [1797956216.438099470] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1797956216.440500134] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+51000101_dev-dynamic-2_hybrid_v4_Gazebo 150 horizon 29.3
+[WARN] [1797956243.331942895] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1797956243.334369024] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+51000101_dev-dynamic-2_hybrid_v6_Gazebo 150 horizon 25.91

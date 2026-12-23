@@ -1,0 +1,16 @@
+hybrid_v4 f 0.0
+hybrid_v4 t 0.0
+hybrid_v4 frame 0.0
+['follower', 11.465, [['follower::base_link::body', 'disk0::disk::body']]]
+hybrid_v5 f 9.060399436534878e-15
+hybrid_v5 t 0.0
+hybrid_v5 frame 0.0
+['follower', 11.465, [['follower::base_link::body', 'disk0::disk::body']]]
+v2 True
+v3 True
+design True
+policies True
+common True
+shield True
+source False
+Source contents match after path translation: True

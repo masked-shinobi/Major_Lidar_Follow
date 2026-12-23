@@ -1,0 +1,140 @@
+[
+  {
+    "folder": "51000101_dynamic-4-F_hybrid_v6_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      135,
+      136,
+      137,
+      139,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dynamic-4-F_hybrid_tracking_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "unresolved",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [
+      103,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    "contacts": [
+      {
+        "step": 114,
+        "contacts": [
+          [
+            "follower",
+            11.465,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.47,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.475,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.48,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.485,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.49,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.495,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            11.5,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": true,
+        "t_contact": false,
+        "geometric_contacts": [
+          "follower/object0"
+        ]
+      }
+    ]
+  }
+]

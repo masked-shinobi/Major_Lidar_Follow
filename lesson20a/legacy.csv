@@ -1,0 +1,9 @@
+scenario,mode,steps,gap,contact,reason
+stop_resume_017,Guarded,81,-0.005832959777510305,True,collision
+stop_resume_017,Reserve,150,0.21528765538256817,False,time_limit
+stop_resume_017,Tracking,81,-0.005832959777510305,True,collision
+stop_resume_017,SafetyV6,150,0.21528765538256817,False,time_limit
+A_stop_resume_004,Guarded,150,0.20056303515416624,False,time_limit
+A_stop_resume_004,Reserve,150,0.6274449804423792,False,time_limit
+A_stop_resume_004,Tracking,150,0.20056303515416624,False,time_limit
+A_stop_resume_004,SafetyV6,150,0.6274449804423792,False,time_limit

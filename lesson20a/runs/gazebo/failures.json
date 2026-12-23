@@ -1,0 +1,1468 @@
+[
+  {
+    "folder": "51000101_dev-multiple-4_classical_v4_Gazebo",
+    "flags": [
+      "unresolved",
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 11,
+        "reacquired": 13,
+        "stable": null,
+        "hidden_ticks": 10,
+        "end": 150,
+        "lost_s": 1.2000000000000002,
+        "visibility_s": 1.0,
+        "reacquire_s": 1.2000000000000002,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-4_hybrid_v4_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 11,
+        "reacquired": 13,
+        "stable": 109,
+        "hidden_ticks": 10,
+        "end": 109,
+        "lost_s": 1.2000000000000002,
+        "visibility_s": 1.0,
+        "reacquire_s": 1.2000000000000002,
+        "stable_s": 9.600000000000001,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-4_hybrid_v5_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 11,
+        "reacquired": 13,
+        "stable": 109,
+        "hidden_ticks": 10,
+        "end": 109,
+        "lost_s": 1.2000000000000002,
+        "visibility_s": 1.0,
+        "reacquire_s": 1.2000000000000002,
+        "stable_s": 9.600000000000001,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-4_hybrid_tracking_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 11,
+        "reacquired": 13,
+        "stable": 109,
+        "hidden_ticks": 10,
+        "end": 109,
+        "lost_s": 1.2000000000000002,
+        "visibility_s": 1.0,
+        "reacquire_s": 1.2000000000000002,
+        "stable_s": 9.600000000000001,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-multiple-4_hybrid_v6_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [
+      {
+        "loss": 1,
+        "first_visible": 11,
+        "reacquired": 13,
+        "stable": 109,
+        "hidden_ticks": 10,
+        "end": 109,
+        "lost_s": 1.2000000000000002,
+        "visibility_s": 1.0,
+        "reacquire_s": 1.2000000000000002,
+        "stable_s": 9.600000000000001,
+        "censored": false,
+        "stable_censored": false,
+        "censor_reason": ""
+      }
+    ],
+    "unresolved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-0_hybrid_v4_Gazebo",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 98,
+        "first_visible": 135,
+        "reacquired": 137,
+        "stable": null,
+        "hidden_ticks": 37,
+        "end": 150,
+        "lost_s": 3.9000000000000004,
+        "visibility_s": 3.7,
+        "reacquire_s": 3.9000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-0_hybrid_v5_Gazebo",
+    "flags": [
+      "unstable"
+    ],
+    "events": [
+      {
+        "loss": 98,
+        "first_visible": 135,
+        "reacquired": 137,
+        "stable": null,
+        "hidden_ticks": 37,
+        "end": 150,
+        "lost_s": 3.9000000000000004,
+        "visibility_s": 3.7,
+        "reacquire_s": 3.9000000000000004,
+        "stable_s": null,
+        "censored": false,
+        "stable_censored": true,
+        "censor_reason": "horizon"
+      }
+    ],
+    "unresolved": [],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-0_hybrid_tracking_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      67
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-0_hybrid_v6_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "unresolved",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [
+      126,
+      127,
+      128,
+      130,
+      131,
+      133,
+      134,
+      135,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145
+    ],
+    "contacts": [
+      {
+        "step": 145,
+        "contacts": [
+          [
+            "follower",
+            14.53,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.535,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.54,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.545,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.55,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.555,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.56,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.565,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.57,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.575,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.58,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.585,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.59,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.595,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ],
+          [
+            "follower",
+            14.6,
+            [
+              [
+                "follower::base_link::body",
+                "disk0::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": true,
+        "t_contact": false,
+        "geometric_contacts": [
+          "follower/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dev-dynamic-4_hybrid_v4_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      116,
+      117
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-4_hybrid_v5_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      116,
+      117
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-4_hybrid_tracking_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      116,
+      117
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-dynamic-4_hybrid_v6_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      114
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-varied-2_hybrid_v4_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-varied-2_hybrid_v5_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-varied-2_hybrid_tracking_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-varied-2_hybrid_v6_Gazebo",
+    "flags": [
+      "unresolved"
+    ],
+    "events": [],
+    "unresolved": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "contacts": []
+  },
+  {
+    "folder": "51000101_dev-occlusion-2_classical_v4_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [],
+    "contacts": [
+      {
+        "step": 61,
+        "contacts": [
+          [
+            "target",
+            6.125,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.13,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.135,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.14,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.145,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.15,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.155,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.16,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.165,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.17,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.175,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.18,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.185,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.19,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.195,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.2,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": false,
+        "t_contact": true,
+        "geometric_contacts": [
+          "target/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dev-occlusion-2_hybrid_v4_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [],
+    "contacts": [
+      {
+        "step": 61,
+        "contacts": [
+          [
+            "target",
+            6.125,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.13,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.135,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.14,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.145,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.15,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.155,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.16,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.165,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.17,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.175,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.18,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.185,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.19,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.195,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.2,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": false,
+        "t_contact": true,
+        "geometric_contacts": [
+          "target/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dev-occlusion-2_hybrid_v5_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [],
+    "contacts": [
+      {
+        "step": 61,
+        "contacts": [
+          [
+            "target",
+            6.125,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.13,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.135,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.14,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.145,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.15,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.155,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.16,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.165,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.17,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.175,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.18,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.185,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.19,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.195,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.2,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": false,
+        "t_contact": true,
+        "geometric_contacts": [
+          "target/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dev-occlusion-2_hybrid_tracking_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [],
+    "contacts": [
+      {
+        "step": 61,
+        "contacts": [
+          [
+            "target",
+            6.125,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.13,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.135,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.14,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.145,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.15,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.155,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.16,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.165,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.17,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.175,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.18,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.185,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.19,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.195,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.2,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": false,
+        "t_contact": true,
+        "geometric_contacts": [
+          "target/object0"
+        ]
+      }
+    ]
+  },
+  {
+    "folder": "51000101_dev-occlusion-2_hybrid_v6_Gazebo",
+    "flags": [
+      "collision",
+      "geometric_contact",
+      "contact"
+    ],
+    "events": [],
+    "unresolved": [],
+    "contacts": [
+      {
+        "step": 61,
+        "contacts": [
+          [
+            "target",
+            6.125,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.13,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.135,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.14,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.145,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.15,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.155,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.16,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.165,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.17,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.175,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.18,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.185,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.19,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.195,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ],
+          [
+            "target",
+            6.2,
+            [
+              [
+                "target::base_link::body",
+                "disk2::disk::body"
+              ]
+            ]
+          ]
+        ],
+        "f_contact": false,
+        "t_contact": true,
+        "geometric_contacts": [
+          "target/object0"
+        ]
+      }
+    ]
+  }
+]

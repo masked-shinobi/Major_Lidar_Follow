@@ -1,0 +1,51 @@
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-empty-4_classical_v4_IR 150 horizon 0.67
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-empty-4_hybrid_v4_IR 150 horizon 2.3
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-empty-4_hybrid_v5_IR 150 horizon 0.71
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-empty-4_hybrid_tracking_IR 150 horizon 0.72
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-empty-4_hybrid_v6_IR 150 horizon 0.71
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-dynamic-2_classical_v4_IR 150 horizon 0.71
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-dynamic-2_hybrid_v4_IR 150 horizon 0.82
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-dynamic-2_hybrid_v5_IR 150 horizon 0.81
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-dynamic-2_hybrid_tracking_IR 150 horizon 0.87
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-dynamic-2_hybrid_v6_IR 150 horizon 0.86
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-occlusion-2_classical_v4_IR 150 horizon 0.77
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-occlusion-2_hybrid_v4_IR 150 horizon 0.79
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-occlusion-2_hybrid_v5_IR 150 horizon 0.83
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-occlusion-2_hybrid_tracking_IR 150 horizon 0.8
+2026-12-22 16:12 | INFO     | Simulation environment 'interactive' started. Step time 0.100 s.
+2026-12-22 16:12 | INFO     | Simulation Environment 'interactive' ended. Total time 15.00 seconds.
+51000101_dev-occlusion-2_hybrid_v6_IR 150 horizon 0.84
+Traceback (most recent call last):
+  File "/mnt/d/MAJOR PROJECT/lesson20a/study.py", line 72, in <module>
+    run(sys.argv[1])
+  File "/mnt/d/MAJOR PROJECT/lesson20a/study.py", line 68, in run
+    from analysis20 import summarize
+ModuleNotFoundError: No module named 'analysis20'
